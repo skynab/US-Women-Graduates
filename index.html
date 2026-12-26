@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<!--
+  Female Graduates InfoVis
+  Original author: Anthony Lazzaro, June 8, 2013
+  Introduction to Visualization (CS419)
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Female Graduates</title>
+  <meta name="description" content="Interactive chart of the share of U.S. bachelor's, master's and doctoral degrees earned by women in eight majors, 1970 to 2009.">
+  <link rel="icon" href="favicon.ico">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js" defer></script>
+  <script src="js/chart.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Percentage of Female Graduates</h1>
+    <div id="chart">
+      <noscript><p class="chart-error">This chart needs JavaScript to draw.</p></noscript>
+    </div>
+  </main>
+
+  <footer>
+    <p>June 8, 2013 :: Anthony Lazzaro</p>
+
+    <p class="about">
+      This graph shows, for each of the majors listed on the side, the percentage of graduates who were women, from the 1970s up to 2009.<br>
+      Click a major in the legend to turn it on or off, and use the two squares under the graph to switch between percentages and numbers of women.<br>
+      Years are academic years: 1970 means 1970&ndash;71. <a href="data/graduates.csv" download>Download the data (CSV)</a>.
+    </p>
+
+    <p class="sources">
+      [1] <a href="https://nces.ed.gov/programs/digest/2011menu_tables.asp">nces.ed.gov/programs/digest/2011menu_tables.asp</a> + Chapter 3. + Degrees
+      <br>
+      [2] <a href="https://nces.ed.gov/pubs97/97982.pdf">nces.ed.gov/pubs97/97982.pdf</a>
+      <br>
+      [3] <a href="https://www2.census.gov/library/publications/2011/compendia/statab/131ed/tables/12s0299.pdf">census.gov Statistical Abstract 2012, table 299</a>
+    </p>
+  </footer>
+</body>
+</html>
