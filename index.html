@@ -24,6 +24,7 @@
         <div id="mode-switch" class="mode-switch" role="group" aria-label="What the chart shows"></div>
         <div id="field-filters" class="field-filters" role="group" aria-label="Majors shown"></div>
       </div>
+      <div id="story-banner" class="story-banner" tabindex="-1" aria-live="polite" hidden></div>
       <p id="chart-subtitle" class="subtitle"></p>
       <div id="chart" class="chart">
         <noscript><p class="chart-error">This chart needs JavaScript to draw. The numbers are in <a href="data/graduates.csv">data/graduates.csv</a>.</p></noscript>
@@ -39,8 +40,156 @@
     </section>
   </main>
 
-  <article class="about" aria-labelledby="about-title">
-    <h2 id="about-title">About this design</h2>
+  <section class="trends" aria-labelledby="trends-title">
+    <h2 id="trends-title">Trends worth a closer look</h2>
+    <p class="trends-intro">
+      Each button sets the chart above to show the trend; the arrows that appear above the chart step through them.
+      Years are academic years, so 1983&ndash;84 is the class that graduated in 1984.
+    </p>
+
+    <article class="story">
+      <h3>Women became the majority, one degree at a time</h3>
+      <p>
+        In 1970&ndash;71, women earned 43% of bachelor's degrees, 39% of master's degrees and 11% of doctorates.
+        They became the majority of bachelor's graduates in 1981&ndash;82. Master's degrees took longer: that same
+        year women earned just 251 fewer master's degrees than men, then slipped back for four years before crossing
+        for good in 1986&ndash;87. Doctorates followed in 2005&ndash;06. By 2020&ndash;21 women earned 58% of bachelor's, 62% of
+        master's and 56% of doctoral degrees.
+      </p>
+      <div class="story-actions">
+        <button type="button" class="story-button"
+          data-show="All Majors" data-mode="percent"
+          data-marks="All Majors, Bachelor's, 1981; All Majors, Master's, 1986; All Majors, Doctorate, 2005"
+          data-caption="Women passed half of all bachelor's degrees in 1981–82, master's in 1986–87 and doctorates in 2005–06.">Show on the chart</button>
+      </div>
+    </article>
+
+    <article class="story">
+      <h3>The rise and fall of women in computer science</h3>
+      <p>
+        Through the 1970s and early 1980s, women's share of computer science bachelor's degrees nearly tripled, from
+        14% in 1970&ndash;71 to a peak of 37% in 1983&ndash;84. Then it fell, to 29% by 1990&ndash;91 and 18% by
+        2010&ndash;11, and it has only climbed back to 22%. The fall wasn't only in share. CS degrees overall nearly
+        halved between 1985&ndash;86 and 1995&ndash;96, and the number going to women fell from 15,129 to 6,749.
+        When CS degrees boomed again, women's share didn't follow.
+      </p>
+      <p>
+        The explanation most often given starts with the personal computer. Home computers arrived in the early
+        1980s and were marketed to boys, so more young men reached college already programming, and introductory
+        courses came to assume that head start. NPR's Planet Money told the story in
+        <a href="https://www.npr.org/sections/money/2014/10/17/356944145/episode-576-when-women-stopped-coding">When Women Stopped Coding</a>
+        (2014), and Jane Margolis and Allan Fisher studied how it played out at Carnegie Mellon in
+        <cite>Unlocking the Clubhouse: Women in Computing</cite> (2002).
+      </p>
+      <div class="story-actions">
+        <button type="button" class="story-button"
+          data-show="Computer Science; All Majors" data-mode="percent" data-years="1983-2010"
+          data-marks="Computer Science, Bachelor's, 1983; Computer Science, Bachelor's, 2010"
+          data-caption="Women's share of computer science bachelor's peaked at 37% in 1983–84 and fell to 18% by 2010–11.">Show the share</button>
+        <button type="button" class="story-button"
+          data-show="Computer Science" data-mode="count" data-years="1985-1995"
+          data-marks="Computer Science, Bachelor's, 1985; Computer Science, Bachelor's, 1995"
+          data-caption="The number of women earning computer science bachelor's fell by more than half in ten years.">Show the numbers</button>
+      </div>
+    </article>
+
+    <article class="story">
+      <h3>Business opens up</h3>
+      <p>
+        In 1970&ndash;71 only 9% of business bachelor's degrees went to women. Fifteen years later it was 46%, and
+        the number of women graduating in business had grown tenfold, from 10,454 to 108,285. Master's degrees in
+        business went from 4% women to 31% over the same years. Meanwhile education, which more women had studied
+        than any other field, shrank: education bachelor's fell by half, and in 1981&ndash;82 more women graduated in business
+        than in education for the first time.
+      </p>
+      <p>
+        The economist Claudia Goldin calls this the
+        <a href="https://www.nber.org/papers/w11953">quiet revolution</a>: from the 1970s, young women began to
+        expect long careers and chose degrees that led to them. Her research on women in the workforce won the
+        2023 Nobel Prize in economics.
+      </p>
+      <div class="story-actions">
+        <button type="button" class="story-button"
+          data-show="Business; Education; All Majors" data-mode="percent" data-years="1970-1985"
+          data-marks="Business, Bachelor's, 1970; Business, Bachelor's, 1985"
+          data-caption="Women's share of business bachelor's rose from 9% to 46% between 1970–71 and 1985–86.">Show the share</button>
+        <button type="button" class="story-button"
+          data-show="Business; Education" data-mode="count" data-years="1970-1985"
+          data-marks="Business, Bachelor's, 1970; Business, Bachelor's, 1985"
+          data-caption="The number of women graduating in business grew tenfold, passing education in 1981–82.">Show the numbers</button>
+      </div>
+    </article>
+
+    <article class="story">
+      <h3>Mathematics: a smaller share of a bigger field</h3>
+      <p>
+        Women's share of mathematics and statistics bachelor's peaked at 48% in 1998&ndash;99 and has drifted down
+        to 42%. That isn't women leaving. The number of women graduating in the field more than doubled, from 5,380
+        in 2000&ndash;01 to 11,387 in 2020&ndash;21; men's numbers just grew faster, from 5,791 to 15,705. NCES counts
+        mathematics and statistics together, so one possibility is that the growth of statistics and data science
+        drew more men, but telling the two apart needs more detailed data than these tables have.
+      </p>
+      <p>
+        The share drops further up the ladder: in 2020&ndash;21 women earned 42% of math bachelor's and 41% of
+        master's degrees, but only 28% of doctorates.
+      </p>
+      <div class="story-actions">
+        <button type="button" class="story-button"
+          data-show="Mathematics; All Majors" data-mode="percent" data-years="1998-2020"
+          data-marks="Mathematics, Bachelor's, 1998; Mathematics, Bachelor's, 2020"
+          data-caption="Women's share of math and statistics bachelor's fell from 48% in 1998–99 to 42% in 2020–21.">Show the share</button>
+        <button type="button" class="story-button"
+          data-show="Mathematics" data-mode="count" data-years="2000-2020"
+          data-marks="Mathematics, Bachelor's, 2000; Mathematics, Bachelor's, 2020"
+          data-caption="Over the same years, the number of women earning math and statistics bachelor's more than doubled.">Show the numbers</button>
+      </div>
+    </article>
+
+    <article class="story">
+      <h3>Engineering: the slowest climb</h3>
+      <p>
+        Engineering started from almost nothing: women earned under 1% of its bachelor's degrees in 1970&ndash;71.
+        Their share climbed quickly to 14% by the mid-1980s, then stalled: 14% in 1990&ndash;91, 18% in 2000&ndash;01
+        and 17% in 2010&ndash;11, before rising to 23% in 2020&ndash;21. Engineering and computer science are now the two
+        majors here furthest from parity.
+      </p>
+      <div class="story-actions">
+        <button type="button" class="story-button"
+          data-show="Engineering; All Majors" data-mode="percent" data-years="1990-2010"
+          data-marks="Engineering, Bachelor's, 1990; Engineering, Bachelor's, 2010"
+          data-caption="Women's share of engineering bachelor's barely moved between 1990–91 and 2010–11.">Show on the chart</button>
+      </div>
+    </article>
+
+    <article class="story">
+      <h3>Health doctorates: the biggest change of all</h3>
+      <p>
+        No line on this chart moved further than health doctorates, which include medical, dental and pharmacy
+        degrees as well as Ph.D.s. Women earned 7% of them in 1970&ndash;71, became the majority in
+        2003&ndash;04, and earned 61% in 2020&ndash;21.
+      </p>
+      <p>
+        The number of women earning them quadrupled after 1995, from 12,741 to 52,428, and part of that is a change in
+        what the degrees are. Pharmacy made the Pharm.D. its only entry-level degree for students starting in 2000,
+        and <a href="https://timeline.apta.org/timeline/the-clinical-doctorate-or-dpt-becomes-the-only-degree-conferred-by-capte-accredited-educational-institutions/">physical therapy</a>
+        required every program to award the doctorate (D.P.T.) by the end of 2015. Graduates who used to earn a
+        bachelor's or master's degree now earn a doctorate.
+      </p>
+      <div class="story-actions">
+        <button type="button" class="story-button"
+          data-show="Health; All Majors" data-mode="percent"
+          data-marks="Health, Doctorate, 1970; Health, Doctorate, 2003"
+          data-caption="Women went from 7% of health doctorates in 1970–71 to the majority in 2003–04.">Show the share</button>
+        <button type="button" class="story-button"
+          data-show="Health" data-mode="count" data-years="1995-2020"
+          data-marks="Health, Doctorate, 1995; Health, Doctorate, 2020"
+          data-caption="The number of women earning health doctorates quadrupled after 1995, partly because pharmacy and physical therapy moved to doctorates.">Show the numbers</button>
+      </div>
+    </article>
+  </section>
+
+  <details class="how-made">
+    <summary>How this was made</summary>
 
     <p>
       I made this for CS419, Introduction to Visualization, in the spring of 2013. It looks at the gender gap in
@@ -110,8 +259,9 @@
         white, and with every line named at its end, no major depends on color alone.
       </li>
       <li>The numbers are available as a table and as a CSV file.</li>
+      <li>The trends above can each be shown on the chart.</li>
     </ul>
-  </article>
+  </details>
 
   <footer>
     <p>June 8, 2013 :: Anthony Lazzaro &middot; updated December 2026</p>

@@ -40,6 +40,8 @@
   const filterEl = document.getElementById("field-filters");
   const tableView = document.getElementById("table-view");
   const tableEl = document.getElementById("data-table");
+  const chartSection = document.querySelector(".chart-section");
+  const bannerEl = document.getElementById("story-banner");
 
   function showError(message) {
     chartEl.textContent = "";
@@ -128,7 +130,8 @@
     const maxWomen = d3.max(rows, (d) => d.women);
     MODES.count.makeScale = () => d3.scaleLog().domain([1, maxWomen * 1.25]);
 
-    const state = { mode: "percent", hidden: new Set(), hoverYear: null, hoverLevel: 0 };
+    // story: the trend from the Trends section being shown, or null (see the stories code below)
+    const state = { mode: "percent", hidden: new Set(), hoverYear: null, hoverLevel: 0, story: null };
     const visibleFields = () => FIELDS.filter((f) => !state.hidden.has(f.name));
     const mode = () => MODES[state.mode];
 
@@ -292,6 +295,7 @@
         const g = d3.select(this);
         g.append("text").attr("class", "panel-title").attr("y", -9).text(p.level.name);
         g.append("g").attr("class", "grid");
+        g.append("g").attr("class", "story-band");
         g.append("g")
           .attr("class", "x-axis")
           .attr("transform", `translate(0,${L.plotH})`)
@@ -303,6 +307,7 @@
         fieldG.append("path").attr("class", "line").attr("stroke", (f) => f.color);
 
         g.append("g").attr("class", "labels");
+        g.append("g").attr("class", "story-marks");
 
         const hover = g.append("g").attr("class", "hover").style("display", "none");
         hover.append("line").attr("class", "crosshair").attr("y1", 0).attr("y2", L.plotH);
@@ -324,6 +329,7 @@
       drawSeries(false);
       drawVisibility(false);
       drawLabels(false);
+      drawStory(false);
       if (state.hoverYear != null && document.activeElement === svg.node()) showHover(state.hoverYear, state.hoverLevel, null);
       else hideHover();
     }
@@ -513,29 +519,213 @@
 
     /* ---------------------------------------------------------------- state changes */
 
+    // Redraw everything that depends on the mode, the hidden majors and the story.
+    function refresh(modeChanged) {
+      renderControls();
+      if (modeChanged) {
+        drawScale();
+        drawSeries(true);
+      }
+      drawVisibility(true);
+      drawLabels(true);
+      drawStory(true);
+      if (tip.style("display") !== "none") showHover(state.hoverYear, state.hoverLevel, null);
+      renderTable();
+    }
+
     function setMode(m) {
       if (m === state.mode) return;
       state.mode = m;
-      renderControls();
-      drawScale();
-      drawSeries(true);
-      drawLabels(true);
-      if (tip.style("display") !== "none") showHover(state.hoverYear, state.hoverLevel, null);
-      renderTable();
+      refresh(true);
     }
 
     function toggleField(f) {
       if (state.hidden.has(f.name)) state.hidden.delete(f.name);
       else state.hidden.add(f.name);
-      afterFilterChange();
+      refresh(false);
     }
 
     function afterFilterChange() {
-      renderControls();
-      drawVisibility(true);
-      drawLabels(true);
-      if (tip.style("display") !== "none") showHover(state.hoverYear, state.hoverLevel, null);
-      renderTable();
+      refresh(false);
+    }
+
+    /* ---------------------------------------------------------------- stories */
+
+    // Each "Show on the chart" button in the Trends section describes a view in its data attributes:
+    //   data-show     majors to show, separated by ";"            e.g. "Computer Science; All Majors"
+    //   data-mode     "percent" or "count" (optional)
+    //   data-years    years to highlight, by starting year        e.g. "1983-2010" (optional)
+    //   data-marks    points to mark: major, level, year; ...     e.g. "Computer Science, Bachelor's, 1983"
+    //   data-caption  one sentence shown above the chart
+    // The numbers on the marked points come from the data, so they always match the chart.
+    const fieldNames = new Set(FIELDS.map((f) => f.name));
+    const levelIndex = new Map(LEVELS.map((l, i) => [l.name, i]));
+    const list = (text) => (text || "").split(";").map((s) => s.trim()).filter(Boolean);
+
+    const storyButtons = Array.from(document.querySelectorAll("button[data-show]"));
+    const stories = storyButtons.map((button, index) => {
+      const article = button.closest(".story");
+      const show = list(button.dataset.show).filter((name) => {
+        if (!fieldNames.has(name)) console.warn(`Story button: unknown major "${name}"`);
+        return fieldNames.has(name);
+      });
+      const range = (button.dataset.years || "").match(/^(\d{4})\s*-\s*(\d{4})$/);
+      const marks = list(button.dataset.marks)
+        .map((text) => {
+          const [field, level, year] = text.split(",").map((s) => s.trim());
+          const mark = { field: FIELDS.find((f) => f.name === field), li: levelIndex.get(level), year: +year };
+          if (!mark.field || mark.li == null || !(year >= first && year <= last)) {
+            console.warn(`Story button: can't mark "${text}"`);
+            return null;
+          }
+          return mark;
+        })
+        .filter(Boolean);
+      return {
+        index,
+        button,
+        article,
+        title: article ? article.querySelector("h3").textContent.trim() : button.textContent.trim(),
+        caption: button.dataset.caption || "",
+        show,
+        mode: MODES[button.dataset.mode] ? button.dataset.mode : null,
+        years: range ? [Math.max(first, +range[1]), Math.min(last, +range[2])] : null,
+        marks,
+      };
+    });
+
+    function applyStory(index, { scroll }) {
+      const story = stories[index];
+      state.story = story;
+      state.hidden = new Set(FIELDS.filter((f) => !story.show.includes(f.name)).map((f) => f.name));
+      const modeChanged = story.mode != null && story.mode !== state.mode;
+      if (modeChanged) state.mode = story.mode;
+      refresh(modeChanged);
+      renderBanner();
+      if (scroll) {
+        bannerEl.focus({ preventScroll: true });
+        const box = chartSection.getBoundingClientRect();
+        if (box.top < 0 || box.bottom > window.innerHeight) {
+          chartSection.scrollIntoView({ behavior: DURATION ? "smooth" : "auto", block: "start" });
+        }
+      }
+    }
+
+    function clearStory() {
+      state.story = null;
+      state.hidden.clear();
+      refresh(false);
+      renderBanner();
+    }
+
+    stories.forEach((story) => story.button.addEventListener("click", () => applyStory(story.index, { scroll: true })));
+
+    function renderBanner() {
+      const story = state.story;
+      stories.forEach((s) => {
+        s.button.classList.toggle("is-active", s === story);
+        if (s.article) s.article.classList.toggle("is-active", !!story && s.article === story.article);
+      });
+      bannerEl.textContent = "";
+      bannerEl.hidden = !story;
+      if (!story) return;
+
+      const text = document.createElement("div");
+      text.className = "story-banner-text";
+      const count = document.createElement("span");
+      count.className = "story-banner-count";
+      count.textContent = `Trend ${story.index + 1} of ${stories.length}`;
+      const title = document.createElement("strong");
+      title.textContent = story.title;
+      text.append(count, " ", title);
+      if (story.caption) {
+        const caption = document.createElement("p");
+        caption.textContent = story.caption;
+        text.append(caption);
+      }
+
+      const actions = document.createElement("div");
+      actions.className = "story-banner-actions";
+      const button = (label, onClick, disabled) => {
+        const b = document.createElement("button");
+        b.type = "button";
+        b.textContent = label;
+        b.disabled = disabled;
+        b.addEventListener("click", onClick);
+        actions.append(b);
+      };
+      button("\u2039 Previous", () => applyStory(story.index - 1, { scroll: false }), story.index === 0);
+      button("Next \u203a", () => applyStory(story.index + 1, { scroll: false }), story.index === stories.length - 1);
+      button("Clear", clearStory, false);
+
+      bannerEl.append(text, actions);
+    }
+
+    // The story's highlighted years (a light band) and marked points (a dot and its value).
+    function drawStory(animate) {
+      const story = state.story;
+      const m = mode();
+      panels.each(function (p) {
+        const g = d3.select(this);
+
+        g.select(".story-band")
+          .selectAll("rect")
+          .data(story && story.years ? [story.years] : [])
+          .join("rect")
+          .attr("x", (d) => x(d[0]))
+          .attr("width", (d) => Math.max(2, x(d[1]) - x(d[0])))
+          .attr("y", 0)
+          .attr("height", L.plotH);
+
+        const marks = story ? story.marks.filter((k) => k.li === p.i && !state.hidden.has(k.field.name)) : [];
+        const sel = g
+          .select(".story-marks")
+          .selectAll("g.mark")
+          .data(marks, (k) => `${k.field.name}|${k.year}`)
+          .join((enter) => {
+            const e = enter.append("g").attr("class", "mark");
+            e.append("circle").attr("r", 5).attr("fill", (k) => k.field.color);
+            const t = e.append("text");
+            t.append("tspan").attr("class", "mark-value");
+            t.append("tspan").attr("class", "mark-year");
+            return e;
+          });
+
+        sel.select(".mark-value").text((k) => m.readout(m.value(point(k.field, k.li, k.year))));
+        sel.select(".mark-year").text((k) => ` in ${academicYear(k.year)}`);
+
+        // Put each label where the line isn't: above a peak, below a trough, and above-left of a
+        // rising line or above-right of a falling one, flipping when it would leave the plot.
+        const place = (k) => {
+          const at = (year) => m.value(point(k.field, k.li, Math.max(first, Math.min(last, year))));
+          const v = at(k.year);
+          const before = at(k.year - 3);
+          const after = at(k.year + 3);
+          const cx = x(k.year);
+          const cy = y(v);
+          let above = true;
+          let anchor = "middle";
+          if (v >= before && v >= after) above = true;
+          else if (v <= before && v <= after) above = false;
+          else if (after > before) anchor = "end"; // rising
+          else anchor = "start"; // falling
+          if (anchor === "middle" && cx < 70) anchor = "start";
+          if (anchor === "middle" && cx > L.plotW - 70) anchor = "end";
+          if (anchor === "end" && cx < 100) [anchor, above] = ["start", false];
+          if (anchor === "start" && cx > L.plotW - 100) [anchor, above] = ["end", false];
+          if (above && cy < 24) above = false;
+          if (!above && cy + 19 > L.plotH) above = true;
+          return {
+            cx, cy, anchor,
+            ty: above ? cy - 11 : cy + 19,
+            tx: anchor === "start" ? cx + 4 : anchor === "end" ? cx - 4 : cx,
+          };
+        };
+        const t = animate ? sel.transition().duration(DURATION) : sel;
+        t.select("circle").attr("cx", (k) => place(k).cx).attr("cy", (k) => place(k).cy);
+        sel.select("text").attr("text-anchor", (k) => place(k).anchor);
+        t.select("text").attr("x", (k) => place(k).tx).attr("y", (k) => place(k).ty);
+      });
     }
 
     renderControls();

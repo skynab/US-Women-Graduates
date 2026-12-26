@@ -6,14 +6,16 @@ percentage of U.S. bachelor's, master's and doctoral graduates who were women, i
 
 Click a major above the chart to hide or show it, switch between percentages and the number of women
 (log scale), and hover (or tab to the chart and use the arrow keys) to read every major's numbers for
-a year at all three degree levels. The page also explains the design and offers the numbers as a
-table and as a CSV file.
+a year at all three degree levels. Below the chart, a Trends section walks through six stories in the
+data (the rise and fall of women in computer science, business opening up in the 1970s, and more);
+each has buttons that set the chart to show it. The page also offers the numbers as a table and as a
+CSV file, and a "How this was made" note on the original design.
 
 ## Files
 
 | Path | What it is |
 | --- | --- |
-| `index.html` | The page, including the "About this design" write-up |
+| `index.html` | The page, including the Trends stories and the "How this was made" note |
 | `js/chart.js` | The chart, drawn with [D3 v7](https://d3js.org/) (loaded from jsDelivr) |
 | `css/style.css` | Styles |
 | `data/graduates.csv` | The data the chart plots (generated; see below) |
@@ -32,6 +34,25 @@ python -m http.server 8000
 ```
 
 Then open <http://localhost:8000>.
+
+## Add or change a trend
+
+Each trend is an `<article class="story">` in `index.html`. Its buttons describe what the chart
+should show in data attributes, so a new story needs no JavaScript:
+
+```html
+<button type="button" class="story-button"
+  data-show="Computer Science; All Majors"
+  data-mode="percent"
+  data-years="1983-2010"
+  data-marks="Computer Science, Bachelor's, 1983; Computer Science, Bachelor's, 2010"
+  data-caption="One sentence shown above the chart.">Show the share</button>
+```
+
+`data-show` lists the majors to show, `data-mode` is `percent` or `count`, `data-years` shades a range
+of years, and `data-marks` marks points as major, degree level and year (years are the first year of
+the academic year, so `1983` is 1983–84). The values on marked points come from the data. The numbers
+in the story text are written by hand, so check them if you rebuild the data.
 
 ## Update the data
 
