@@ -1,0 +1,538 @@
+year,academic_year,level,group,total,women,source
+1976,1976-77,Bachelor's,All students,919549,424004,NCES Digest 2024 table 322.20
+1976,1976-77,Bachelor's,American Indian/Alaska Native,3326,1522,NCES Digest 2024 table 322.20
+1976,1976-77,Bachelor's,Asian/Pacific Islander,13793,6155,NCES Digest 2024 table 322.20
+1976,1976-77,Bachelor's,Black,58636,33489,NCES Digest 2024 table 322.20
+1976,1976-77,Bachelor's,Hispanic,18743,8425,NCES Digest 2024 table 322.20
+1976,1976-77,Bachelor's,White,807688,369527,NCES Digest 2024 table 322.20
+1976,1976-77,Bachelor's,Nonresident,15714,4358,NCES Digest 2024 table 322.20
+1980,1980-81,Bachelor's,All students,935140,465257,NCES Digest 2024 table 322.20
+1980,1980-81,Bachelor's,American Indian/Alaska Native,3593,1893,NCES Digest 2024 table 322.20
+1980,1980-81,Bachelor's,Asian/Pacific Islander,18794,8687,NCES Digest 2024 table 322.20
+1980,1980-81,Bachelor's,Black,60673,36162,NCES Digest 2024 table 322.20
+1980,1980-81,Bachelor's,Hispanic,21832,11022,NCES Digest 2024 table 322.20
+1980,1980-81,Bachelor's,White,807319,401146,NCES Digest 2024 table 322.20
+1980,1980-81,Bachelor's,Nonresident,22589,6265,NCES Digest 2024 table 322.20
+1990,1990-91,Bachelor's,All students,1094538,590493,NCES Digest 2024 table 322.20
+1990,1990-91,Bachelor's,American Indian/Alaska Native,4583,2645,NCES Digest 2024 table 322.20
+1990,1990-91,Bachelor's,Asian/Pacific Islander,42529,21326,NCES Digest 2024 table 322.20
+1990,1990-91,Bachelor's,Black,66375,41575,NCES Digest 2024 table 322.20
+1990,1990-91,Bachelor's,Hispanic,37342,20744,NCES Digest 2024 table 322.20
+1990,1990-91,Bachelor's,White,914093,492803,NCES Digest 2024 table 322.20
+1990,1990-91,Bachelor's,Nonresident,29616,11400,NCES Digest 2024 table 322.20
+1999,1999-00,Bachelor's,All students,1237875,707508,NCES Digest 2024 table 322.20
+1999,1999-00,Bachelor's,American Indian/Alaska Native,8717,5254,NCES Digest 2024 table 322.20
+1999,1999-00,Bachelor's,Asian/Pacific Islander,77909,42056,NCES Digest 2024 table 322.20
+1999,1999-00,Bachelor's,Black,108018,70989,NCES Digest 2024 table 322.20
+1999,1999-00,Bachelor's,Hispanic,75063,44759,NCES Digest 2024 table 322.20
+1999,1999-00,Bachelor's,White,929102,526148,NCES Digest 2024 table 322.20
+1999,1999-00,Bachelor's,Nonresident,39066,18302,NCES Digest 2024 table 322.20
+2000,2000-01,Bachelor's,All students,1244171,712331,NCES Digest 2024 table 322.20
+2000,2000-01,Bachelor's,American Indian/Alaska Native,9049,5349,NCES Digest 2024 table 322.20
+2000,2000-01,Bachelor's,Asian/Pacific Islander,78902,43037,NCES Digest 2024 table 322.20
+2000,2000-01,Bachelor's,Black,111307,73204,NCES Digest 2024 table 322.20
+2000,2000-01,Bachelor's,Hispanic,77745,46377,NCES Digest 2024 table 322.20
+2000,2000-01,Bachelor's,White,927357,525577,NCES Digest 2024 table 322.20
+2000,2000-01,Bachelor's,Nonresident,39811,18787,NCES Digest 2024 table 322.20
+2008,2008-09,Bachelor's,All students,1601399,915977,NCES Digest 2024 table 322.20
+2008,2008-09,Bachelor's,American Indian/Alaska Native,12221,7372,NCES Digest 2024 table 322.20
+2008,2008-09,Bachelor's,Asian/Pacific Islander,112581,61808,NCES Digest 2024 table 322.20
+2008,2008-09,Bachelor's,Black,156603,103138,NCES Digest 2024 table 322.20
+2008,2008-09,Bachelor's,Hispanic,129473,78877,NCES Digest 2024 table 322.20
+2008,2008-09,Bachelor's,White,1144628,641232,NCES Digest 2024 table 322.20
+2008,2008-09,Bachelor's,Nonresident,45893,23550,NCES Digest 2024 table 322.20
+2009,2009-10,Bachelor's,All students,1649919,943259,NCES Digest 2024 table 322.20
+2009,2009-10,Bachelor's,American Indian/Alaska Native,12405,7526,NCES Digest 2024 table 322.20
+2009,2009-10,Bachelor's,Asian/Pacific Islander,117391,64026,NCES Digest 2024 table 322.20
+2009,2009-10,Bachelor's,Black,164789,108653,NCES Digest 2024 table 322.20
+2009,2009-10,Bachelor's,Hispanic,140426,85287,NCES Digest 2024 table 322.20
+2009,2009-10,Bachelor's,White,1167322,653611,NCES Digest 2024 table 322.20
+2009,2009-10,Bachelor's,Nonresident,47586,24156,NCES Digest 2024 table 322.20
+2010,2010-11,Bachelor's,All students,1716053,981894,NCES Digest 2024 table 322.20
+2010,2010-11,Bachelor's,American Indian/Alaska Native,11935,7137,NCES Digest 2024 table 322.20
+2010,2010-11,Bachelor's,Asian/Pacific Islander,121118,65797,NCES Digest 2024 table 322.20
+2010,2010-11,Bachelor's,Asian,116822,63220,NCES Digest 2024 table 322.20
+2010,2010-11,Bachelor's,Pacific Islander,4296,2577,NCES Digest 2024 table 322.20
+2010,2010-11,Bachelor's,Black,172731,113716,NCES Digest 2024 table 322.20
+2010,2010-11,Bachelor's,Hispanic,154450,93581,NCES Digest 2024 table 322.20
+2010,2010-11,Bachelor's,White,1182690,662698,NCES Digest 2024 table 322.20
+2010,2010-11,Bachelor's,Two or more races,20589,12561,NCES Digest 2024 table 322.20
+2010,2010-11,Bachelor's,Nonresident,52540,26404,NCES Digest 2024 table 322.20
+2011,2011-12,Bachelor's,All students,1792163,1026391,NCES Digest 2024 table 322.20
+2011,2011-12,Bachelor's,American Indian/Alaska Native,11498,7022,NCES Digest 2024 table 322.20
+2011,2011-12,Bachelor's,Asian/Pacific Islander,126177,68656,NCES Digest 2024 table 322.20
+2011,2011-12,Bachelor's,Asian,121550,66025,NCES Digest 2024 table 322.20
+2011,2011-12,Bachelor's,Pacific Islander,4627,2631,NCES Digest 2024 table 322.20
+2011,2011-12,Bachelor's,Black,185916,122180,NCES Digest 2024 table 322.20
+2011,2011-12,Bachelor's,Hispanic,169736,102653,NCES Digest 2024 table 322.20
+2011,2011-12,Bachelor's,White,1212417,679954,NCES Digest 2024 table 322.20
+2011,2011-12,Bachelor's,Two or more races,27234,16289,NCES Digest 2024 table 322.20
+2011,2011-12,Bachelor's,Nonresident,59185,29637,NCES Digest 2024 table 322.20
+2012,2012-13,Bachelor's,All students,1840381,1052973,NCES Digest 2024 table 322.20
+2012,2012-13,Bachelor's,American Indian/Alaska Native,11432,6821,NCES Digest 2024 table 322.20
+2012,2012-13,Bachelor's,Asian/Pacific Islander,130129,70323,NCES Digest 2024 table 322.20
+2012,2012-13,Bachelor's,Asian,125074,67514,NCES Digest 2024 table 322.20
+2012,2012-13,Bachelor's,Pacific Islander,5055,2809,NCES Digest 2024 table 322.20
+2012,2012-13,Bachelor's,Black,191233,123882,NCES Digest 2024 table 322.20
+2012,2012-13,Bachelor's,Hispanic,186677,112610,NCES Digest 2024 table 322.20
+2012,2012-13,Bachelor's,White,1221908,686550,NCES Digest 2024 table 322.20
+2012,2012-13,Bachelor's,Two or more races,34128,20294,NCES Digest 2024 table 322.20
+2012,2012-13,Bachelor's,Nonresident,64874,32493,NCES Digest 2024 table 322.20
+2013,2013-14,Bachelor's,All students,1870150,1068245,NCES Digest 2024 table 322.20
+2013,2013-14,Bachelor's,American Indian/Alaska Native,10784,6613,NCES Digest 2024 table 322.20
+2013,2013-14,Bachelor's,Asian/Pacific Islander,131662,71818,NCES Digest 2024 table 322.20
+2013,2013-14,Bachelor's,Asian,126495,68881,NCES Digest 2024 table 322.20
+2013,2013-14,Bachelor's,Pacific Islander,5167,2937,NCES Digest 2024 table 322.20
+2013,2013-14,Bachelor's,Black,191437,123147,NCES Digest 2024 table 322.20
+2013,2013-14,Bachelor's,Hispanic,202425,122113,NCES Digest 2024 table 322.20
+2013,2013-14,Bachelor's,White,1218998,682989,NCES Digest 2024 table 322.20
+2013,2013-14,Bachelor's,Two or more races,45422,27285,NCES Digest 2024 table 322.20
+2013,2013-14,Bachelor's,Nonresident,69422,34280,NCES Digest 2024 table 322.20
+2014,2014-15,Bachelor's,All students,1894969,1082276,NCES Digest 2024 table 322.20
+2014,2014-15,Bachelor's,American Indian/Alaska Native,10202,6141,NCES Digest 2024 table 322.20
+2014,2014-15,Bachelor's,Asian/Pacific Islander,133916,72836,NCES Digest 2024 table 322.20
+2014,2014-15,Bachelor's,Asian,128927,70079,NCES Digest 2024 table 322.20
+2014,2014-15,Bachelor's,Pacific Islander,4989,2757,NCES Digest 2024 table 322.20
+2014,2014-15,Bachelor's,Black,192829,123513,NCES Digest 2024 table 322.20
+2014,2014-15,Bachelor's,Hispanic,218098,131217,NCES Digest 2024 table 322.20
+2014,2014-15,Bachelor's,White,1210071,679653,NCES Digest 2024 table 322.20
+2014,2014-15,Bachelor's,Two or more races,54215,31970,NCES Digest 2024 table 322.20
+2014,2014-15,Bachelor's,Nonresident,75638,36946,NCES Digest 2024 table 322.20
+2015,2015-16,Bachelor's,All students,1920750,1099004,NCES Digest 2024 table 322.20
+2015,2015-16,Bachelor's,American Indian/Alaska Native,9735,5913,NCES Digest 2024 table 322.20
+2015,2015-16,Bachelor's,Asian/Pacific Islander,138257,75075,NCES Digest 2024 table 322.20
+2015,2015-16,Bachelor's,Asian,133601,72460,NCES Digest 2024 table 322.20
+2015,2015-16,Bachelor's,Pacific Islander,4656,2615,NCES Digest 2024 table 322.20
+2015,2015-16,Bachelor's,Black,194408,124561,NCES Digest 2024 table 322.20
+2015,2015-16,Bachelor's,Hispanic,235190,142201,NCES Digest 2024 table 322.20
+2015,2015-16,Bachelor's,White,1197323,674489,NCES Digest 2024 table 322.20
+2015,2015-16,Bachelor's,Two or more races,61584,36427,NCES Digest 2024 table 322.20
+2015,2015-16,Bachelor's,Nonresident,84253,40338,NCES Digest 2024 table 322.20
+2016,2016-17,Bachelor's,All students,1956114,1120093,NCES Digest 2024 table 322.20
+2016,2016-17,Bachelor's,American Indian/Alaska Native,9589,5858,NCES Digest 2024 table 322.20
+2016,2016-17,Bachelor's,Asian/Pacific Islander,144093,78688,NCES Digest 2024 table 322.20
+2016,2016-17,Bachelor's,Asian,139541,76105,NCES Digest 2024 table 322.20
+2016,2016-17,Bachelor's,Pacific Islander,4552,2583,NCES Digest 2024 table 322.20
+2016,2016-17,Bachelor's,Black,196338,125770,NCES Digest 2024 table 322.20
+2016,2016-17,Bachelor's,Hispanic,252203,152859,NCES Digest 2024 table 322.20
+2016,2016-17,Bachelor's,White,1195977,674618,NCES Digest 2024 table 322.20
+2016,2016-17,Bachelor's,Two or more races,66532,39443,NCES Digest 2024 table 322.20
+2016,2016-17,Bachelor's,Nonresident,91382,42857,NCES Digest 2024 table 322.20
+2017,2017-18,Bachelor's,All students,1980665,1135686,NCES Digest 2024 table 322.20
+2017,2017-18,Bachelor's,American Indian/Alaska Native,9155,5650,NCES Digest 2024 table 322.20
+2017,2017-18,Bachelor's,Asian/Pacific Islander,150999,82803,NCES Digest 2024 table 322.20
+2017,2017-18,Bachelor's,Asian,146646,80363,NCES Digest 2024 table 322.20
+2017,2017-18,Bachelor's,Pacific Islander,4353,2440,NCES Digest 2024 table 322.20
+2017,2017-18,Bachelor's,Black,195014,124687,NCES Digest 2024 table 322.20
+2017,2017-18,Bachelor's,Hispanic,267070,162151,NCES Digest 2024 table 322.20
+2017,2017-18,Bachelor's,White,1189571,672957,NCES Digest 2024 table 322.20
+2017,2017-18,Bachelor's,Two or more races,70632,41732,NCES Digest 2024 table 322.20
+2017,2017-18,Bachelor's,Nonresident,98224,45706,NCES Digest 2024 table 322.20
+2018,2018-19,Bachelor's,All students,2013086,1155479,NCES Digest 2024 table 322.20
+2018,2018-19,Bachelor's,American Indian/Alaska Native,9167,5749,NCES Digest 2024 table 322.20
+2018,2018-19,Bachelor's,Asian/Pacific Islander,156099,85421,NCES Digest 2024 table 322.20
+2018,2018-19,Bachelor's,Asian,151619,82878,NCES Digest 2024 table 322.20
+2018,2018-19,Bachelor's,Pacific Islander,4480,2543,NCES Digest 2024 table 322.20
+2018,2018-19,Bachelor's,Black,196654,125853,NCES Digest 2024 table 322.20
+2018,2018-19,Bachelor's,Hispanic,285024,173567,NCES Digest 2024 table 322.20
+2018,2018-19,Bachelor's,White,1190080,673712,NCES Digest 2024 table 322.20
+2018,2018-19,Bachelor's,Two or more races,73665,43430,NCES Digest 2024 table 322.20
+2018,2018-19,Bachelor's,Nonresident,102397,47747,NCES Digest 2024 table 322.20
+2019,2019-20,Bachelor's,All students,2038682,1177298,NCES Digest 2024 table 322.20
+2019,2019-20,Bachelor's,American Indian/Alaska Native,9154,5810,NCES Digest 2024 table 322.20
+2019,2019-20,Bachelor's,Asian/Pacific Islander,161468,88552,NCES Digest 2024 table 322.20
+2019,2019-20,Bachelor's,Asian,157085,86080,NCES Digest 2024 table 322.20
+2019,2019-20,Bachelor's,Pacific Islander,4383,2472,NCES Digest 2024 table 322.20
+2019,2019-20,Bachelor's,Black,197491,127145,NCES Digest 2024 table 322.20
+2019,2019-20,Bachelor's,Hispanic,302663,185433,NCES Digest 2024 table 322.20
+2019,2019-20,Bachelor's,White,1184082,675003,NCES Digest 2024 table 322.20
+2019,2019-20,Bachelor's,Two or more races,77621,46001,NCES Digest 2024 table 322.20
+2019,2019-20,Bachelor's,Nonresident,106203,49354,NCES Digest 2024 table 322.20
+2020,2020-21,Bachelor's,All students,2066463,1205666,NCES Digest 2024 table 322.20
+2020,2020-21,Bachelor's,American Indian/Alaska Native,9542,6136,NCES Digest 2024 table 322.20
+2020,2020-21,Bachelor's,Asian/Pacific Islander,169289,93569,NCES Digest 2024 table 322.20
+2020,2020-21,Bachelor's,Asian,164870,91019,NCES Digest 2024 table 322.20
+2020,2020-21,Bachelor's,Pacific Islander,4419,2550,NCES Digest 2024 table 322.20
+2020,2020-21,Bachelor's,Black,206530,134443,NCES Digest 2024 table 322.20
+2020,2020-21,Bachelor's,Hispanic,324901,201627,NCES Digest 2024 table 322.20
+2020,2020-21,Bachelor's,White,1172068,673006,NCES Digest 2024 table 322.20
+2020,2020-21,Bachelor's,Two or more races,81386,48376,NCES Digest 2024 table 322.20
+2020,2020-21,Bachelor's,Nonresident,102747,48509,NCES Digest 2024 table 322.20
+2021,2021-22,Bachelor's,All students,2014809,1179578,NCES Digest 2024 table 322.20
+2021,2021-22,Bachelor's,American Indian/Alaska Native,8913,5785,NCES Digest 2024 table 322.20
+2021,2021-22,Bachelor's,Asian/Pacific Islander,174544,96598,NCES Digest 2024 table 322.20
+2021,2021-22,Bachelor's,Asian,170223,94085,NCES Digest 2024 table 322.20
+2021,2021-22,Bachelor's,Pacific Islander,4321,2513,NCES Digest 2024 table 322.20
+2021,2021-22,Bachelor's,Black,200003,130455,NCES Digest 2024 table 322.20
+2021,2021-22,Bachelor's,Hispanic,325903,203002,NCES Digest 2024 table 322.20
+2021,2021-22,Bachelor's,White,1129410,650167,NCES Digest 2024 table 322.20
+2021,2021-22,Bachelor's,Two or more races,81645,48487,NCES Digest 2024 table 322.20
+2021,2021-22,Bachelor's,Nonresident,94391,45084,NCES Digest 2024 table 322.20
+2022,2022-23,Bachelor's,All students,1965343,1148354,NCES Digest 2024 table 322.20
+2022,2022-23,Bachelor's,American Indian/Alaska Native,8635,5603,NCES Digest 2024 table 322.20
+2022,2022-23,Bachelor's,Asian/Pacific Islander,173591,95823,NCES Digest 2024 table 322.20
+2022,2022-23,Bachelor's,Asian,169747,93591,NCES Digest 2024 table 322.20
+2022,2022-23,Bachelor's,Pacific Islander,3844,2232,NCES Digest 2024 table 322.20
+2022,2022-23,Bachelor's,Black,191599,124050,NCES Digest 2024 table 322.20
+2022,2022-23,Bachelor's,Hispanic,328999,204852,NCES Digest 2024 table 322.20
+2022,2022-23,Bachelor's,White,1092053,627588,NCES Digest 2024 table 322.20
+2022,2022-23,Bachelor's,Two or more races,82974,49271,NCES Digest 2024 table 322.20
+2022,2022-23,Bachelor's,Nonresident,87492,41167,NCES Digest 2024 table 322.20
+1976,1976-77,Master's,All students,323025,149935,NCES Digest 2024 table 323.20
+1976,1976-77,Master's,American Indian/Alaska Native,1018,453,NCES Digest 2024 table 323.20
+1976,1976-77,Master's,Asian/Pacific Islander,5127,1999,NCES Digest 2024 table 323.20
+1976,1976-77,Master's,Black,21252,13282,NCES Digest 2024 table 323.20
+1976,1976-77,Master's,Hispanic,6136,2808,NCES Digest 2024 table 323.20
+1976,1976-77,Master's,White,271402,127360,NCES Digest 2024 table 323.20
+1976,1976-77,Master's,Nonresident,17528,3858,NCES Digest 2024 table 323.20
+1980,1980-81,Master's,All students,302637,149658,NCES Digest 2024 table 323.20
+1980,1980-81,Master's,American Indian/Alaska Native,1044,537,NCES Digest 2024 table 323.20
+1980,1980-81,Master's,Asian/Pacific Islander,6348,2518,NCES Digest 2024 table 323.20
+1980,1980-81,Master's,Black,17436,11018,NCES Digest 2024 table 323.20
+1980,1980-81,Master's,Hispanic,6534,3379,NCES Digest 2024 table 323.20
+1980,1980-81,Master's,White,247475,126548,NCES Digest 2024 table 323.20
+1980,1980-81,Master's,Nonresident,22244,5479,NCES Digest 2024 table 323.20
+1990,1990-91,Master's,All students,342863,182021,NCES Digest 2024 table 323.20
+1990,1990-91,Master's,American Indian/Alaska Native,1189,694,NCES Digest 2024 table 323.20
+1990,1990-91,Master's,Asian/Pacific Islander,11869,5104,NCES Digest 2024 table 323.20
+1990,1990-91,Master's,Black,17023,10822,NCES Digest 2024 table 323.20
+1990,1990-91,Master's,Hispanic,8981,4964,NCES Digest 2024 table 323.20
+1990,1990-91,Master's,White,265927,147934,NCES Digest 2024 table 323.20
+1990,1990-91,Master's,Nonresident,37874,12503,NCES Digest 2024 table 323.20
+1999,1999-00,Master's,All students,463185,267056,NCES Digest 2024 table 323.20
+1999,1999-00,Master's,American Indian/Alaska Native,2263,1418,NCES Digest 2024 table 323.20
+1999,1999-00,Master's,Asian/Pacific Islander,23523,12224,NCES Digest 2024 table 323.20
+1999,1999-00,Master's,Black,36606,24964,NCES Digest 2024 table 323.20
+1999,1999-00,Master's,Hispanic,19379,11641,NCES Digest 2024 table 323.20
+1999,1999-00,Master's,White,324990,193769,NCES Digest 2024 table 323.20
+1999,1999-00,Master's,Nonresident,56424,23040,NCES Digest 2024 table 323.20
+2000,2000-01,Master's,All students,473502,275732,NCES Digest 2024 table 323.20
+2000,2000-01,Master's,American Indian/Alaska Native,2496,1571,NCES Digest 2024 table 323.20
+2000,2000-01,Master's,Asian/Pacific Islander,24544,12983,NCES Digest 2024 table 323.20
+2000,2000-01,Master's,Black,38853,26975,NCES Digest 2024 table 323.20
+2000,2000-01,Master's,Hispanic,21661,13290,NCES Digest 2024 table 323.20
+2000,2000-01,Master's,White,324211,195695,NCES Digest 2024 table 323.20
+2000,2000-01,Master's,Nonresident,61737,25218,NCES Digest 2024 table 323.20
+2008,2008-09,Master's,All students,662082,398567,NCES Digest 2024 table 323.20
+2008,2008-09,Master's,American Indian/Alaska Native,3777,2428,NCES Digest 2024 table 323.20
+2008,2008-09,Master's,Asian/Pacific Islander,40510,21645,NCES Digest 2024 table 323.20
+2008,2008-09,Master's,Black,70772,50626,NCES Digest 2024 table 323.20
+2008,2008-09,Master's,Hispanic,39567,25253,NCES Digest 2024 table 323.20
+2008,2008-09,Master's,White,427713,264850,NCES Digest 2024 table 323.20
+2008,2008-09,Master's,Nonresident,79743,33765,NCES Digest 2024 table 323.20
+2009,2009-10,Master's,All students,693313,417996,NCES Digest 2024 table 323.20
+2009,2009-10,Master's,American Indian/Alaska Native,3965,2546,NCES Digest 2024 table 323.20
+2009,2009-10,Master's,Asian/Pacific Islander,42520,23097,NCES Digest 2024 table 323.20
+2009,2009-10,Master's,Black,76472,54351,NCES Digest 2024 table 323.20
+2009,2009-10,Master's,Hispanic,43603,28049,NCES Digest 2024 table 323.20
+2009,2009-10,Master's,White,445158,274915,NCES Digest 2024 table 323.20
+2009,2009-10,Master's,Nonresident,81595,35038,NCES Digest 2024 table 323.20
+2010,2010-11,Master's,All students,730922,439242,NCES Digest 2024 table 323.20
+2010,2010-11,Master's,American Indian/Alaska Native,3946,2537,NCES Digest 2024 table 323.20
+2010,2010-11,Master's,Asian/Pacific Islander,43482,23564,NCES Digest 2024 table 323.20
+2010,2010-11,Master's,Asian,42136,22760,NCES Digest 2024 table 323.20
+2010,2010-11,Master's,Pacific Islander,1346,804,NCES Digest 2024 table 323.20
+2010,2010-11,Master's,Black,80742,56996,NCES Digest 2024 table 323.20
+2010,2010-11,Master's,Hispanic,46823,29640,NCES Digest 2024 table 323.20
+2010,2010-11,Master's,White,462922,285136,NCES Digest 2024 table 323.20
+2010,2010-11,Master's,Two or more races,6597,4057,NCES Digest 2024 table 323.20
+2010,2010-11,Master's,Nonresident,86410,37312,NCES Digest 2024 table 323.20
+2011,2011-12,Master's,All students,755967,453483,NCES Digest 2024 table 323.20
+2011,2011-12,Master's,American Indian/Alaska Native,3681,2383,NCES Digest 2024 table 323.20
+2011,2011-12,Master's,Asian/Pacific Islander,45379,24628,NCES Digest 2024 table 323.20
+2011,2011-12,Master's,Asian,43747,23614,NCES Digest 2024 table 323.20
+2011,2011-12,Master's,Pacific Islander,1632,1014,NCES Digest 2024 table 323.20
+2011,2011-12,Master's,Black,86007,60723,NCES Digest 2024 table 323.20
+2011,2011-12,Master's,Hispanic,50994,32361,NCES Digest 2024 table 323.20
+2011,2011-12,Master's,White,470822,287600,NCES Digest 2024 table 323.20
+2011,2011-12,Master's,Two or more races,9823,6305,NCES Digest 2024 table 323.20
+2011,2011-12,Master's,Nonresident,89261,39483,NCES Digest 2024 table 323.20
+2012,2012-13,Master's,All students,751718,450166,NCES Digest 2024 table 323.20
+2012,2012-13,Master's,American Indian/Alaska Native,3693,2413,NCES Digest 2024 table 323.20
+2012,2012-13,Master's,Asian/Pacific Islander,44906,24450,NCES Digest 2024 table 323.20
+2012,2012-13,Master's,Asian,43100,23363,NCES Digest 2024 table 323.20
+2012,2012-13,Master's,Pacific Islander,1806,1087,NCES Digest 2024 table 323.20
+2012,2012-13,Master's,Black,87989,61572,NCES Digest 2024 table 323.20
+2012,2012-13,Master's,Hispanic,52991,33550,NCES Digest 2024 table 323.20
+2012,2012-13,Master's,White,455896,278688,NCES Digest 2024 table 323.20
+2012,2012-13,Master's,Two or more races,11794,7322,NCES Digest 2024 table 323.20
+2012,2012-13,Master's,Nonresident,94449,42171,NCES Digest 2024 table 323.20
+2013,2013-14,Master's,All students,754582,451736,NCES Digest 2024 table 323.20
+2013,2013-14,Master's,American Indian/Alaska Native,3512,2293,NCES Digest 2024 table 323.20
+2013,2013-14,Master's,Asian/Pacific Islander,44533,24578,NCES Digest 2024 table 323.20
+2013,2013-14,Master's,Asian,42754,23493,NCES Digest 2024 table 323.20
+2013,2013-14,Master's,Pacific Islander,1779,1085,NCES Digest 2024 table 323.20
+2013,2013-14,Master's,Black,88606,61998,NCES Digest 2024 table 323.20
+2013,2013-14,Master's,Hispanic,55962,35397,NCES Digest 2024 table 323.20
+2013,2013-14,Master's,White,444771,271468,NCES Digest 2024 table 323.20
+2013,2013-14,Master's,Two or more races,13417,8527,NCES Digest 2024 table 323.20
+2013,2013-14,Master's,Nonresident,103781,47475,NCES Digest 2024 table 323.20
+2014,2014-15,Master's,All students,758804,452189,NCES Digest 2024 table 323.20
+2014,2014-15,Master's,American Indian/Alaska Native,3410,2187,NCES Digest 2024 table 323.20
+2014,2014-15,Master's,Asian/Pacific Islander,44489,24912,NCES Digest 2024 table 323.20
+2014,2014-15,Master's,Asian,42884,23945,NCES Digest 2024 table 323.20
+2014,2014-15,Master's,Pacific Islander,1605,967,NCES Digest 2024 table 323.20
+2014,2014-15,Master's,Black,87288,60993,NCES Digest 2024 table 323.20
+2014,2014-15,Master's,Hispanic,58752,37368,NCES Digest 2024 table 323.20
+2014,2014-15,Master's,White,433096,264945,NCES Digest 2024 table 323.20
+2014,2014-15,Master's,Two or more races,14628,9190,NCES Digest 2024 table 323.20
+2014,2014-15,Master's,Nonresident,117141,52594,NCES Digest 2024 table 323.20
+2015,2015-16,Master's,All students,785757,465183,NCES Digest 2024 table 323.20
+2015,2015-16,Master's,American Indian/Alaska Native,3538,2309,NCES Digest 2024 table 323.20
+2015,2015-16,Master's,Asian/Pacific Islander,45921,25850,NCES Digest 2024 table 323.20
+2015,2015-16,Master's,Asian,44335,24873,NCES Digest 2024 table 323.20
+2015,2015-16,Master's,Pacific Islander,1586,977,NCES Digest 2024 table 323.20
+2015,2015-16,Master's,Black,88786,61762,NCES Digest 2024 table 323.20
+2015,2015-16,Master's,Hispanic,63060,40311,NCES Digest 2024 table 323.20
+2015,2015-16,Master's,White,431885,265724,NCES Digest 2024 table 323.20
+2015,2015-16,Master's,Two or more races,16589,10460,NCES Digest 2024 table 323.20
+2015,2015-16,Master's,Nonresident,135978,58767,NCES Digest 2024 table 323.20
+2016,2016-17,Master's,All students,804542,477685,NCES Digest 2024 table 323.20
+2016,2016-17,Master's,American Indian/Alaska Native,3397,2246,NCES Digest 2024 table 323.20
+2016,2016-17,Master's,Asian/Pacific Islander,47810,27117,NCES Digest 2024 table 323.20
+2016,2016-17,Master's,Asian,46225,26122,NCES Digest 2024 table 323.20
+2016,2016-17,Master's,Pacific Islander,1585,995,NCES Digest 2024 table 323.20
+2016,2016-17,Master's,Black,89577,62599,NCES Digest 2024 table 323.20
+2016,2016-17,Master's,Hispanic,67026,43277,NCES Digest 2024 table 323.20
+2016,2016-17,Master's,White,433638,268904,NCES Digest 2024 table 323.20
+2016,2016-17,Master's,Two or more races,17674,11221,NCES Digest 2024 table 323.20
+2016,2016-17,Master's,Nonresident,145420,62321,NCES Digest 2024 table 323.20
+2017,2017-18,Master's,All students,820242,493335,NCES Digest 2024 table 323.20
+2017,2017-18,Master's,American Indian/Alaska Native,3318,2242,NCES Digest 2024 table 323.20
+2017,2017-18,Master's,Asian/Pacific Islander,50116,28839,NCES Digest 2024 table 323.20
+2017,2017-18,Master's,Asian,48504,27811,NCES Digest 2024 table 323.20
+2017,2017-18,Master's,Pacific Islander,1612,1028,NCES Digest 2024 table 323.20
+2017,2017-18,Master's,Black,91282,63731,NCES Digest 2024 table 323.20
+2017,2017-18,Master's,Hispanic,72443,47195,NCES Digest 2024 table 323.20
+2017,2017-18,Master's,White,439124,274395,NCES Digest 2024 table 323.20
+2017,2017-18,Master's,Two or more races,18900,12223,NCES Digest 2024 table 323.20
+2017,2017-18,Master's,Nonresident,145059,64710,NCES Digest 2024 table 323.20
+2018,2018-19,Master's,All students,833792,507591,NCES Digest 2024 table 323.20
+2018,2018-19,Master's,American Indian/Alaska Native,3452,2353,NCES Digest 2024 table 323.20
+2018,2018-19,Master's,Asian/Pacific Islander,52200,30301,NCES Digest 2024 table 323.20
+2018,2018-19,Master's,Asian,50689,29353,NCES Digest 2024 table 323.20
+2018,2018-19,Master's,Pacific Islander,1511,948,NCES Digest 2024 table 323.20
+2018,2018-19,Master's,Black,93123,65525,NCES Digest 2024 table 323.20
+2018,2018-19,Master's,Hispanic,78876,51519,NCES Digest 2024 table 323.20
+2018,2018-19,Master's,White,447433,282072,NCES Digest 2024 table 323.20
+2018,2018-19,Master's,Two or more races,20544,13032,NCES Digest 2024 table 323.20
+2018,2018-19,Master's,Nonresident,138164,62789,NCES Digest 2024 table 323.20
+2019,2019-20,Master's,All students,843531,517820,NCES Digest 2024 table 323.20
+2019,2019-20,Master's,American Indian/Alaska Native,3549,2407,NCES Digest 2024 table 323.20
+2019,2019-20,Master's,Asian/Pacific Islander,54688,31948,NCES Digest 2024 table 323.20
+2019,2019-20,Master's,Asian,53033,30880,NCES Digest 2024 table 323.20
+2019,2019-20,Master's,Pacific Islander,1655,1068,NCES Digest 2024 table 323.20
+2019,2019-20,Master's,Black,92778,65253,NCES Digest 2024 table 323.20
+2019,2019-20,Master's,Hispanic,84570,55965,NCES Digest 2024 table 323.20
+2019,2019-20,Master's,White,448447,285155,NCES Digest 2024 table 323.20
+2019,2019-20,Master's,Two or more races,22132,14245,NCES Digest 2024 table 323.20
+2019,2019-20,Master's,Nonresident,137367,62847,NCES Digest 2024 table 323.20
+2020,2020-21,Master's,All students,866932,536205,NCES Digest 2024 table 323.20
+2020,2020-21,Master's,American Indian/Alaska Native,3783,2646,NCES Digest 2024 table 323.20
+2020,2020-21,Master's,Asian/Pacific Islander,58386,34283,NCES Digest 2024 table 323.20
+2020,2020-21,Master's,Asian,56716,33194,NCES Digest 2024 table 323.20
+2020,2020-21,Master's,Pacific Islander,1670,1089,NCES Digest 2024 table 323.20
+2020,2020-21,Master's,Black,98239,69100,NCES Digest 2024 table 323.20
+2020,2020-21,Master's,Hispanic,93344,62043,NCES Digest 2024 table 323.20
+2020,2020-21,Master's,White,460270,293807,NCES Digest 2024 table 323.20
+2020,2020-21,Master's,Two or more races,23205,15095,NCES Digest 2024 table 323.20
+2020,2020-21,Master's,Nonresident,129705,59231,NCES Digest 2024 table 323.20
+2021,2021-22,Master's,All students,880338,551437,NCES Digest 2024 table 323.20
+2021,2021-22,Master's,American Indian/Alaska Native,3722,2549,NCES Digest 2024 table 323.20
+2021,2021-22,Master's,Asian/Pacific Islander,64151,38110,NCES Digest 2024 table 323.20
+2021,2021-22,Master's,Asian,62436,36996,NCES Digest 2024 table 323.20
+2021,2021-22,Master's,Pacific Islander,1715,1114,NCES Digest 2024 table 323.20
+2021,2021-22,Master's,Black,99086,69583,NCES Digest 2024 table 323.20
+2021,2021-22,Master's,Hispanic,101332,67726,NCES Digest 2024 table 323.20
+2021,2021-22,Master's,White,470852,302726,NCES Digest 2024 table 323.20
+2021,2021-22,Master's,Two or more races,24974,16164,NCES Digest 2024 table 323.20
+2021,2021-22,Master's,Nonresident,116221,54579,NCES Digest 2024 table 323.20
+2022,2022-23,Master's,All students,933080,571706,NCES Digest 2024 table 323.20
+2022,2022-23,Master's,American Indian/Alaska Native,3631,2463,NCES Digest 2024 table 323.20
+2022,2022-23,Master's,Asian/Pacific Islander,68646,40874,NCES Digest 2024 table 323.20
+2022,2022-23,Master's,Asian,66992,39844,NCES Digest 2024 table 323.20
+2022,2022-23,Master's,Pacific Islander,1654,1030,NCES Digest 2024 table 323.20
+2022,2022-23,Master's,Black,96629,67719,NCES Digest 2024 table 323.20
+2022,2022-23,Master's,Hispanic,105214,70283,NCES Digest 2024 table 323.20
+2022,2022-23,Master's,White,464811,298741,NCES Digest 2024 table 323.20
+2022,2022-23,Master's,Two or more races,26617,17188,NCES Digest 2024 table 323.20
+2022,2022-23,Master's,Nonresident,167532,74438,NCES Digest 2024 table 323.20
+1976,1976-77,Doctorate,All students,91730,19521,NCES Digest 2024 table 324.20
+1976,1976-77,Doctorate,American Indian/Alaska Native,240,58,NCES Digest 2024 table 324.20
+1976,1976-77,Doctorate,Asian/Pacific Islander,1674,363,NCES Digest 2024 table 324.20
+1976,1976-77,Doctorate,Black,3575,1237,NCES Digest 2024 table 324.20
+1976,1976-77,Doctorate,Hispanic,1533,317,NCES Digest 2024 table 324.20
+1976,1976-77,Doctorate,White,79932,16955,NCES Digest 2024 table 324.20
+1976,1976-77,Doctorate,Nonresident,4264,579,NCES Digest 2024 table 324.20
+1980,1980-81,Doctorate,All students,98016,28449,NCES Digest 2024 table 324.20
+1980,1980-81,Doctorate,American Indian/Alaska Native,312,89,NCES Digest 2024 table 324.20
+1980,1980-81,Doctorate,Asian/Pacific Islander,2267,678,NCES Digest 2024 table 324.20
+1980,1980-81,Doctorate,Black,3893,1687,NCES Digest 2024 table 324.20
+1980,1980-81,Doctorate,Hispanic,1924,586,NCES Digest 2024 table 324.20
+1980,1980-81,Doctorate,White,84200,24626,NCES Digest 2024 table 324.20
+1980,1980-81,Doctorate,Nonresident,4685,762,NCES Digest 2024 table 324.20
+1990,1990-91,Doctorate,All students,105547,41305,NCES Digest 2024 table 324.20
+1990,1990-91,Doctorate,American Indian/Alaska Native,356,160,NCES Digest 2024 table 324.20
+1990,1990-91,Doctorate,Asian/Pacific Islander,5120,2082,NCES Digest 2024 table 324.20
+1990,1990-91,Doctorate,Black,4429,2438,NCES Digest 2024 table 324.20
+1990,1990-91,Doctorate,Hispanic,3210,1375,NCES Digest 2024 table 324.20
+1990,1990-91,Doctorate,White,81791,32979,NCES Digest 2024 table 324.20
+1990,1990-91,Doctorate,Nonresident,10641,2271,NCES Digest 2024 table 324.20
+1999,1999-00,Doctorate,All students,118736,53806,NCES Digest 2024 table 324.20
+1999,1999-00,Doctorate,American Indian/Alaska Native,708,375,NCES Digest 2024 table 324.20
+1999,1999-00,Doctorate,Asian/Pacific Islander,10682,5215,NCES Digest 2024 table 324.20
+1999,1999-00,Doctorate,Black,7078,4316,NCES Digest 2024 table 324.20
+1999,1999-00,Doctorate,Hispanic,5042,2440,NCES Digest 2024 table 324.20
+1999,1999-00,Doctorate,White,82984,37676,NCES Digest 2024 table 324.20
+1999,1999-00,Doctorate,Nonresident,12242,3784,NCES Digest 2024 table 324.20
+2000,2000-01,Doctorate,All students,119585,55414,NCES Digest 2024 table 324.20
+2000,2000-01,Doctorate,American Indian/Alaska Native,705,359,NCES Digest 2024 table 324.20
+2000,2000-01,Doctorate,Asian/Pacific Islander,11587,5828,NCES Digest 2024 table 324.20
+2000,2000-01,Doctorate,Black,7035,4380,NCES Digest 2024 table 324.20
+2000,2000-01,Doctorate,Hispanic,5204,2640,NCES Digest 2024 table 324.20
+2000,2000-01,Doctorate,White,82321,38190,NCES Digest 2024 table 324.20
+2000,2000-01,Doctorate,Nonresident,12733,4017,NCES Digest 2024 table 324.20
+2008,2008-09,Doctorate,All students,154564,78890,NCES Digest 2024 table 324.20
+2008,2008-09,Doctorate,American Indian/Alaska Native,978,518,NCES Digest 2024 table 324.20
+2008,2008-09,Doctorate,Asian/Pacific Islander,15840,8926,NCES Digest 2024 table 324.20
+2008,2008-09,Doctorate,Black,10188,6657,NCES Digest 2024 table 324.20
+2008,2008-09,Doctorate,Hispanic,7497,4109,NCES Digest 2024 table 324.20
+2008,2008-09,Doctorate,White,101400,51520,NCES Digest 2024 table 324.20
+2008,2008-09,Doctorate,Nonresident,18661,7160,NCES Digest 2024 table 324.20
+2009,2009-10,Doctorate,All students,158590,81980,NCES Digest 2024 table 324.20
+2009,2009-10,Doctorate,American Indian/Alaska Native,952,522,NCES Digest 2024 table 324.20
+2009,2009-10,Doctorate,Asian/Pacific Islander,16560,9376,NCES Digest 2024 table 324.20
+2009,2009-10,Doctorate,Black,10413,6804,NCES Digest 2024 table 324.20
+2009,2009-10,Doctorate,Hispanic,8085,4443,NCES Digest 2024 table 324.20
+2009,2009-10,Doctorate,White,104419,53712,NCES Digest 2024 table 324.20
+2009,2009-10,Doctorate,Nonresident,18161,7123,NCES Digest 2024 table 324.20
+2010,2010-11,Doctorate,All students,163827,84155,NCES Digest 2024 table 324.20
+2010,2010-11,Doctorate,American Indian/Alaska Native,947,493,NCES Digest 2024 table 324.20
+2010,2010-11,Doctorate,Asian/Pacific Islander,17078,9533,NCES Digest 2024 table 324.20
+2010,2010-11,Doctorate,Asian,16730,9351,NCES Digest 2024 table 324.20
+2010,2010-11,Doctorate,Pacific Islander,348,182,NCES Digest 2024 table 324.20
+2010,2010-11,Doctorate,Black,10934,7096,NCES Digest 2024 table 324.20
+2010,2010-11,Doctorate,Hispanic,8662,4672,NCES Digest 2024 table 324.20
+2010,2010-11,Doctorate,White,105990,54302,NCES Digest 2024 table 324.20
+2010,2010-11,Doctorate,Two or more races,1251,694,NCES Digest 2024 table 324.20
+2010,2010-11,Doctorate,Nonresident,18965,7365,NCES Digest 2024 table 324.20
+2011,2011-12,Doctorate,All students,170217,87547,NCES Digest 2024 table 324.20
+2011,2011-12,Doctorate,American Indian/Alaska Native,915,497,NCES Digest 2024 table 324.20
+2011,2011-12,Doctorate,Asian/Pacific Islander,17896,10104,NCES Digest 2024 table 324.20
+2011,2011-12,Doctorate,Asian,17562,9931,NCES Digest 2024 table 324.20
+2011,2011-12,Doctorate,Pacific Islander,334,173,NCES Digest 2024 table 324.20
+2011,2011-12,Doctorate,Black,11794,7673,NCES Digest 2024 table 324.20
+2011,2011-12,Doctorate,Hispanic,9223,5005,NCES Digest 2024 table 324.20
+2011,2011-12,Doctorate,White,109365,55877,NCES Digest 2024 table 324.20
+2011,2011-12,Doctorate,Two or more races,1571,870,NCES Digest 2024 table 324.20
+2011,2011-12,Doctorate,Nonresident,19453,7521,NCES Digest 2024 table 324.20
+2012,2012-13,Doctorate,All students,175026,89946,NCES Digest 2024 table 324.20
+2012,2012-13,Doctorate,American Indian/Alaska Native,900,500,NCES Digest 2024 table 324.20
+2012,2012-13,Doctorate,Asian/Pacific Islander,18406,10216,NCES Digest 2024 table 324.20
+2012,2012-13,Doctorate,Asian,18020,10011,NCES Digest 2024 table 324.20
+2012,2012-13,Doctorate,Pacific Islander,386,205,NCES Digest 2024 table 324.20
+2012,2012-13,Doctorate,Black,12085,7775,NCES Digest 2024 table 324.20
+2012,2012-13,Doctorate,Hispanic,10108,5635,NCES Digest 2024 table 324.20
+2012,2012-13,Doctorate,White,110759,56563,NCES Digest 2024 table 324.20
+2012,2012-13,Doctorate,Two or more races,2440,1355,NCES Digest 2024 table 324.20
+2012,2012-13,Doctorate,Nonresident,20328,7902,NCES Digest 2024 table 324.20
+2013,2013-14,Doctorate,All students,177587,92002,NCES Digest 2024 table 324.20
+2013,2013-14,Doctorate,American Indian/Alaska Native,861,496,NCES Digest 2024 table 324.20
+2013,2013-14,Doctorate,Asian/Pacific Islander,19118,10848,NCES Digest 2024 table 324.20
+2013,2013-14,Doctorate,Asian,18791,10673,NCES Digest 2024 table 324.20
+2013,2013-14,Doctorate,Pacific Islander,327,175,NCES Digest 2024 table 324.20
+2013,2013-14,Doctorate,Black,12621,8111,NCES Digest 2024 table 324.20
+2013,2013-14,Doctorate,Hispanic,10665,5877,NCES Digest 2024 table 324.20
+2013,2013-14,Doctorate,White,110157,56783,NCES Digest 2024 table 324.20
+2013,2013-14,Doctorate,Two or more races,2966,1669,NCES Digest 2024 table 324.20
+2013,2013-14,Doctorate,Nonresident,21199,8218,NCES Digest 2024 table 324.20
+2014,2014-15,Doctorate,All students,178548,93626,NCES Digest 2024 table 324.20
+2014,2014-15,Doctorate,American Indian/Alaska Native,884,474,NCES Digest 2024 table 324.20
+2014,2014-15,Doctorate,Asian/Pacific Islander,19186,10856,NCES Digest 2024 table 324.20
+2014,2014-15,Doctorate,Asian,18872,10673,NCES Digest 2024 table 324.20
+2014,2014-15,Doctorate,Pacific Islander,314,183,NCES Digest 2024 table 324.20
+2014,2014-15,Doctorate,Black,13272,8808,NCES Digest 2024 table 324.20
+2014,2014-15,Doctorate,Hispanic,11263,6252,NCES Digest 2024 table 324.20
+2014,2014-15,Doctorate,White,108914,56845,NCES Digest 2024 table 324.20
+2014,2014-15,Doctorate,Two or more races,3670,1992,NCES Digest 2024 table 324.20
+2014,2014-15,Doctorate,Nonresident,21359,8399,NCES Digest 2024 table 324.20
+2015,2015-16,Doctorate,All students,178134,93894,NCES Digest 2024 table 324.20
+2015,2015-16,Doctorate,American Indian/Alaska Native,811,440,NCES Digest 2024 table 324.20
+2015,2015-16,Doctorate,Asian/Pacific Islander,19614,10982,NCES Digest 2024 table 324.20
+2015,2015-16,Doctorate,Asian,19283,10792,NCES Digest 2024 table 324.20
+2015,2015-16,Doctorate,Pacific Islander,331,190,NCES Digest 2024 table 324.20
+2015,2015-16,Doctorate,Black,13377,8813,NCES Digest 2024 table 324.20
+2015,2015-16,Doctorate,Hispanic,11781,6659,NCES Digest 2024 table 324.20
+2015,2015-16,Doctorate,White,107235,56541,NCES Digest 2024 table 324.20
+2015,2015-16,Doctorate,Two or more races,3782,2064,NCES Digest 2024 table 324.20
+2015,2015-16,Doctorate,Nonresident,21534,8395,NCES Digest 2024 table 324.20
+2016,2016-17,Doctorate,All students,181357,96708,NCES Digest 2024 table 324.20
+2016,2016-17,Doctorate,American Indian/Alaska Native,747,440,NCES Digest 2024 table 324.20
+2016,2016-17,Doctorate,Asian/Pacific Islander,20345,11439,NCES Digest 2024 table 324.20
+2016,2016-17,Doctorate,Asian,20017,11235,NCES Digest 2024 table 324.20
+2016,2016-17,Doctorate,Pacific Islander,328,204,NCES Digest 2024 table 324.20
+2016,2016-17,Doctorate,Black,14070,9276,NCES Digest 2024 table 324.20
+2016,2016-17,Doctorate,Hispanic,12493,7072,NCES Digest 2024 table 324.20
+2016,2016-17,Doctorate,White,107444,57442,NCES Digest 2024 table 324.20
+2016,2016-17,Doctorate,Two or more races,4166,2386,NCES Digest 2024 table 324.20
+2016,2016-17,Doctorate,Nonresident,22092,8653,NCES Digest 2024 table 324.20
+2017,2017-18,Doctorate,All students,183734,98345,NCES Digest 2024 table 324.20
+2017,2017-18,Doctorate,American Indian/Alaska Native,707,398,NCES Digest 2024 table 324.20
+2017,2017-18,Doctorate,Asian/Pacific Islander,20693,11722,NCES Digest 2024 table 324.20
+2017,2017-18,Doctorate,Asian,20378,11521,NCES Digest 2024 table 324.20
+2017,2017-18,Doctorate,Pacific Islander,315,201,NCES Digest 2024 table 324.20
+2017,2017-18,Doctorate,Black,14230,9279,NCES Digest 2024 table 324.20
+2017,2017-18,Doctorate,Hispanic,13225,7387,NCES Digest 2024 table 324.20
+2017,2017-18,Doctorate,White,107237,57682,NCES Digest 2024 table 324.20
+2017,2017-18,Doctorate,Two or more races,4490,2628,NCES Digest 2024 table 324.20
+2017,2017-18,Doctorate,Nonresident,23152,9249,NCES Digest 2024 table 324.20
+2018,2018-19,Doctorate,All students,187577,101806,NCES Digest 2024 table 324.20
+2018,2018-19,Doctorate,American Indian/Alaska Native,721,414,NCES Digest 2024 table 324.20
+2018,2018-19,Doctorate,Asian/Pacific Islander,21035,12060,NCES Digest 2024 table 324.20
+2018,2018-19,Doctorate,Asian,20748,11894,NCES Digest 2024 table 324.20
+2018,2018-19,Doctorate,Pacific Islander,287,166,NCES Digest 2024 table 324.20
+2018,2018-19,Doctorate,Black,15119,10043,NCES Digest 2024 table 324.20
+2018,2018-19,Doctorate,Hispanic,14145,8121,NCES Digest 2024 table 324.20
+2018,2018-19,Doctorate,White,107570,58752,NCES Digest 2024 table 324.20
+2018,2018-19,Doctorate,Two or more races,5090,2953,NCES Digest 2024 table 324.20
+2018,2018-19,Doctorate,Nonresident,23897,9463,NCES Digest 2024 table 324.20
+2019,2019-20,Doctorate,All students,190133,104913,NCES Digest 2024 table 324.20
+2019,2019-20,Doctorate,American Indian/Alaska Native,674,412,NCES Digest 2024 table 324.20
+2019,2019-20,Doctorate,Asian/Pacific Islander,21609,12401,NCES Digest 2024 table 324.20
+2019,2019-20,Doctorate,Asian,21308,12208,NCES Digest 2024 table 324.20
+2019,2019-20,Doctorate,Pacific Islander,301,193,NCES Digest 2024 table 324.20
+2019,2019-20,Doctorate,Black,15719,10574,NCES Digest 2024 table 324.20
+2019,2019-20,Doctorate,Hispanic,14865,8678,NCES Digest 2024 table 324.20
+2019,2019-20,Doctorate,White,107823,60148,NCES Digest 2024 table 324.20
+2019,2019-20,Doctorate,Two or more races,5498,3250,NCES Digest 2024 table 324.20
+2019,2019-20,Doctorate,Nonresident,23945,9450,NCES Digest 2024 table 324.20
+2020,2020-21,Doctorate,All students,194052,108689,NCES Digest 2024 table 324.20
+2020,2020-21,Doctorate,American Indian/Alaska Native,690,410,NCES Digest 2024 table 324.20
+2020,2020-21,Doctorate,Asian/Pacific Islander,22529,13116,NCES Digest 2024 table 324.20
+2020,2020-21,Doctorate,Asian,22254,12963,NCES Digest 2024 table 324.20
+2020,2020-21,Doctorate,Pacific Islander,275,153,NCES Digest 2024 table 324.20
+2020,2020-21,Doctorate,Black,17042,11522,NCES Digest 2024 table 324.20
+2020,2020-21,Doctorate,Hispanic,16486,9825,NCES Digest 2024 table 324.20
+2020,2020-21,Doctorate,White,108057,60971,NCES Digest 2024 table 324.20
+2020,2020-21,Doctorate,Two or more races,5769,3479,NCES Digest 2024 table 324.20
+2020,2020-21,Doctorate,Nonresident,23479,9366,NCES Digest 2024 table 324.20
+2021,2021-22,Doctorate,All students,203900,116119,NCES Digest 2024 table 324.20
+2021,2021-22,Doctorate,American Indian/Alaska Native,724,447,NCES Digest 2024 table 324.20
+2021,2021-22,Doctorate,Asian/Pacific Islander,22860,13342,NCES Digest 2024 table 324.20
+2021,2021-22,Doctorate,Asian,22583,13176,NCES Digest 2024 table 324.20
+2021,2021-22,Doctorate,Pacific Islander,277,166,NCES Digest 2024 table 324.20
+2021,2021-22,Doctorate,Black,18491,12637,NCES Digest 2024 table 324.20
+2021,2021-22,Doctorate,Hispanic,17668,10540,NCES Digest 2024 table 324.20
+2021,2021-22,Doctorate,White,112602,65138,NCES Digest 2024 table 324.20
+2021,2021-22,Doctorate,Two or more races,6218,3686,NCES Digest 2024 table 324.20
+2021,2021-22,Doctorate,Nonresident,25337,10329,NCES Digest 2024 table 324.20
+2022,2022-23,Doctorate,All students,205239,119006,NCES Digest 2024 table 324.20
+2022,2022-23,Doctorate,American Indian/Alaska Native,695,436,NCES Digest 2024 table 324.20
+2022,2022-23,Doctorate,Asian/Pacific Islander,23564,14049,NCES Digest 2024 table 324.20
+2022,2022-23,Doctorate,Asian,23302,13898,NCES Digest 2024 table 324.20
+2022,2022-23,Doctorate,Pacific Islander,262,151,NCES Digest 2024 table 324.20
+2022,2022-23,Doctorate,Black,18788,12980,NCES Digest 2024 table 324.20
+2022,2022-23,Doctorate,Hispanic,18472,11167,NCES Digest 2024 table 324.20
+2022,2022-23,Doctorate,White,112116,66073,NCES Digest 2024 table 324.20
+2022,2022-23,Doctorate,Two or more races,6641,4079,NCES Digest 2024 table 324.20
+2022,2022-23,Doctorate,Nonresident,24963,10222,NCES Digest 2024 table 324.20

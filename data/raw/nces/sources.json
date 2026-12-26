@@ -8,7 +8,7 @@
       "edition": "d23",
       "title": "Degrees conferred by postsecondary institutions, by level of degree and sex of student: Selected years, 1869-70 through 2031-32",
       "url": "https://nces.ed.gov/programs/digest/d23/tables/dt23_318.10.asp",
-      "years": "1869-70 to 2031-32"
+      "rows": "1869-70 to 2031-32"
     },
     {
       "field": "Health",
@@ -17,7 +17,7 @@
       "edition": "d22",
       "title": "Degrees in the health professions and related programs conferred by postsecondary institutions, by level of degree and sex of student: Academic years 1959-60 through 2020-21",
       "url": "https://nces.ed.gov/programs/digest/d22/tables/dt22_325.60.asp",
-      "years": "1959-60 to 2020-21"
+      "rows": "1959-60 to 2020-21"
     },
     {
       "field": "Education",
@@ -26,7 +26,7 @@
       "edition": "d23",
       "title": "Degrees in education conferred by postsecondary institutions, by level of degree and sex of student: Selected academic years, 1949-50 through 2021-22",
       "url": "https://nces.ed.gov/programs/digest/d23/tables/dt23_325.40.asp",
-      "years": "1949-50 to 2021-22"
+      "rows": "1949-50 to 2021-22"
     },
     {
       "field": "Psychology",
@@ -35,7 +35,7 @@
       "edition": "d22",
       "title": "Degrees in psychology conferred by postsecondary institutions, by level of degree and sex of student: Selected academic years, 1949-50 through 2020-21",
       "url": "https://nces.ed.gov/programs/digest/d22/tables/dt22_325.80.asp",
-      "years": "1949-50 to 2020-21"
+      "rows": "1949-50 to 2020-21"
     },
     {
       "field": "Mathematics",
@@ -44,7 +44,7 @@
       "edition": "d22",
       "title": "Degrees in mathematics and statistics conferred by postsecondary institutions, by level of degree and sex of student: Selected academic years, 1949-50 through 2020-21",
       "url": "https://nces.ed.gov/programs/digest/d22/tables/dt22_325.65.asp",
-      "years": "1949-50 to 2020-21"
+      "rows": "1949-50 to 2020-21"
     },
     {
       "field": "Business",
@@ -53,7 +53,7 @@
       "edition": "d22",
       "title": "Degrees in business conferred by postsecondary institutions, by level of degree and sex of student: Selected academic years, 1955-56 through 2020-21",
       "url": "https://nces.ed.gov/programs/digest/d22/tables/dt22_325.25.asp",
-      "years": "1955-56 to 2020-21"
+      "rows": "1955-56 to 2020-21"
     },
     {
       "field": "Computer Science",
@@ -62,7 +62,7 @@
       "edition": "d23",
       "title": "Degrees in computer and information sciences conferred by postsecondary institutions, by level of degree and sex of student: Academic years 1964-65 through 2021-22",
       "url": "https://nces.ed.gov/programs/digest/d23/tables/dt23_325.35.asp",
-      "years": "1964-65 to 2021-22"
+      "rows": "1964-65 to 2021-22"
     },
     {
       "field": "Engineering",
@@ -71,7 +71,7 @@
       "edition": "d22",
       "title": "Degrees in engineering and engineering technologies conferred by postsecondary institutions, by level of degree and sex of student: Selected academic years, 1949-50 through 2020-21",
       "url": "https://nces.ed.gov/programs/digest/d22/tables/dt22_325.45.asp",
-      "years": "1949-50 to 2020-21"
+      "rows": "1949-50 to 2020-21"
     },
     {
       "field": "Agriculture",
@@ -80,7 +80,7 @@
       "edition": "d22",
       "title": "Degrees in agriculture and natural resources conferred by postsecondary institutions, by level of degree and sex of student: Academic years 1959-60 through 2020-21",
       "url": "https://nces.ed.gov/programs/digest/d22/tables/dt22_325.10.asp",
-      "years": "1959-60 to 2020-21"
+      "rows": "1959-60 to 2020-21"
     },
     {
       "field": "Architecture",
@@ -89,7 +89,7 @@
       "edition": "d19",
       "title": "Degrees in architecture and related services conferred by postsecondary institutions, by level of degree and sex of student: Selected years, 1949-50 through 2017-18",
       "url": "https://nces.ed.gov/programs/digest/d19/tables/dt19_325.15.asp",
-      "years": "1949-50 to 2017-18"
+      "rows": "1949-50 to 2017-18"
     },
     {
       "field": "Biology",
@@ -98,7 +98,7 @@
       "edition": "d22",
       "title": "Degrees in the biological and biomedical sciences conferred by postsecondary institutions, by level of degree and sex of student: Selected academic years, 1951-52 through 2020-21",
       "url": "https://nces.ed.gov/programs/digest/d22/tables/dt22_325.20.asp",
-      "years": "1951-52 to 2020-21"
+      "rows": "1951-52 to 2020-21"
     },
     {
       "field": "Communication",
@@ -107,7 +107,7 @@
       "edition": "d19",
       "title": "Degrees in communication, journalism, and related programs and in communications technologies conferred by postsecondary institutions, by level of degree and sex of student: 1970-71 through 2017-18",
       "url": "https://nces.ed.gov/programs/digest/d19/tables/dt19_325.30.asp",
-      "years": "1970-71 to 2017-18"
+      "rows": "1970-71 to 2017-18"
     },
     {
       "field": "English",
@@ -116,7 +116,7 @@
       "edition": "d19",
       "title": "Degrees in English language and literature/letters conferred by postsecondary institutions, by level of degree and sex of student: Selected years, 1949-50 through 2017-18",
       "url": "https://nces.ed.gov/programs/digest/d19/tables/dt19_325.50.asp",
-      "years": "1949-50 to 2017-18"
+      "rows": "1949-50 to 2017-18"
     },
     {
       "field": "Foreign languages",
@@ -125,7 +125,7 @@
       "edition": "d19",
       "title": "Degrees in foreign languages and literatures conferred by postsecondary institutions, by level of degree and sex of student: Selected years, 1959-60 through 2017-18",
       "url": "https://nces.ed.gov/programs/digest/d19/tables/dt19_325.55.asp",
-      "years": "1959-60 to 2017-18"
+      "rows": "1959-60 to 2017-18"
     },
     {
       "field": "Physical sciences",
@@ -134,7 +134,7 @@
       "edition": "d19",
       "title": "Degrees in the physical sciences and science technologies conferred by postsecondary institutions, by level of degree and sex of student: Selected years, 1959-60 through 2017-18",
       "url": "https://nces.ed.gov/programs/digest/d19/tables/dt19_325.70.asp",
-      "years": "1959-60 to 2017-18"
+      "rows": "1959-60 to 2017-18"
     },
     {
       "field": "Public administration",
@@ -143,7 +143,7 @@
       "edition": "d19",
       "title": "Degrees in public administration and social services conferred by postsecondary institutions, by level of degree and sex of student: 1970-71 through 2017-18",
       "url": "https://nces.ed.gov/programs/digest/d19/tables/dt19_325.85.asp",
-      "years": "1970-71 to 2017-18"
+      "rows": "1970-71 to 2017-18"
     },
     {
       "field": "Social sciences and history",
@@ -152,7 +152,7 @@
       "edition": "d19",
       "title": "Degrees in the social sciences and history conferred by postsecondary institutions, by level of degree and sex of student: 1970-71 through 2017-18",
       "url": "https://nces.ed.gov/programs/digest/d19/tables/dt19_325.90.asp",
-      "years": "1970-71 to 2017-18"
+      "rows": "1970-71 to 2017-18"
     },
     {
       "field": "Visual and performing arts",
@@ -161,7 +161,88 @@
       "edition": "d22",
       "title": "Degrees in visual and performing arts conferred by postsecondary institutions, by level of degree and sex of student: Academic years 1959-60 through 2020-21",
       "url": "https://nces.ed.gov/programs/digest/d22/tables/dt22_325.95.asp",
-      "years": "1959-60 to 2020-21"
+      "rows": "1959-60 to 2020-21"
+    },
+    {
+      "field": "race/ethnicity, Bachelor's",
+      "used_in": "race.csv",
+      "table": "322.20",
+      "edition": "d24",
+      "title": "Number and percentage distribution of bachelor's degrees conferred by postsecondary institutions, by race/ethnicity and sex of student: Selected academic years, 1976-77 through 2022-23",
+      "url": "https://nces.ed.gov/programs/digest/d24/tables/dt24_322.20.asp",
+      "rows": "1976-77 to 2022-23"
+    },
+    {
+      "field": "race/ethnicity, Master's",
+      "used_in": "race.csv",
+      "table": "323.20",
+      "edition": "d24",
+      "title": "Number and percentage distribution of master's degrees conferred by postsecondary institutions, by race/ethnicity and sex of student: Selected academic years, 1976-77 through 2022-23",
+      "url": "https://nces.ed.gov/programs/digest/d24/tables/dt24_323.20.asp",
+      "rows": "1976-77 to 2022-23"
+    },
+    {
+      "field": "race/ethnicity, Doctorate",
+      "used_in": "race.csv",
+      "table": "324.20",
+      "edition": "d24",
+      "title": "Number and percentage distribution of doctor's degrees conferred by postsecondary institutions, by race/ethnicity and sex of student: Selected academic years, 1976-77 through 2022-23",
+      "url": "https://nces.ed.gov/programs/digest/d24/tables/dt24_324.20.asp",
+      "rows": "1976-77 to 2022-23"
+    },
+    {
+      "field": "race/ethnicity by field, Bachelor's",
+      "used_in": "race-fields.csv",
+      "table": "322.30",
+      "edition": "d23",
+      "title": "Bachelor's degrees conferred by postsecondary institutions, by race/ethnicity and field of study: Academic years 2020-21 and 2021-22",
+      "url": "https://nces.ed.gov/programs/digest/d23/tables/dt23_322.30.asp",
+      "rows": "All fields, total to Other and not classified"
+    },
+    {
+      "field": "race/ethnicity by field, Bachelor's, women",
+      "used_in": "race-fields.csv",
+      "table": "322.50",
+      "edition": "d23",
+      "title": "Bachelor's degrees conferred to females by postsecondary institutions, by race/ethnicity and field of study: Academic years 2020-21 and 2021-22",
+      "url": "https://nces.ed.gov/programs/digest/d23/tables/dt23_322.50.asp",
+      "rows": "All fields, total to Other and not classified"
+    },
+    {
+      "field": "race/ethnicity by field, Master's",
+      "used_in": "race-fields.csv",
+      "table": "323.30",
+      "edition": "d23",
+      "title": "Master's degrees conferred by postsecondary institutions, by race/ethnicity and field of study: Academic years 2020-21 and 2021-22",
+      "url": "https://nces.ed.gov/programs/digest/d23/tables/dt23_323.30.asp",
+      "rows": "All fields, total to Other and not classified"
+    },
+    {
+      "field": "race/ethnicity by field, Master's, women",
+      "used_in": "race-fields.csv",
+      "table": "323.50",
+      "edition": "d23",
+      "title": "Master's degrees conferred to females by postsecondary institutions, by race/ethnicity and field of study: Academic years 2020-21 and 2021-22",
+      "url": "https://nces.ed.gov/programs/digest/d23/tables/dt23_323.50.asp",
+      "rows": "All fields, total to Other and not classified"
+    },
+    {
+      "field": "race/ethnicity by field, Doctorate",
+      "used_in": "race-fields.csv",
+      "table": "324.25",
+      "edition": "d23",
+      "title": "Doctor's degrees conferred by postsecondary institutions, by race/ethnicity and field of study: Academic years 2020-21 and 2021-22",
+      "url": "https://nces.ed.gov/programs/digest/d23/tables/dt23_324.25.asp",
+      "rows": "All fields, total to Other and not classified"
+    },
+    {
+      "field": "race/ethnicity by field, Doctorate, women",
+      "used_in": "race-fields.csv",
+      "table": "324.35",
+      "edition": "d23",
+      "title": "Doctor's degrees conferred to females by postsecondary institutions, by race/ethnicity and field of study: Academic years 2020-21 and 2021-22",
+      "url": "https://nces.ed.gov/programs/digest/d23/tables/dt23_324.35.asp",
+      "rows": "All fields, total to Other and not classified"
     }
   ]
 }

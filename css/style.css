@@ -705,6 +705,124 @@ button {
   color: var(--ink-2);
 }
 
+/* Race and ethnicity */
+
+.race-gap {
+  stroke-dasharray: 3 4;
+  stroke-width: 1.5px;
+  stroke-opacity: 0.8;
+}
+
+.race-reported {
+  stroke: var(--surface);
+  stroke-width: 1px;
+}
+
+.race-subhead {
+  margin: 1.8em 0 0.5em;
+  font-size: 1.25em;
+  font-weight: normal;
+}
+
+.race-radars {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.2em 1.5em;
+  margin-top: 0.6em;
+}
+
+@media (max-width: 900px) {
+  .race-radars {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1em 0.75em;
+  }
+}
+
+.radar-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0.4em 0 0.2em;
+  border-radius: 6px;
+  outline: none;
+}
+
+.radar-card:hover,
+.radar-card:focus-visible {
+  background: #f7f7f7;
+}
+
+.radar-card:focus-visible {
+  box-shadow: 0 0 0 2px var(--ink);
+}
+
+.radar-title {
+  font-size: 14px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.radar-sub,
+.radar-note {
+  font-size: 12px;
+  color: var(--ink-2);
+  text-align: center;
+}
+
+.radar-note {
+  max-width: 16em;
+}
+
+.radar-card svg {
+  display: block;
+  overflow: visible;
+}
+
+.radar-rings circle,
+.radar-rings line {
+  fill: none;
+  stroke: var(--grid);
+  stroke-width: 1px;
+}
+
+.radar-rings .ring-50 {
+  stroke: var(--ink-2);
+  stroke-dasharray: 4 3;
+  stroke-opacity: 0.7;
+}
+
+.radar-labels text {
+  font-size: 11px;
+  fill: var(--ink-2);
+}
+
+.radar-reference {
+  fill: none;
+  stroke: #9a9a9a;
+  stroke-width: 1.5px;
+  stroke-dasharray: 3 2;
+}
+
+.radar-shape {
+  stroke-width: 2px;
+  stroke-linejoin: round;
+  fill-opacity: 0.14;
+}
+
+.radar-dot {
+  stroke: var(--surface);
+  stroke-width: 1.5px;
+}
+
+.race-notes {
+  max-width: 60em;
+  margin: 1.2em 0 0;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--ink-2);
+}
+
 /* Trends */
 
 .trends,

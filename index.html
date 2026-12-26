@@ -15,6 +15,7 @@
   <script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js" defer></script>
   <script src="js/pipeline.js" defer></script>
   <script src="js/heatmap.js" defer></script>
+  <script src="js/race.js" defer></script>
   <script src="js/chart.js" defer></script>
 </head>
 <body>
@@ -74,6 +75,43 @@
       <p class="chart-help">
         Point at a cell (or tab to the chart and use the arrow keys) to read its numbers.
         <a href="data/more-fields.csv" download>Download the ten added majors (CSV)</a>.
+      </p>
+    </section>
+
+    <section id="race" class="pipeline-section race-section" aria-labelledby="race-title">
+      <h2 id="race-title">Women's share within each race and ethnicity group</h2>
+      <p class="subtitle">
+        Of the degrees earned by each group, the percentage earned by women. NCES reports these numbers for
+        1976&ndash;77, 1980&ndash;81, 1990&ndash;91, 1999&ndash;2000, 2000&ndash;01 and 2008&ndash;09 (the dots), then
+        every year from 2009&ndash;10; dashed lines cross the years in between.
+      </p>
+      <div id="race-trend" class="chart race-trend"></div>
+      <p class="chart-help">
+        Hover over the chart (or tab to it and use the arrow keys) to read every group's numbers for a reported year.
+      </p>
+
+      <h3 class="race-subhead">By major</h3>
+      <div class="controls race-controls">
+        <div id="race-level" class="mode-switch" role="group" aria-label="Degree level"></div>
+        <div id="race-year" class="mode-switch" role="group" aria-label="Academic year"></div>
+      </div>
+      <p id="race-radar-subtitle" class="subtitle"></p>
+      <div id="race-radars" class="race-radars"></div>
+      <details id="race-table-view" class="table-view">
+        <summary>Show the numbers as a table</summary>
+        <div id="race-table" class="table-wrap"></div>
+      </details>
+
+      <p class="race-notes">
+        AI/AN is American Indian/Alaska Native, and multiracial means two or more races.
+        Race groups are non-Hispanic; NCES counts Hispanic origin separately. International students are those NCES
+        calls nonresidents: students in the U.S. on a visa or temporary basis, counted apart from every race group.
+        Asian and Pacific Islander students are combined, as NCES reported them before 2010&ndash;11; two or more
+        races has been reported only since 2010&ndash;11. In the radars, engineering leaves out engineering
+        technologies and business includes culinary and personal services, so they differ slightly from the charts
+        above, and shares of fewer than 30 degrees are left out.
+        <a href="data/race.csv" download>Download the trend data</a> or
+        <a href="data/race-fields.csv" download>the data by major</a> (CSV).
       </p>
     </section>
   </main>
@@ -305,6 +343,10 @@
       <li>
         A heatmap shows when each of 18 majors moved toward or past parity, including ten that have too few
         years, or too many lines, for the charts above.
+      </li>
+      <li>
+        A race and ethnicity view follows women's share of each group's degrees since 1976&ndash;77, with small
+        radar charts comparing the groups by major.
       </li>
     </ul>
   </details>

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build data/graduates.csv and data/more-fields.csv from the NCES Digest of Education Statistics.
+"""Build the site's data files from the NCES Digest of Education Statistics.
 
     python scripts/build_data.py --fetch   # download the NCES tables, save snapshots, then build
     python scripts/build_data.py           # rebuild from the saved snapshots only
@@ -11,6 +11,8 @@ the total and female counts for bachelor's, master's and doctor's degrees and ch
 graduates.csv has the eight majors of the main charts, complete for every year, and is compared
 with the 2013 project's dataset in data/raw/2013/. more-fields.csv has ten more majors for the
 parity heatmap; their tables have gaps and some end earlier, and missing years are left out.
+race.csv and race-fields.csv have degrees by race/ethnicity and sex, over time and by field, for
+the race and ethnicity view.
 
 Standard library only; Python 3.9+.
 """
@@ -62,6 +64,50 @@ EXTRA_TABLES = [
     ("Social sciences and history", "325.90", "d19"),
     ("Visual and performing arts", "325.95", "d22"),
 ]
+
+# Race/ethnicity, for the race view. Each trend table has a Total, a Male and a Female section with
+# one row per year; NCES lists 1976-77, 1980-81, 1990-91, 1999-2000, 2000-01 and 2008-09, then every
+# year from 2009-10. (level, table, edition)
+RACE_TREND_TABLES = [
+    ("Bachelor's", "322.20", "d24"),
+    ("Master's", "323.20", "d24"),
+    ("Doctorate", "324.20", "d24"),
+]
+# By field of study, 2020-21 and 2021-22 only: one table for all graduates, one for women.
+# (level, (table, edition) for everyone, (table, edition) for women)
+RACE_FIELD_TABLES = [
+    ("Bachelor's", ("322.30", "d23"), ("322.50", "d23")),
+    ("Master's", ("323.30", "d23"), ("323.50", "d23")),
+    ("Doctorate", ("324.25", "d23"), ("324.35", "d23")),
+]
+OUT_RACE = ROOT / "data" / "race.csv"
+OUT_RACE_FIELDS = ROOT / "data" / "race-fields.csv"
+
+# (group name used on the site, its column under each year block of the NCES header)
+RACE_GROUPS = [
+    ("All students", "Total"),
+    ("American Indian/Alaska Native", "American Indian/Alaska Native"),
+    ("Asian/Pacific Islander", "Asian/Pacific Islander > Total"),
+    ("Asian", "Asian/Pacific Islander > Asian"),
+    ("Pacific Islander", "Asian/Pacific Islander > Pacific Islander"),
+    ("Black", "Black"),
+    ("Hispanic", "Hispanic"),
+    ("White", "White"),
+    ("Two or more races", "Two or more races"),
+    ("Nonresident", "Nonresident"),
+]
+# NCES field of study -> the site's name for it. "Engineering" here is engineering alone: in these
+# tables "Engineering technologies" also takes in construction trades and mechanic and repair.
+RACE_FIELDS = {
+    "All fields, total": "All Majors",
+    "Health professions and related programs": "Health",
+    "Education": "Education",
+    "Psychology": "Psychology",
+    "Mathematics and statistics": "Mathematics",
+    "Business": "Business",
+    "Computer and information sciences and support services": "Computer Science",
+    "Engineering": "Engineering",
+}
 
 # (level name used on the site, word that identifies its column group in the NCES header)
 LEVELS = [("Bachelor's", "bachelor"), ("Master's", "master"), ("Doctorate", "doctor")]
@@ -132,8 +178,14 @@ class TableParser(HTMLParser):
             self.cell["text"].append(data)
 
 
-def parse_nces_table(html):
-    """Returns (title, column labels, data rows) for the main table of an NCES Digest page."""
+def parse_nces_table(html, keep="years"):
+    """Returns (title, column labels, data rows) for the main table of an NCES Digest page.
+
+    keep="years": only rows that start with an academic year (one row per year).
+    keep="rows":  every data row, with a "Section" column first: the heading row above it, such as
+                  "Total", "Male" or "Female" in the race/ethnicity tables. Used for tables whose rows
+                  are fields of study, or whose years repeat once per section.
+    """
     parser = TableParser()
     parser.feed(html)
     rows = max(parser.tables, key=len)
@@ -171,12 +223,22 @@ def parse_nces_table(html):
         labels.append(label)
 
     data = []
+    section = ""
     for row in rows[numbered + 1:]:
         texts = []
         for text, colspan, _ in row:
             texts.extend([text] + [""] * (colspan - 1))
-        if texts and YEAR_RE.match(texts[0]) and len(texts) == width:
-            data.append(texts)
+        if len(texts) != width or not texts[0]:
+            continue
+        if keep == "years":
+            if YEAR_RE.match(texts[0]):
+                data.append(texts)
+        elif not any(texts[1:]):
+            section = texts[0]  # a heading row such as "Female"
+        else:
+            data.append([section] + texts)
+    if keep == "rows":
+        labels = ["Section"] + labels
     return re.sub(r"\s+", " ", parser.title).strip(), labels, data
 
 
@@ -185,26 +247,35 @@ def parse_nces_table(html):
 
 def fetch_all():
     RAW_DIR.mkdir(parents=True, exist_ok=True)
+    jobs = [(field, table, edition, "years", "graduates.csv") for field, table, edition in TABLES]
+    jobs += [(field, table, edition, "years", "more-fields.csv") for field, table, edition in EXTRA_TABLES]
+    jobs += [(f"race/ethnicity, {level}", table, edition, "rows", "race.csv")
+             for level, table, edition in RACE_TREND_TABLES]
+    for level, everyone, women in RACE_FIELD_TABLES:
+        jobs.append((f"race/ethnicity by field, {level}", *everyone, "rows", "race-fields.csv"))
+        jobs.append((f"race/ethnicity by field, {level}, women", *women, "rows", "race-fields.csv"))
+
     sources = []
-    for field, table, edition in TABLES + EXTRA_TABLES:
+    for what, table, edition, keep, used_in in jobs:
         url = table_url(table, edition)
-        print(f"fetching {table} ({field}) from {url}")
+        print(f"fetching {table} ({what}) from {url}")
         req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (Female-Graduates-InfoVis data build)"})
         with urllib.request.urlopen(req, timeout=60) as resp:
             html = resp.read().decode("utf-8", errors="replace")
-        title, labels, data = parse_nces_table(html)
+        title, labels, data = parse_nces_table(html, keep)
         with open(snapshot_path(table), "w", newline="", encoding="utf-8") as f:
             w = csv.writer(f)
             w.writerow(labels)
             w.writerows(data)
+        first_col = 0 if keep == "years" else 1
         sources.append({
-            "field": field,
-            "used_in": "graduates.csv" if (field, table, edition) in TABLES else "more-fields.csv",
+            "field": what,
+            "used_in": used_in,
             "table": table,
             "edition": edition,
             "title": title,
             "url": url,
-            "years": f"{data[0][0]} to {data[-1][0]}",
+            "rows": f"{data[0][first_col]} to {data[-1][first_col]}",
         })
     manifest = {"retrieved": datetime.date.today().isoformat(), "tables": sources}
     with open(RAW_DIR / "sources.json", "w", encoding="utf-8") as f:
@@ -256,10 +327,9 @@ def read_snapshot(table, problems):
     return labels, by_year
 
 
-def write_csv(path, rows):
+def write_csv(path, rows, fields=("year", "academic_year", "field", "level", "total", "women", "source")):
     with open(path, "w", newline="", encoding="utf-8") as f:
-        fields = ["year", "academic_year", "field", "level", "total", "women", "source"]
-        w = csv.DictWriter(f, fieldnames=fields, lineterminator="\n")
+        w = csv.DictWriter(f, fieldnames=list(fields), lineterminator="\n")
         w.writeheader()
         w.writerows(rows)
 
@@ -349,6 +419,93 @@ def build_extra():
     print(f"wrote {OUT_EXTRA.relative_to(ROOT)}: {len(rows)} rows")
 
 
+def read_rows_snapshot(table):
+    """A snapshot saved with keep="rows": its labels and rows, both starting with "Section"."""
+    with open(snapshot_path(table), newline="", encoding="utf-8") as f:
+        reader = csv.reader(f)
+        labels = next(reader)
+        return labels, list(reader)
+
+
+def column(labels, prefix, group_suffix):
+    """Index of the column for one race group under a header block ("2020-21", "Number of ...")."""
+    want = f"{prefix} > {group_suffix}"
+    matches = [i for i, l in enumerate(labels) if l == want]
+    if len(matches) != 1:
+        raise ValueError(f"expected one column {want!r}, found {len(matches)}")
+    return matches[0]
+
+
+def build_race():
+    """Women's share of degrees within each race/ethnicity group, by level and year."""
+    rows, problems = [], []
+    for level, table, edition in RACE_TREND_TABLES:
+        source = f"NCES Digest 20{edition[1:]} table {table}"
+        labels, data = read_rows_snapshot(table)
+        number_block = next(l for l in labels if l.startswith("Number of degrees")).split(" > ")[0]
+        cols = {group: column(labels, number_block, suffix) for group, suffix in RACE_GROUPS}
+        by = {}
+        for row in data:
+            match = YEAR_RE.match(row[1])
+            if match:
+                by[(row[0], int(match.group(1)))] = row
+        for year in sorted(y for s, y in by if s == "Total"):
+            everyone, women = by[("Total", year)], by.get(("Female", year))
+            if women is None:
+                problems.append(f"{table}: no Female row for {year}")
+                continue
+            for group, col in cols.items():
+                t, w = to_number(everyone[col]), to_number(women[col])
+                if t is None or w is None or t == 0:
+                    continue  # "---": not collected that year
+                if w > t:
+                    problems.append(f"{table} {group} {year}: women={w} total={t}")
+                rows.append({"year": year, "academic_year": f"{year}-{(year + 1) % 100:02d}", "level": level,
+                             "group": group, "total": t, "women": w, "source": source})
+    if problems:
+        print("\n".join(problems), file=sys.stderr)
+        sys.exit("build stopped: fix the problems above")
+    write_csv(OUT_RACE, rows, ("year", "academic_year", "level", "group", "total", "women", "source"))
+    years = sorted({r["year"] for r in rows})
+    print(f"wrote {OUT_RACE.relative_to(ROOT)}: {len(rows)} rows, years {', '.join(map(str, years[:7]))} ... {years[-1]}")
+
+
+def build_race_fields():
+    """Women's share within each race/ethnicity group, by field of study, for the latest two years."""
+    rows, problems = [], []
+    clean = lambda name: re.sub(r"\d+$", "", name).strip()  # footnote markers stuck to a name
+    for level, (all_table, all_edition), (women_table, women_edition) in RACE_FIELD_TABLES:
+        source = f"NCES Digest 20{all_edition[1:]} tables {all_table} and {women_table}"
+        labels, everyone = read_rows_snapshot(all_table)
+        women_labels, women = read_rows_snapshot(women_table)
+        if labels[2:] != women_labels[2:]:
+            problems.append(f"{all_table} and {women_table} have different columns")
+            continue
+        everyone = {clean(r[1]): r for r in everyone}
+        women = {clean(r[1]): r for r in women}
+        blocks = sorted({l.split(" > ")[0] for l in labels if YEAR_RE.match(l.split(" > ")[0])})
+        for nces_name, field in RACE_FIELDS.items():
+            if nces_name not in everyone or nces_name not in women:
+                problems.append(f"{all_table}/{women_table}: no row {nces_name!r}")
+                continue
+            for block in blocks:
+                year = int(YEAR_RE.match(block).group(1))
+                for group, suffix in RACE_GROUPS:
+                    col = column(labels, block, suffix)
+                    t, w = to_number(everyone[nces_name][col]), to_number(women[nces_name][col])
+                    if t is None or w is None or t == 0:
+                        continue
+                    if w > t:
+                        problems.append(f"{level} {field} {group} {block}: women={w} total={t}")
+                    rows.append({"year": year, "academic_year": f"{year}-{(year + 1) % 100:02d}", "level": level,
+                                 "group": group, "field": field, "total": t, "women": w, "source": source})
+    if problems:
+        print("\n".join(problems), file=sys.stderr)
+        sys.exit("build stopped: fix the problems above")
+    write_csv(OUT_RACE_FIELDS, rows, ("year", "academic_year", "level", "group", "field", "total", "women", "source"))
+    print(f"wrote {OUT_RACE_FIELDS.relative_to(ROOT)}: {len(rows)} rows")
+
+
 def compare_with_2013(rows, old):
     """How much NCES has revised the years the 2013 project also had."""
     same = changed = 0
@@ -380,6 +537,8 @@ def main():
         fetch_all()
     build()
     build_extra()
+    build_race()
+    build_race_fields()
 
 
 if __name__ == "__main__":

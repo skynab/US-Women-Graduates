@@ -38,7 +38,35 @@ the 2019 tables were published before it, so a few programs may sit in different
 two groups. Some early doctorate
 counts are small (a few dozen degrees), so their shares swing from year to year.
 
-Both files are generated. Don't edit them by hand: rebuild them with
+## `race.csv` and `race-fields.csv`
+
+Degrees by race/ethnicity and sex, for the race and ethnicity view. Columns as above, with `group`
+(and in `race-fields.csv`, `field`). Groups are All students, American Indian/Alaska Native,
+Asian/Pacific Islander, Asian, Pacific Islander, Black, Hispanic, White, Two or more races and
+Nonresident (international students).
+
+| File | Digest tables | Years |
+| --- | --- | --- |
+| `race.csv` | [322.20](https://nces.ed.gov/programs/digest/d24/tables/dt24_322.20.asp), [323.20](https://nces.ed.gov/programs/digest/d24/tables/dt24_323.20.asp), [324.20](https://nces.ed.gov/programs/digest/d24/tables/dt24_324.20.asp) (2024): all fields | 1976–77, 1980–81, 1990–91, 1999–2000, 2000–01, 2008–09, then every year 2009–10 to 2022–23 |
+| `race-fields.csv` | [322.30](https://nces.ed.gov/programs/digest/d23/tables/dt23_322.30.asp)/[322.50](https://nces.ed.gov/programs/digest/d23/tables/dt23_322.50.asp), [323.30](https://nces.ed.gov/programs/digest/d23/tables/dt23_323.30.asp)/[323.50](https://nces.ed.gov/programs/digest/d23/tables/dt23_323.50.asp), [324.25](https://nces.ed.gov/programs/digest/d23/tables/dt23_324.25.asp)/[324.35](https://nces.ed.gov/programs/digest/d23/tables/dt23_324.35.asp) (2023): all graduates / women, by field | 2020–21 and 2021–22 |
+
+Notes:
+
+- **Race groups exclude Hispanic people**, whom NCES counts by ethnicity. Nonresidents are students in
+  the U.S. on a visa or temporary basis, counted apart from every race group.
+- **Asian and Pacific Islander** were reported together until 2010–11 and separately since; the files
+  have the combined group for every year and the two separately from 2010–11. **Two or more races**
+  starts in 2010–11. From 1989–90, NCES spreads students of unknown race across the groups in proportion.
+- **The all-students totals match `graduates.csv`** for every year both files have.
+- **By field:** `race-fields.csv` keeps the eight majors of the main charts. In these tables
+  "Business" also includes culinary, entertainment and personal services, and "Engineering" is
+  engineering alone (their "Engineering technologies" row also includes construction trades and
+  mechanic and repair), so both differ slightly from the main charts' fields. The 2021–22 numbers
+  come from provisional data, and differ from the trend tables' final numbers by under 0.1%.
+- **Small groups:** some counts are tiny (one or two American Indian/Alaska Native doctorates in
+  computer science a year). The site leaves out shares of fewer than 30 degrees; the files keep them.
+
+All four files are generated. Don't edit them by hand: rebuild them with
 
 ```sh
 python scripts/build_data.py           # from the snapshots in raw/nces/
