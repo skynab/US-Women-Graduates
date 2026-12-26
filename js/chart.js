@@ -170,21 +170,22 @@
     chips.append("span").attr("class", "chip-key").style("background-color", (f) => f.color);
     chips.append("span").text((f) => f.name);
 
-    const showAll = d3
+    // "Show all" while any major is hidden, "Hide all" once every major is showing.
+    const showHideAll = d3
       .select(filterEl)
       .append("button")
       .attr("type", "button")
       .attr("class", "chip-reset")
-      .text("Show all")
       .on("click", () => {
-        state.hidden.clear();
+        if (state.hidden.size) state.hidden.clear();
+        else FIELDS.forEach((f) => state.hidden.add(f.name));
         afterFilterChange();
       });
 
     function renderControls() {
       modeButtons.attr("aria-pressed", (m) => String(m === state.mode));
       chips.attr("aria-pressed", (f) => String(!state.hidden.has(f.name)));
-      showAll.property("hidden", state.hidden.size === 0);
+      showHideAll.text(state.hidden.size ? "Show all" : "Hide all");
       subtitleEl.textContent =
         `${mode().subtitle}, by major and degree level, ${academicYear(first)} to ${academicYear(last)}.` +
         (state.mode === "percent" ? " The dashed line marks 50%." : "");
@@ -200,6 +201,11 @@
       const head = tip.append("div").attr("class", "tip-head");
       head.append("strong").text(academicYear(year));
       head.append("span").text(state.mode === "percent" ? " · percent women" : " · women graduates");
+
+      if (!visibleFields().length) {
+        tip.append("div").attr("class", "tip-empty").text("Every major is hidden.");
+        return;
+      }
 
       const table = tip.append("table");
       const hr = table.append("thead").append("tr");
