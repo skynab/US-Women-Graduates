@@ -14,6 +14,7 @@
   <link rel="stylesheet" href="css/style.css">
   <script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js" defer></script>
   <script src="js/pipeline.js" defer></script>
+  <script src="js/heatmap.js" defer></script>
   <script src="js/chart.js" defer></script>
 </head>
 <body>
@@ -59,6 +60,21 @@
         <div id="pipeline-chart" class="pipeline-chart"></div>
         <p id="pipeline-readout" class="pipeline-readout" aria-live="polite"></p>
       </div>
+    </section>
+
+    <section id="parity" class="pipeline-section heatmap-section" aria-labelledby="parity-title">
+      <h2 id="parity-title">Which majors reached parity, and when</h2>
+      <p class="subtitle">
+        Each row is a major and each column a year, colored by women's share of the degrees. This chart adds ten
+        majors to the eight above, sorted by their latest share of bachelor's degrees. Seven of the added majors'
+        NCES tables end in 2017&ndash;18.
+      </p>
+      <div id="heatmap-legend" class="heatmap-legend" aria-hidden="true"></div>
+      <div id="heatmap" class="heatmap"></div>
+      <p class="chart-help">
+        Point at a cell (or tab to the chart and use the arrow keys) to read its numbers.
+        <a href="data/more-fields.csv" download>Download the ten added majors (CSV)</a>.
+      </p>
     </section>
   </main>
 
@@ -285,6 +301,10 @@
       <li>
         A second chart follows each major from bachelor's to master's to doctorate in a chosen year, the
         "path through a lifetime" from the original design, made explicit.
+      </li>
+      <li>
+        A heatmap shows when each of 18 majors moved toward or past parity, including ten that have too few
+        years, or too many lines, for the charts above.
       </li>
     </ul>
   </details>

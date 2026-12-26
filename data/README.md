@@ -15,7 +15,30 @@ year, field and degree level, from 1970–71 through 2020–21.
 | `women` | Degrees conferred to women |
 | `source` | The table each number came from |
 
-The file is generated. Don't edit it by hand: rebuild it with
+## `more-fields.csv`
+
+Ten more majors, used only by the parity heatmap, in the same columns. Their tables have fewer
+years than the eight above, so a year missing from a table is left out rather than filled in.
+
+| Field | Digest table | Years |
+| --- | --- | --- |
+| Agriculture | [325.10](https://nces.ed.gov/programs/digest/d22/tables/dt22_325.10.asp) (2022) | 1970–71 to 2020–21 |
+| Architecture | [325.15](https://nces.ed.gov/programs/digest/d19/tables/dt19_325.15.asp) (2019) | 1970–71 to 2017–18 |
+| Biology | [325.20](https://nces.ed.gov/programs/digest/d22/tables/dt22_325.20.asp) (2022) | 1970–71 to 2020–21 |
+| Communication | [325.30](https://nces.ed.gov/programs/digest/d19/tables/dt19_325.30.asp) (2019) | 1970–71 to 2017–18 |
+| English | [325.50](https://nces.ed.gov/programs/digest/d19/tables/dt19_325.50.asp) (2019) | 1970–71 to 2017–18 |
+| Foreign languages | [325.55](https://nces.ed.gov/programs/digest/d19/tables/dt19_325.55.asp) (2019) | 1970–71 to 2017–18 |
+| Physical sciences | [325.70](https://nces.ed.gov/programs/digest/d19/tables/dt19_325.70.asp) (2019) | 1970–71 to 2017–18 |
+| Public administration | [325.85](https://nces.ed.gov/programs/digest/d19/tables/dt19_325.85.asp) (2019) | 1970–71 to 2017–18 |
+| Social sciences and history | [325.90](https://nces.ed.gov/programs/digest/d19/tables/dt19_325.90.asp) (2019) | 1970–71 to 2017–18 |
+| Visual and performing arts | [325.95](https://nces.ed.gov/programs/digest/d22/tables/dt22_325.95.asp) (2022) | 1970–71 to 2020–21 |
+
+The 2022 and 2023 tables say they are based on the 2020 Classification of Instructional Programs;
+the 2019 tables were published before it, so a few programs may sit in different fields between the
+two groups. Some early doctorate
+counts are small (a few dozen degrees), so their shares swing from year to year.
+
+Both files are generated. Don't edit them by hand: rebuild them with
 
 ```sh
 python scripts/build_data.py           # from the snapshots in raw/nces/

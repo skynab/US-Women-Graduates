@@ -8,7 +8,8 @@ Click a major above the chart to hide or show it, switch between percentages and
 (log scale), and hover (or tab to the chart and use the arrow keys) to read every major's numbers for
 a year at all three degree levels. A second chart, "From bachelor's to doctorate", shows each major's
 share of women at the three degree levels for one year, with a slider and a Play button to move
-through the years. Below them, a Trends section walks through six stories in the
+through the years. A parity heatmap then shows 18 majors (the eight above plus ten more) year by year,
+colored from mostly men through even to mostly women. Below them, a Trends section walks through six stories in the
 data (the rise and fall of women in computer science, business opening up in the 1970s, and more);
 each has buttons that set the chart to show it. The page also offers the numbers as a table and as a
 CSV file, and a "How this was made" note on the original design.
@@ -20,6 +21,8 @@ CSV file, and a "How this was made" note on the original design.
 | `index.html` | The page, including the Trends stories and the "How this was made" note |
 | `js/chart.js` | The main chart, the major filters and the trend stories, drawn with [D3 v7](https://d3js.org/) (loaded from jsDelivr) |
 | `js/pipeline.js` | The "From bachelor's to doctorate" chart; it uses the data and filters from `js/chart.js` |
+| `js/heatmap.js` | The parity heatmap; it loads `data/graduates.csv` and `data/more-fields.csv` itself |
+| `data/more-fields.csv` | Ten more majors for the heatmap (generated) |
 | `css/style.css` | Styles |
 | `data/graduates.csv` | The data the chart plots (generated; see below) |
 | `data/README.md` | Where the numbers come from, and how NCES's revisions affect them |

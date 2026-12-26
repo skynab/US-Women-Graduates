@@ -1,13 +1,16 @@
 #!/usr/bin/env python3
-"""Build data/graduates.csv from the NCES Digest of Education Statistics.
+"""Build data/graduates.csv and data/more-fields.csv from the NCES Digest of Education Statistics.
 
     python scripts/build_data.py --fetch   # download the NCES tables, save snapshots, then build
     python scripts/build_data.py           # rebuild from the saved snapshots only
 
 --fetch saves one CSV per NCES table in data/raw/nces/ (every column of the table, exactly as
 published) plus data/raw/nces/sources.json (URLs, titles, retrieval date). The build then picks
-the total and female counts for bachelor's, master's and doctor's degrees, checks them, and
-compares the overlapping years with the 2013 project's dataset in data/raw/2013/.
+the total and female counts for bachelor's, master's and doctor's degrees and checks them.
+
+graduates.csv has the eight majors of the main charts, complete for every year, and is compared
+with the 2013 project's dataset in data/raw/2013/. more-fields.csv has ten more majors for the
+parity heatmap; their tables have gaps and some end earlier, and missing years are left out.
 
 Standard library only; Python 3.9+.
 """
@@ -25,6 +28,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 RAW_DIR = ROOT / "data" / "raw" / "nces"
 OUT_CSV = ROOT / "data" / "graduates.csv"
+OUT_EXTRA = ROOT / "data" / "more-fields.csv"
 DATA_2013 = ROOT / "data" / "raw" / "2013" / "graduates-2013.csv"
 
 # Academic years to include, by starting year: 1970 means 1970-71.
@@ -42,6 +46,21 @@ TABLES = [
     ("Business", "325.25", "d22"),
     ("Computer Science", "325.35", "d23"),
     ("Engineering", "325.45", "d22"),
+]
+
+# More majors, for the parity heatmap only. Several of these tables were last updated in the 2019
+# edition and end in 2017-18, and some list only selected years before the 1980s.
+EXTRA_TABLES = [
+    ("Agriculture", "325.10", "d22"),
+    ("Architecture", "325.15", "d19"),
+    ("Biology", "325.20", "d22"),
+    ("Communication", "325.30", "d19"),
+    ("English", "325.50", "d19"),
+    ("Foreign languages", "325.55", "d19"),
+    ("Physical sciences", "325.70", "d19"),
+    ("Public administration", "325.85", "d19"),
+    ("Social sciences and history", "325.90", "d19"),
+    ("Visual and performing arts", "325.95", "d22"),
 ]
 
 # (level name used on the site, word that identifies its column group in the NCES header)
@@ -167,7 +186,7 @@ def parse_nces_table(html):
 def fetch_all():
     RAW_DIR.mkdir(parents=True, exist_ok=True)
     sources = []
-    for field, table, edition in TABLES:
+    for field, table, edition in TABLES + EXTRA_TABLES:
         url = table_url(table, edition)
         print(f"fetching {table} ({field}) from {url}")
         req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (Female-Graduates-InfoVis data build)"})
@@ -180,6 +199,7 @@ def fetch_all():
             w.writerows(data)
         sources.append({
             "field": field,
+            "used_in": "graduates.csv" if (field, table, edition) in TABLES else "more-fields.csv",
             "table": table,
             "edition": edition,
             "title": title,
@@ -219,23 +239,37 @@ def load_2013():
 SOURCE_2013 = "NCES Digest 2011, via the 2013 project data"
 
 
+def read_snapshot(table, problems):
+    """The saved table's column labels, and its rows keyed by starting year."""
+    with open(snapshot_path(table), newline="", encoding="utf-8") as f:
+        reader = csv.reader(f)
+        labels = next(reader)
+        data = list(reader)
+    by_year = {}
+    for row in data:
+        match = YEAR_RE.match(row[0])
+        start = int(match.group(1))
+        if start in by_year:
+            problems.append(f"{table}: {row[0]} appears twice")
+        row[0] = f"{start}-{(start + 1) % 100:02d}"  # "1999-2000" -> "1999-00", footnotes dropped
+        by_year[start] = row
+    return labels, by_year
+
+
+def write_csv(path, rows):
+    with open(path, "w", newline="", encoding="utf-8") as f:
+        fields = ["year", "academic_year", "field", "level", "total", "women", "source"]
+        w = csv.DictWriter(f, fieldnames=fields, lineterminator="\n")
+        w.writeheader()
+        w.writerows(rows)
+
+
 def build():
     rows, problems, filled = [], [], []
     old = load_2013()
     for field, table, edition in TABLES:
         source = f"NCES Digest 20{edition[1:]} table {table}"
-        with open(snapshot_path(table), newline="", encoding="utf-8") as f:
-            reader = csv.reader(f)
-            labels = next(reader)
-            data = list(reader)
-        by_year = {}
-        for row in data:
-            match = YEAR_RE.match(row[0])
-            start = int(match.group(1))
-            if start in by_year:
-                problems.append(f"{table}: {row[0]} appears twice")
-            row[0] = f"{start}-{(start + 1) % 100:02d}"  # "1999-2000" -> "1999-00", footnotes dropped
-            by_year[start] = row
+        labels, by_year = read_snapshot(table, problems)
         for level, word in LEVELS:
             total_col, female_col = pick_columns(labels, word)
             for year in range(FIRST_YEAR, LAST_YEAR + 1):
@@ -274,13 +308,45 @@ def build():
 
     rows.sort(key=lambda r: (r["year"], [t[0] for t in TABLES].index(r["field"]),
                              [l[0] for l in LEVELS].index(r["level"])))
-    with open(OUT_CSV, "w", newline="", encoding="utf-8") as f:
-        fields = ["year", "academic_year", "field", "level", "total", "women", "source"]
-        w = csv.DictWriter(f, fieldnames=fields, lineterminator="\n")
-        w.writeheader()
-        w.writerows(rows)
+    write_csv(OUT_CSV, rows)
     print(f"wrote {OUT_CSV.relative_to(ROOT)}: {len(rows)} rows, {FIRST_YEAR}-{LAST_YEAR}")
     compare_with_2013(rows, old)
+
+
+def build_extra():
+    """The heatmap's extra majors: every year their tables have, gaps left out."""
+    rows, problems = [], []
+    for field, table, edition in EXTRA_TABLES:
+        source = f"NCES Digest 20{edition[1:]} table {table}"
+        labels, by_year = read_snapshot(table, problems)
+        for level, word in LEVELS:
+            total_col, female_col = pick_columns(labels, word)
+            got = []
+            for year in range(FIRST_YEAR, LAST_YEAR + 1):
+                row = by_year.get(year)
+                if row is None:
+                    continue
+                total, women = to_number(row[total_col]), to_number(row[female_col])
+                if total is None or women is None or total == 0:
+                    continue  # not available, or no degrees that year
+                if women > total:
+                    problems.append(f"{table} {level} {row[0]}: women={women} total={total}")
+                got.append(year)
+                rows.append({
+                    "year": year, "academic_year": row[0], "field": field, "level": level,
+                    "total": total, "women": women, "source": source,
+                })
+            if level == LEVELS[0][0]:
+                missing = [y for y in range(FIRST_YEAR, (got[-1] if got else FIRST_YEAR) + 1) if y not in got]
+                print(f"  {field:<28} {table}: {got[0] if got else '-'}-{got[-1] if got else '-'}, "
+                      f"{len(got)} years" + (f", missing {missing[0]}-{missing[-1]} ({len(missing)})" if missing else ""))
+    if problems:
+        print("\n".join(problems), file=sys.stderr)
+        sys.exit("build stopped: fix the problems above")
+    order = [t[0] for t in EXTRA_TABLES]
+    rows.sort(key=lambda r: (r["year"], order.index(r["field"]), [l[0] for l in LEVELS].index(r["level"])))
+    write_csv(OUT_EXTRA, rows)
+    print(f"wrote {OUT_EXTRA.relative_to(ROOT)}: {len(rows)} rows")
 
 
 def compare_with_2013(rows, old):
@@ -313,6 +379,7 @@ def main():
     if args.fetch:
         fetch_all()
     build()
+    build_extra()
 
 
 if __name__ == "__main__":
