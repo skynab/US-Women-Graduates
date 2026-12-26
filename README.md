@@ -1,21 +1,26 @@
 # Female-Graduates-InfoVis
 
-An old college project (CS419 Introduction to Visualization, June 2013) plotting the percentage of
-U.S. bachelor's, master's and doctoral graduates who were women, in eight majors, from 1970 to 2009.
+An old college project (CS419 Introduction to Visualization, June 2013), updated in 2026: the
+percentage of U.S. bachelor's, master's and doctoral graduates who were women, in eight majors, from
+1970–71 to 2020–21.
 
-Click a major in the legend to hide or show it, hover to line up a year across the three degree
-levels, and switch between percentages and the number of women (log scale) under the chart.
+Click a major above the chart to hide or show it, switch between percentages and the number of women
+(log scale), and hover (or tab to the chart and use the arrow keys) to read every major's numbers for
+a year at all three degree levels. The page also explains the design and offers the numbers as a
+table and as a CSV file.
 
 ## Files
 
 | Path | What it is |
 | --- | --- |
-| `index.html` | The page |
+| `index.html` | The page, including the "About this design" write-up |
 | `js/chart.js` | The chart, drawn with [D3 v7](https://d3js.org/) (loaded from jsDelivr) |
 | `css/style.css` | Styles |
-| `data/graduates.csv` | The data: one row per year, field and degree level, with total graduates and women graduates |
-
-Years are academic years: `1970` means 1970–71, and the last year, `2009`, is 2009–10.
+| `data/graduates.csv` | The data the chart plots (generated; see below) |
+| `data/README.md` | Where the numbers come from, and how NCES's revisions affect them |
+| `data/raw/nces/` | Snapshots of the NCES tables the data is built from |
+| `data/raw/2013/` | The 2013 project's spreadsheets and data, kept for the record |
+| `scripts/build_data.py` | Builds `data/graduates.csv` from the snapshots, and can re-download them |
 
 ## Run it locally
 
@@ -28,16 +33,34 @@ python -m http.server 8000
 
 Then open <http://localhost:8000>.
 
+## Update the data
+
+```sh
+python scripts/build_data.py --fetch
+```
+
+This downloads the NCES tables again, saves new snapshots in `data/raw/nces/`, rebuilds
+`data/graduates.csv`, and prints how the numbers compare with the 2013 data. To add newer years once
+every table has them, raise `LAST_YEAR` in the script. To use a newer Digest edition of a table,
+change its edition in `TABLES`. It needs only Python 3.9 or later; there's nothing to install.
+
 ## Publish with GitHub Pages
 
 1. Push this repository to GitHub.
 2. In the repository, go to **Settings → Pages**.
-3. Under **Build and deployment**, choose **Deploy from a branch**, pick `main` and `/ (root)`, and save.
+3. Under **Build and deployment**, choose **Deploy from a branch**, pick the branch and `/ (root)`, and save.
 
 After a minute or so the site is live at `https://<your-username>.github.io/Female-Graduates-InfoVis/`.
 The empty `.nojekyll` file tells Pages to serve the files as they are, without running Jekyll.
 
 ## Sources
+
+U.S. Department of Education, National Center for Education Statistics, *Digest of Education
+Statistics*: tables 318.10, 325.25, 325.35, 325.40, 325.45, 325.60, 325.65 and 325.80 (2022 and 2023
+editions), and the 2011 edition for All Majors from 1970–71 to 1978–79. `data/README.md` has the
+links and the details.
+
+The 2013 version used:
 
 1. NCES, *Digest of Education Statistics 2011*, chapter 3 (degrees):
    <https://nces.ed.gov/programs/digest/2011menu_tables.asp>

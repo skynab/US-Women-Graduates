@@ -1,0 +1,69 @@
+{
+  "retrieved": "2026-12-26",
+  "tables": [
+    {
+      "field": "All Majors",
+      "table": "318.10",
+      "edition": "d23",
+      "title": "Degrees conferred by postsecondary institutions, by level of degree and sex of student: Selected years, 1869-70 through 2031-32",
+      "url": "https://nces.ed.gov/programs/digest/d23/tables/dt23_318.10.asp",
+      "years": "1869-70 to 2031-32"
+    },
+    {
+      "field": "Health",
+      "table": "325.60",
+      "edition": "d22",
+      "title": "Degrees in the health professions and related programs conferred by postsecondary institutions, by level of degree and sex of student: Academic years 1959-60 through 2020-21",
+      "url": "https://nces.ed.gov/programs/digest/d22/tables/dt22_325.60.asp",
+      "years": "1959-60 to 2020-21"
+    },
+    {
+      "field": "Education",
+      "table": "325.40",
+      "edition": "d23",
+      "title": "Degrees in education conferred by postsecondary institutions, by level of degree and sex of student: Selected academic years, 1949-50 through 2021-22",
+      "url": "https://nces.ed.gov/programs/digest/d23/tables/dt23_325.40.asp",
+      "years": "1949-50 to 2021-22"
+    },
+    {
+      "field": "Psychology",
+      "table": "325.80",
+      "edition": "d22",
+      "title": "Degrees in psychology conferred by postsecondary institutions, by level of degree and sex of student: Selected academic years, 1949-50 through 2020-21",
+      "url": "https://nces.ed.gov/programs/digest/d22/tables/dt22_325.80.asp",
+      "years": "1949-50 to 2020-21"
+    },
+    {
+      "field": "Mathematics",
+      "table": "325.65",
+      "edition": "d22",
+      "title": "Degrees in mathematics and statistics conferred by postsecondary institutions, by level of degree and sex of student: Selected academic years, 1949-50 through 2020-21",
+      "url": "https://nces.ed.gov/programs/digest/d22/tables/dt22_325.65.asp",
+      "years": "1949-50 to 2020-21"
+    },
+    {
+      "field": "Business",
+      "table": "325.25",
+      "edition": "d22",
+      "title": "Degrees in business conferred by postsecondary institutions, by level of degree and sex of student: Selected academic years, 1955-56 through 2020-21",
+      "url": "https://nces.ed.gov/programs/digest/d22/tables/dt22_325.25.asp",
+      "years": "1955-56 to 2020-21"
+    },
+    {
+      "field": "Computer Science",
+      "table": "325.35",
+      "edition": "d23",
+      "title": "Degrees in computer and information sciences conferred by postsecondary institutions, by level of degree and sex of student: Academic years 1964-65 through 2021-22",
+      "url": "https://nces.ed.gov/programs/digest/d23/tables/dt23_325.35.asp",
+      "years": "1964-65 to 2021-22"
+    },
+    {
+      "field": "Engineering",
+      "table": "325.45",
+      "edition": "d22",
+      "title": "Degrees in engineering and engineering technologies conferred by postsecondary institutions, by level of degree and sex of student: Selected academic years, 1949-50 through 2020-21",
+      "url": "https://nces.ed.gov/programs/digest/d22/tables/dt22_325.45.asp",
+      "years": "1949-50 to 2020-21"
+    }
+  ]
+}

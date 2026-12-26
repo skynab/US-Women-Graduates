@@ -9,7 +9,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Female Graduates</title>
-  <meta name="description" content="Interactive chart of the share of U.S. bachelor's, master's and doctoral degrees earned by women in eight majors, 1970 to 2009.">
+  <meta name="description" content="Interactive chart of the share of U.S. bachelor's, master's and doctoral degrees earned by women in eight majors, 1970-71 to 2020-21.">
   <link rel="icon" href="favicon.ico">
   <link rel="stylesheet" href="css/style.css">
   <script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js" defer></script>
@@ -18,25 +18,125 @@
 <body>
   <main>
     <h1>Percentage of Female Graduates</h1>
-    <div id="chart">
-      <noscript><p class="chart-error">This chart needs JavaScript to draw.</p></noscript>
-    </div>
+
+    <section class="chart-section" aria-label="Chart">
+      <div class="controls">
+        <div id="mode-switch" class="mode-switch" role="group" aria-label="What the chart shows"></div>
+        <div id="field-filters" class="field-filters" role="group" aria-label="Majors shown"></div>
+      </div>
+      <p id="chart-subtitle" class="subtitle"></p>
+      <div id="chart" class="chart">
+        <noscript><p class="chart-error">This chart needs JavaScript to draw. The numbers are in <a href="data/graduates.csv">data/graduates.csv</a>.</p></noscript>
+      </div>
+      <p class="chart-help">
+        Hover over the chart (or tab to it and use the arrow keys) to read every major's numbers for a year.
+        Click a major above to hide or show it.
+      </p>
+      <details id="table-view" class="table-view">
+        <summary>Show the numbers as a table</summary>
+        <div id="data-table" class="table-wrap"></div>
+      </details>
+    </section>
   </main>
 
-  <footer>
-    <p>June 8, 2013 :: Anthony Lazzaro</p>
+  <article class="about" aria-labelledby="about-title">
+    <h2 id="about-title">About this design</h2>
 
-    <p class="about">
-      This graph shows, for each of the majors listed on the side, the percentage of graduates who were women, from the 1970s up to 2009.<br>
-      Click a major in the legend to turn it on or off, and use the two squares under the graph to switch between percentages and numbers of women.<br>
-      Years are academic years: 1970 means 1970&ndash;71. <a href="data/graduates.csv" download>Download the data (CSV)</a>.
+    <p>
+      I made this for CS419, Introduction to Visualization, in the spring of 2013. It looks at the gender gap in
+      U.S. higher education for anyone who is or has been part of the university system, and especially for
+      scientists, engineers and educators. It was built to answer a handful of questions:
+    </p>
+    <ul>
+      <li>Is there a gender disparity in education, and how does it show itself?</li>
+      <li>When is the difference most extreme, and which subjects are the most and least balanced?</li>
+      <li>Does a trend carry on from one degree level to the next?</li>
+      <li>Which subjects have changed the most, and how has the gap changed overall since 1970?</li>
+    </ul>
+
+    <h3>How the data is encoded</h3>
+    <dl>
+      <dt>Vertical position: the share of graduates who are women</dt>
+      <dd>
+        Position is the channel people read most accurately, so it carries the most important number.
+      </dd>
+      <dt>Horizontal position: time</dt>
+      <dd>
+        I considered animating through the years, like a 2009 <cite>New York Times</cite> graphic of financial
+        markets, but an animation hides the overall trend of each degree level. Laid out along an axis, every
+        trend stays visible at once.
+      </dd>
+      <dt>Color: the major</dt>
+      <dd>
+        Color is the natural channel for categories, as long as there are no more than about eight of them.
+        All majors combined is black, the union of all colors, which also stands out in a crowd. The other colors
+        run from lighter for majors that start out with more women to darker for those with fewer, so no line
+        gets washed out.
+      </dd>
+      <dt>Separate panels: the degree level</dt>
+      <dd>
+        Bachelor's, master's and doctorate read left to right like a path through a lifetime, and keeping them
+        apart stops any one chart from having too much going on.
+      </dd>
+    </dl>
+
+    <h3>Interaction</h3>
+    <p>
+      Readers want two things from this data: to follow the trends of a few chosen majors, and to read
+      approximate values for a given year. Turning majors on and off answers the first; hovering over a year
+      answers the second.
+    </p>
+
+    <h3>Why lines</h3>
+    <p>
+      Line charts work much like bar charts here, but they are smoother and don't need the length of a bar, so
+      more majors fit in one chart. I also tried a stacked chart, but it made comparing majors confusing, and the
+      overall trend is already there as the All Majors line.
+    </p>
+
+    <h3>What changed in 2026</h3>
+    <ul>
+      <li>
+        The data now runs to 2020&ndash;21, from the current editions of the NCES tables. NCES has revised some
+        older numbers since 2013, mostly for Health and Business; the
+        <a href="https://github.com/skynab/Female-Graduates-InfoVis/blob/HEAD/data/README.md">data notes</a>
+        explain the sources and the build script.
+      </li>
+      <li>Each line is named at its end with its latest value, instead of in a separate legend.</li>
+      <li>Hovering shows every major's numbers for that year at all three degree levels.</li>
+      <li>The panels stack on narrow screens, and the chart works from the keyboard.</li>
+      <li>
+        Health, Psychology and Computer Science are slightly darker or more saturated so they don't wash out against
+        white, and with every line named at its end, no major depends on color alone.
+      </li>
+      <li>The numbers are available as a table and as a CSV file.</li>
+    </ul>
+  </article>
+
+  <footer>
+    <p>June 8, 2013 :: Anthony Lazzaro &middot; updated December 2026</p>
+
+    <p class="about-data">
+      Years are academic years: 1970 means 1970&ndash;71. Doctorates include professional degrees such as M.D.s and law degrees.<br>
+      <a href="data/graduates.csv" download>Download the data (CSV)</a> &middot;
+      <a href="https://github.com/skynab/Female-Graduates-InfoVis/blob/HEAD/data/README.md">How it was built</a>
     </p>
 
     <p class="sources">
+      Data: U.S. Department of Education, National Center for Education Statistics, <cite>Digest of Education Statistics</cite>,
+      tables <a href="https://nces.ed.gov/programs/digest/d23/tables/dt23_318.10.asp">318.10</a>,
+      <a href="https://nces.ed.gov/programs/digest/d22/tables/dt22_325.25.asp">325.25</a>,
+      <a href="https://nces.ed.gov/programs/digest/d23/tables/dt23_325.35.asp">325.35</a>,
+      <a href="https://nces.ed.gov/programs/digest/d23/tables/dt23_325.40.asp">325.40</a>,
+      <a href="https://nces.ed.gov/programs/digest/d22/tables/dt22_325.45.asp">325.45</a>,
+      <a href="https://nces.ed.gov/programs/digest/d22/tables/dt22_325.60.asp">325.60</a>,
+      <a href="https://nces.ed.gov/programs/digest/d22/tables/dt22_325.65.asp">325.65</a> and
+      <a href="https://nces.ed.gov/programs/digest/d22/tables/dt22_325.80.asp">325.80</a>
+      (2022 and 2023 editions); All Majors 1970&ndash;71 to 1978&ndash;79 from the 2011 edition.
+      <br>
+      Original 2013 sources:
       [1] <a href="https://nces.ed.gov/programs/digest/2011menu_tables.asp">nces.ed.gov/programs/digest/2011menu_tables.asp</a> + Chapter 3. + Degrees
-      <br>
       [2] <a href="https://nces.ed.gov/pubs97/97982.pdf">nces.ed.gov/pubs97/97982.pdf</a>
-      <br>
       [3] <a href="https://www2.census.gov/library/publications/2011/compendia/statab/131ed/tables/12s0299.pdf">census.gov Statistical Abstract 2012, table 299</a>
     </p>
   </footer>
