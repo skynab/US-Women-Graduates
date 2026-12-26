@@ -134,6 +134,7 @@
     const state = { mode: "percent", hidden: new Set(), hoverYear: null, hoverLevel: 0, story: null };
     const visibleFields = () => FIELDS.filter((f) => !state.hidden.has(f.name));
     const mode = () => MODES[state.mode];
+    const fieldListeners = []; // called whenever the majors shown (or the mode) change
 
     // Width of the end-label column: the longest "name value" label in either mode.
     const labelColumn = (() => {
@@ -322,7 +323,10 @@
             const year = Math.max(first, Math.min(last, Math.round(x.invert(mx))));
             showHover(year, p.i, my);
           })
-          .on("pointerleave", hideHover);
+          // A finger lifting off the screen also "leaves"; keep the readout until the next tap elsewhere.
+          .on("pointerleave", (event) => {
+            if (event.pointerType !== "touch") hideHover();
+          });
       });
 
       drawScale();
@@ -403,9 +407,10 @@
       panels.each(function (p) {
         const g = d3.select(this).select("g.labels");
         const items = labelLayout(p.i);
-        const sel = g.selectAll("g.label").data(items, (d) => d.f.name);
+        // Labels fading out are marked "exiting" so a major turned straight back on gets a fresh label.
+        const sel = g.selectAll("g.label:not(.exiting)").data(items, (d) => d.f.name);
 
-        sel.exit().transition().duration(animate ? DURATION : 0).attr("opacity", 0).remove();
+        sel.exit().classed("exiting", true).transition().duration(animate ? DURATION : 0).attr("opacity", 0).remove();
 
         const enter = sel.enter().append("g").attr("class", "label").attr("opacity", 0);
         enter.append("path").attr("class", "leader").attr("stroke", (d) => d.f.color);
@@ -521,6 +526,7 @@
 
     // Redraw everything that depends on the mode, the hidden majors and the story.
     function refresh(modeChanged) {
+      fieldListeners.forEach((fn) => fn());
       renderControls();
       if (modeChanged) {
         drawScale();
@@ -737,5 +743,18 @@
       cancelAnimationFrame(frame);
       frame = requestAnimationFrame(render);
     }).observe(chartEl);
+
+    // Hand the data and the major filters to the pipeline chart (js/pipeline.js), if the page has one.
+    if (window.Pipeline) {
+      window.Pipeline.init({
+        FIELDS, LEVELS, first, last, academicYear,
+        duration: DURATION,
+        labelFont: LABEL_FONT,
+        labelGap: LABEL_GAP,
+        percent: (f, li, year) => MODES.percent.value(point(f, li, year)),
+        visibleFields,
+        onFieldsChange: (fn) => fieldListeners.push(fn),
+      });
+    }
   }
 })();

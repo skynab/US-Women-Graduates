@@ -458,6 +458,139 @@ button {
   fill: var(--ink-2);
 }
 
+/* Pipeline chart */
+
+.pipeline-section {
+  max-width: 1150px;
+  margin: 2.25em auto 0;
+  padding-top: 1.5em;
+  border-top: 1px solid var(--grid);
+  text-align: left;
+}
+
+.pipeline-section h2 {
+  margin: 0 0 0.2em;
+  font-size: 1.7em;
+  font-weight: normal;
+}
+
+.pipeline-section .subtitle {
+  max-width: 52em;
+  margin-top: 0;
+}
+
+.pipeline-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5em;
+  margin: 0.8em 0 0.6em;
+}
+
+.pipeline-controls button {
+  min-width: 2.2em;
+  padding: 0.3em 0.7em;
+  border: 1px solid #b8b8b8;
+  border-radius: 6px;
+  background: var(--surface);
+  cursor: pointer;
+}
+
+.pipeline-controls button:disabled {
+  color: #aaa;
+  border-color: #ddd;
+  cursor: default;
+}
+
+.pipeline-controls #pipeline-play[aria-pressed="true"] {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: #fff;
+}
+
+.pipeline-controls input[type="range"] {
+  flex: 1 1 12em;
+  max-width: 28em;
+  accent-color: var(--ink);
+}
+
+.pipeline-controls output {
+  min-width: 4.5em;
+  font-weight: bold;
+  font-variant-numeric: tabular-nums;
+}
+
+.pipeline-body {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 0.5em 2.5em;
+}
+
+.pipeline-chart {
+  flex: 1 1 520px;
+  max-width: 760px;
+  min-width: 0;
+}
+
+.pipeline-chart svg {
+  display: block;
+  overflow: visible;
+  touch-action: pan-y;
+}
+
+.pipeline-chart svg:focus {
+  outline: none;
+}
+
+.pipeline-chart svg:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 6px;
+}
+
+.pipeline-readout {
+  flex: 1 1 16em;
+  margin: 2.2em 0 0;
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--ink);
+}
+
+.pipeline-columns line {
+  stroke: #c8c8c8;
+  shape-rendering: crispEdges;
+}
+
+.pipeline-columns text {
+  font-size: 14px;
+  fill: var(--ink);
+}
+
+.pl path {
+  fill: none;
+  stroke-width: 2px;
+  stroke-linejoin: round;
+}
+
+.pl circle {
+  stroke: var(--surface);
+  stroke-width: 2px;
+}
+
+.pipeline-values text {
+  font-size: 12px;
+  font-weight: bold;
+  fill: var(--ink);
+  paint-order: stroke;
+  stroke: var(--surface);
+  stroke-width: 4px;
+  stroke-linejoin: round;
+}
+
+.pipeline-overlay {
+  cursor: default;
+}
+
 /* Trends */
 
 .trends,

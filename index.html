@@ -13,6 +13,7 @@
   <link rel="icon" href="favicon.ico">
   <link rel="stylesheet" href="css/style.css">
   <script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js" defer></script>
+  <script src="js/pipeline.js" defer></script>
   <script src="js/chart.js" defer></script>
 </head>
 <body>
@@ -37,6 +38,27 @@
         <summary>Show the numbers as a table</summary>
         <div id="data-table" class="table-wrap"></div>
       </details>
+    </section>
+
+    <section id="pipeline" class="pipeline-section" aria-labelledby="pipeline-title">
+      <h2 id="pipeline-title">From bachelor's to doctorate</h2>
+      <p class="subtitle">
+        Women's share of degrees at each level, in one year, for the majors chosen above. A line that slopes down
+        loses women on the way up the degree ladder. In 1970&ndash;71 every line sloped down; drag the slider or
+        press Play to see that change.
+      </p>
+      <div class="pipeline-controls">
+        <label for="pipeline-year">Year</label>
+        <button type="button" id="pipeline-prev" aria-label="Previous year">&lsaquo;</button>
+        <input type="range" id="pipeline-year" min="1970" max="2020" step="1" value="2020">
+        <button type="button" id="pipeline-next" aria-label="Next year">&rsaquo;</button>
+        <output id="pipeline-year-label" for="pipeline-year"></output>
+        <button type="button" id="pipeline-play" aria-pressed="false">Play</button>
+      </div>
+      <div class="pipeline-body">
+        <div id="pipeline-chart" class="pipeline-chart"></div>
+        <p id="pipeline-readout" class="pipeline-readout" aria-live="polite"></p>
+      </div>
     </section>
   </main>
 
@@ -260,6 +282,10 @@
       </li>
       <li>The numbers are available as a table and as a CSV file.</li>
       <li>The trends above can each be shown on the chart.</li>
+      <li>
+        A second chart follows each major from bachelor's to master's to doctorate in a chosen year, the
+        "path through a lifetime" from the original design, made explicit.
+      </li>
     </ul>
   </details>
 
