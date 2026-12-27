@@ -8,35 +8,510 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Female Graduates</title>
-  <meta name="description" content="Interactive chart of the share of U.S. bachelor's, master's and doctoral degrees earned by women in eight majors, 1970 to 2009.">
+  <title>Women's Share of U.S. Degrees since 1970</title>
+  <meta name="description" content="Interactive charts of the share of U.S. bachelor's, master's and doctoral degrees earned by women since 1970-71, by major, degree level, and race and ethnicity.">
   <link rel="icon" href="favicon.ico">
   <link rel="stylesheet" href="css/style.css">
   <script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js" defer></script>
+  <script src="js/trends.js" defer></script>
+  <script src="js/pipeline.js" defer></script>
+  <script src="js/heatmap.js" defer></script>
+  <script src="js/race.js" defer></script>
   <script src="js/chart.js" defer></script>
 </head>
 <body>
   <main>
-    <h1>Percentage of Female Graduates</h1>
-    <div id="chart">
-      <noscript><p class="chart-error">This chart needs JavaScript to draw.</p></noscript>
-    </div>
+    <h1>Women's Share of U.S. Degrees since 1970</h1>
+
+    <section class="chart-section" aria-label="Chart">
+      <div class="controls">
+        <div id="mode-switch" class="mode-switch" role="group" aria-label="What the chart shows"></div>
+        <div id="field-filters" class="field-filters" role="group" aria-label="Majors shown"></div>
+      </div>
+      <p id="chart-subtitle" class="subtitle"></p>
+      <div id="chart" class="chart">
+        <noscript><p class="chart-error">This chart needs JavaScript to draw. The numbers are in <a href="data/graduates.csv">data/graduates.csv</a>.</p></noscript>
+      </div>
+      <p class="chart-help">
+        Hover over the chart (or tab to it and use the arrow keys) to read every major's numbers for a year.
+        Click a major above to hide or show it.
+      </p>
+      <details class="trend-notes" open>
+        <summary>Trends in this chart <span class="trend-count"></span></summary>
+        <div id="main-trends" class="trend-carousel" aria-live="polite">
+        <article class="story">
+          <h3>Women became the majority, one degree at a time</h3>
+          <p>
+            In 1970&ndash;71, women earned 43% of bachelor's degrees, 39% of master's degrees and 11% of doctorates.
+            They became the majority of bachelor's graduates in 1981&ndash;82. Master's degrees took longer: that same
+            year women earned just 251 fewer master's degrees than men, then slipped back for four years before crossing
+            for good in 1986&ndash;87. Doctorates followed in 2005&ndash;06. By 2020&ndash;21 women earned 58% of bachelor's, 62% of
+            master's and 56% of doctoral degrees.
+          </p>
+          <div class="story-actions">
+            <button type="button" class="story-button"
+              data-show="All Majors" data-mode="percent"
+              data-marks="All Majors, Bachelor's, 1981; All Majors, Master's, 1986; All Majors, Doctorate, 2005"
+              data-caption="Women passed half of all bachelor's degrees in 1981–82, master's in 1986–87 and doctorates in 2005–06.">Show on the chart</button>
+          </div>
+        </article>
+        <article class="story">
+          <h3>The rise and fall of women in computer science</h3>
+          <p>
+            Through the 1970s and early 1980s, women's share of computer science bachelor's degrees nearly tripled, from
+            14% in 1970&ndash;71 to a peak of 37% in 1983&ndash;84. Then it fell, to 29% by 1990&ndash;91 and 18% by
+            2010&ndash;11, and it has only climbed back to 22%. The fall wasn't only in share. CS degrees overall nearly
+            halved between 1985&ndash;86 and 1995&ndash;96, and the number going to women fell from 15,129 to 6,749.
+            When CS degrees boomed again, women's share didn't follow.
+          </p>
+          <p>
+            The explanation most often given starts with the personal computer. Home computers arrived in the early
+            1980s and were marketed to boys, so more young men reached college already programming, and introductory
+            courses came to assume that head start. NPR's Planet Money told the story in
+            <a href="https://www.npr.org/sections/money/2014/10/17/356944145/episode-576-when-women-stopped-coding">When Women Stopped Coding</a>
+            (2014), and Jane Margolis and Allan Fisher studied how it played out at Carnegie Mellon in
+            <cite>Unlocking the Clubhouse: Women in Computing</cite> (2002).
+          </p>
+          <div class="story-actions">
+            <button type="button" class="story-button"
+              data-show="Computer Science; All Majors" data-mode="percent" data-years="1983-2010"
+              data-marks="Computer Science, Bachelor's, 1983; Computer Science, Bachelor's, 2010"
+              data-caption="Women's share of computer science bachelor's peaked at 37% in 1983–84 and fell to 18% by 2010–11.">Show the share</button>
+            <button type="button" class="story-button"
+              data-show="Computer Science" data-mode="count" data-years="1985-1995"
+              data-marks="Computer Science, Bachelor's, 1985; Computer Science, Bachelor's, 1995"
+              data-caption="The number of women earning computer science bachelor's fell by more than half in ten years.">Show the numbers</button>
+          </div>
+        </article>
+        <article class="story">
+          <h3>Business opens up</h3>
+          <p>
+            In 1970&ndash;71 only 9% of business bachelor's degrees went to women. Fifteen years later it was 46%, and
+            the number of women graduating in business had grown tenfold, from 10,454 to 108,285. Master's degrees in
+            business went from 4% women to 31% over the same years. Meanwhile education, which more women had studied
+            than any other field, shrank: education bachelor's fell by half, and in 1981&ndash;82 more women graduated in business
+            than in education for the first time.
+          </p>
+          <p>
+            The economist Claudia Goldin calls this the
+            <a href="https://www.nber.org/papers/w11953">quiet revolution</a>: from the 1970s, young women began to
+            expect long careers and chose degrees that led to them. Her research on women in the workforce won the
+            2023 Nobel Prize in economics.
+          </p>
+          <div class="story-actions">
+            <button type="button" class="story-button"
+              data-show="Business; Education; All Majors" data-mode="percent" data-years="1970-1985"
+              data-marks="Business, Bachelor's, 1970; Business, Bachelor's, 1985"
+              data-caption="Women's share of business bachelor's rose from 9% to 46% between 1970–71 and 1985–86.">Show the share</button>
+            <button type="button" class="story-button"
+              data-show="Business; Education" data-mode="count" data-years="1970-1985"
+              data-marks="Business, Bachelor's, 1970; Business, Bachelor's, 1985"
+              data-caption="The number of women graduating in business grew tenfold, passing education in 1981–82.">Show the numbers</button>
+          </div>
+        </article>
+        <article class="story">
+          <h3>Mathematics: a smaller share of a bigger field</h3>
+          <p>
+            Women's share of mathematics and statistics bachelor's peaked at 48% in 1998&ndash;99 and has drifted down
+            to 42%. That isn't women leaving. The number of women graduating in the field more than doubled, from 5,380
+            in 2000&ndash;01 to 11,387 in 2020&ndash;21; men's numbers just grew faster, from 5,791 to 15,705. NCES counts
+            mathematics and statistics together, so one possibility is that the growth of statistics and data science
+            drew more men, but telling the two apart needs more detailed data than these tables have.
+          </p>
+          <p>
+            The share drops further up the ladder: in 2020&ndash;21 women earned 42% of math bachelor's and 41% of
+            master's degrees, but only 28% of doctorates.
+          </p>
+          <div class="story-actions">
+            <button type="button" class="story-button"
+              data-show="Mathematics; All Majors" data-mode="percent" data-years="1998-2020"
+              data-marks="Mathematics, Bachelor's, 1998; Mathematics, Bachelor's, 2020"
+              data-caption="Women's share of math and statistics bachelor's fell from 48% in 1998–99 to 42% in 2020–21.">Show the share</button>
+            <button type="button" class="story-button"
+              data-show="Mathematics" data-mode="count" data-years="2000-2020"
+              data-marks="Mathematics, Bachelor's, 2000; Mathematics, Bachelor's, 2020"
+              data-caption="Over the same years, the number of women earning math and statistics bachelor's more than doubled.">Show the numbers</button>
+          </div>
+        </article>
+        <article class="story">
+          <h3>Engineering: the slowest climb</h3>
+          <p>
+            Engineering started from almost nothing: women earned under 1% of its bachelor's degrees in 1970&ndash;71.
+            Their share climbed quickly to 14% by the mid-1980s, then stalled: 14% in 1990&ndash;91, 18% in 2000&ndash;01
+            and 17% in 2010&ndash;11, before rising to 23% in 2020&ndash;21. Engineering and computer science are now the two
+            majors here furthest from parity.
+          </p>
+          <div class="story-actions">
+            <button type="button" class="story-button"
+              data-show="Engineering; All Majors" data-mode="percent" data-years="1990-2010"
+              data-marks="Engineering, Bachelor's, 1990; Engineering, Bachelor's, 2010"
+              data-caption="Women's share of engineering bachelor's barely moved between 1990–91 and 2010–11.">Show on the chart</button>
+          </div>
+        </article>
+        <article class="story">
+          <h3>Health doctorates: the biggest change of all</h3>
+          <p>
+            No line on this chart moved further than health doctorates, which include medical, dental and pharmacy
+            degrees as well as Ph.D.s. Women earned 7% of them in 1970&ndash;71, became the majority in
+            2003&ndash;04, and earned 61% in 2020&ndash;21.
+          </p>
+          <p>
+            The number of women earning them quadrupled after 1995, from 12,741 to 52,428, and part of that is a change in
+            what the degrees are. Pharmacy made the Pharm.D. its only entry-level degree for students starting in 2000,
+            and <a href="https://timeline.apta.org/timeline/the-clinical-doctorate-or-dpt-becomes-the-only-degree-conferred-by-capte-accredited-educational-institutions/">physical therapy</a>
+            required every program to award the doctorate (D.P.T.) by the end of 2015. Graduates who used to earn a
+            bachelor's or master's degree now earn a doctorate.
+          </p>
+          <div class="story-actions">
+            <button type="button" class="story-button"
+              data-show="Health; All Majors" data-mode="percent"
+              data-marks="Health, Doctorate, 1970; Health, Doctorate, 2003"
+              data-caption="Women went from 7% of health doctorates in 1970–71 to the majority in 2003–04.">Show the share</button>
+            <button type="button" class="story-button"
+              data-show="Health" data-mode="count" data-years="1995-2020"
+              data-marks="Health, Doctorate, 1995; Health, Doctorate, 2020"
+              data-caption="The number of women earning health doctorates quadrupled after 1995, partly because pharmacy and physical therapy moved to doctorates.">Show the numbers</button>
+          </div>
+        </article>
+        </div>
+        <button type="button" id="story-clear" class="trend-clear" hidden>Back to all majors</button>
+      </details>
+      <details id="table-view" class="table-view">
+        <summary>Show the numbers as a table</summary>
+        <div id="data-table" class="table-wrap"></div>
+      </details>
+    </section>
+
+    <section id="pipeline" class="pipeline-section" aria-labelledby="pipeline-title">
+      <h2 id="pipeline-title">From bachelor's to doctorate</h2>
+      <p class="subtitle">
+        Women's share of degrees at each level, in one year, for the majors chosen above. A line that slopes down
+        loses women on the way up the degree ladder. In 1970&ndash;71 every line sloped down; drag the slider or
+        press Play to see that change.
+      </p>
+      <div class="pipeline-controls">
+        <label for="pipeline-year">Year</label>
+        <button type="button" id="pipeline-prev" aria-label="Previous year">&lsaquo;</button>
+        <input type="range" id="pipeline-year" min="1970" max="2020" step="1" value="2020">
+        <button type="button" id="pipeline-next" aria-label="Next year">&rsaquo;</button>
+        <output id="pipeline-year-label" for="pipeline-year"></output>
+        <button type="button" id="pipeline-play" aria-pressed="false">Play</button>
+      </div>
+      <div class="pipeline-body">
+        <div id="pipeline-chart" class="pipeline-chart"></div>
+        <p id="pipeline-readout" class="pipeline-readout" aria-live="polite"></p>
+      </div>
+
+      <details class="trend-notes" open>
+        <summary>Trends in this chart <span class="trend-count"></span></summary>
+        <div class="trend-carousel" aria-live="polite">
+          <article class="story">
+            <h3>1970&ndash;71: every major lost women on the way up</h3>
+            <p>
+              In 1970&ndash;71 women's share fell at each step in every major. Across all majors it went from 43% of
+              bachelor's degrees to 39% of master's degrees and 11% of doctorates; in health, from 77% to 56% to 7%.
+            </p>
+            <div class="story-actions">
+              <button type="button" class="story-button" data-pipeline-year="1970" data-pipeline-pick="All Majors; Health">Show 1970&ndash;71</button>
+            </div>
+          </article>
+          <article class="story">
+            <h3>Three majors now gain women at the top</h3>
+            <p>
+              In engineering, computer science and business, women now make up a larger share of doctorates than of
+              bachelor's degrees: in engineering every year since 2004&ndash;05, in computer science since
+              2005&ndash;06, and in business for the first time in 2020&ndash;21. In all three the share peaks at the
+              master's level. In computer science it goes from 22% of bachelor's degrees to 34% of master's degrees
+              and 25% of doctorates.
+            </p>
+            <div class="story-actions">
+              <button type="button" class="story-button" data-pipeline-year="2020" data-pipeline-pick="Engineering; Computer Science; Business">Show the three majors</button>
+            </div>
+          </article>
+          <article class="story">
+            <h3>Mathematics still loses women at the doctorate</h3>
+            <p>
+              Women earned 42% of math and statistics bachelor's degrees and 41% of master's degrees in
+              2020&ndash;21, but only 28% of doctorates. Apart from health, no major here loses more of its share
+              between the bachelor's and the doctorate.
+            </p>
+            <div class="story-actions">
+              <button type="button" class="story-button" data-pipeline-year="2020" data-pipeline-pick="Mathematics">Show mathematics</button>
+            </div>
+          </article>
+          <article class="story">
+            <h3>Health's drop is partly a change of profession</h3>
+            <p>
+              Health has the steepest fall, from 85% of bachelor's degrees to 61% of doctorates in 2020&ndash;21. But
+              its two ends are different jobs: health bachelor's degrees include fields such as nursing, while health
+              doctorates are largely professional degrees in medicine, dentistry, pharmacy and physical therapy.
+            </p>
+            <div class="story-actions">
+              <button type="button" class="story-button" data-pipeline-year="2020" data-pipeline-pick="Health">Show health</button>
+            </div>
+          </article>
+        </div>
+      </details>
+    </section>
+
+    <section id="parity" class="pipeline-section heatmap-section" aria-labelledby="parity-title">
+      <h2 id="parity-title">Which majors reached parity, and when</h2>
+      <p class="subtitle">
+        Each row is a major and each column a year, colored by women's share of the degrees. This chart adds ten
+        majors to the eight above, sorted by their latest share of bachelor's degrees. Seven of the added majors'
+        NCES tables end in 2017&ndash;18.
+      </p>
+      <div id="heatmap-legend" class="heatmap-legend" aria-hidden="true"></div>
+      <div id="heatmap" class="heatmap"></div>
+      <p class="chart-help">
+        Point at a cell (or tab to the chart and use the arrow keys) to read its numbers.
+        <a href="data/more-fields.csv" download>Download the ten added majors (CSV)</a>.
+      </p>
+
+      <details class="trend-notes" open>
+        <summary>Trends in this chart <span class="trend-count"></span></summary>
+        <div class="trend-carousel" aria-live="polite">
+          <article class="story">
+            <h3>Doctorates changed the most</h3>
+            <p>
+              In 1970&ndash;71 not one row of this chart had women earning most of its doctorates; the highest share
+              was 34%, in foreign languages. In the latest year available, 11 of the 18 rows do. Bachelor's degrees
+              started further along: 6 rows were majority women in 1970&ndash;71, and 12 are now.
+            </p>
+          </article>
+          <article class="story">
+            <h3>Agriculture: from 4% to 59%</h3>
+            <p>
+              Agriculture and natural resources changed more than any other major here. Women earned 4% of its
+              bachelor's degrees in 1970&ndash;71 and 59% in 2020&ndash;21, and its doctorates went from 6% women to
+              72%.
+            </p>
+            <div class="story-actions">
+              <button type="button" class="story-button" data-heatmap-rows="Agriculture">Point it out</button>
+            </div>
+          </article>
+          <article class="story">
+            <h3>Still mostly men: engineering and computer science</h3>
+            <p>
+              In the latest year, engineering (23%) and computer science (22%) are the only majors where women earn
+              under 35% of bachelor's degrees. Physical sciences (40%, in 2017&ndash;18) and mathematics (42%) come
+              next.
+            </p>
+            <div class="story-actions">
+              <button type="button" class="story-button" data-heatmap-rows="Engineering; Computer Science">Point them out</button>
+            </div>
+          </article>
+          <article class="story">
+            <h3>English and languages started out mostly women</h3>
+            <p>
+              English and foreign languages were already mostly women in 1970&ndash;71 (66% and 74% of bachelor's
+              degrees) and have changed little since; foreign languages have even slipped, to 69% in 2017&ndash;18.
+              Their doctorates moved much further, from 29% and 34% women to 60% and 58%.
+            </p>
+            <div class="story-actions">
+              <button type="button" class="story-button" data-heatmap-rows="English; Foreign languages">Point them out</button>
+            </div>
+          </article>
+        </div>
+      </details>
+    </section>
+
+    <section id="race" class="pipeline-section race-section" aria-labelledby="race-title">
+      <h2 id="race-title">Women's share within each race and ethnicity group</h2>
+      <p class="subtitle">
+        Of the degrees earned by each group, the percentage earned by women. NCES reports these numbers for
+        1976&ndash;77, 1980&ndash;81, 1990&ndash;91, 1999&ndash;2000, 2000&ndash;01 and 2008&ndash;09 (the dots), then
+        every year from 2009&ndash;10; dashed lines cross the years in between.
+      </p>
+      <div id="race-trend" class="chart race-trend"></div>
+      <p class="chart-help">
+        Hover over the chart (or tab to it and use the arrow keys) to read every group's numbers for a reported year.
+      </p>
+
+      <details class="trend-notes" open>
+        <summary>Trends in this chart <span class="trend-count"></span></summary>
+        <div class="trend-carousel" aria-live="polite">
+          <article class="story">
+            <h3>Black graduates: the highest share of women</h3>
+            <p>
+              Black graduates have had the highest share of women at every level in nearly every reported year. In
+              1976&ndash;77, 57% of Black bachelor's graduates were women, when the figure for all students was 46%;
+              in 2022&ndash;23, women earned 69% of the doctorates earned by Black graduates, against 58% for all
+              students. The one exception: in 2022&ndash;23 American Indian/Alaska Native bachelor's graduates edged
+              ahead, 64.9% to 64.7%.
+            </p>
+            <div class="story-actions">
+              <button type="button" class="story-button" data-race-focus="Black">Pick out Black graduates</button>
+            </div>
+          </article>
+          <article class="story">
+            <h3>International students: mostly men</h3>
+            <p>
+              In 2022&ndash;23, international students were the only group in which men earned most of the degrees,
+              at every level: women earned 47% of their bachelor's degrees, 44% of their master's degrees and 41% of
+              their doctorates. At the bachelor's level that's recent: from 2008&ndash;09 to 2012&ndash;13, slightly
+              more than half of international bachelor's graduates were women.
+            </p>
+            <div class="story-actions">
+              <button type="button" class="story-button" data-race-focus="Nonresident">Pick out international students</button>
+            </div>
+          </article>
+        </div>
+      </details>
+
+      <h3 class="race-subhead">By major</h3>
+      <div class="controls race-controls">
+        <div id="race-view" class="mode-switch" role="group" aria-label="What the radars compare"></div>
+        <div id="race-who" class="mode-switch" role="group" aria-label="Who is counted"></div>
+        <div id="race-level" class="mode-switch" role="group" aria-label="Degree level"></div>
+        <div id="race-year" class="mode-switch" role="group" aria-label="Academic year"></div>
+      </div>
+      <p id="race-radar-subtitle" class="subtitle"></p>
+      <div id="race-radars" class="race-radars"></div>
+
+      <details class="trend-notes" open>
+        <summary>Trends in these radars <span class="trend-count"></span></summary>
+        <div class="trend-carousel" aria-live="polite">
+          <article class="story">
+            <h3>Engineering: few Black students, many international ones</h3>
+            <p>
+              Black students earned 9.9% of all bachelor's degrees in 2021&ndash;22 but 4.5% of engineering degrees,
+              less than half their share (0.45&times;). American Indian/Alaska Native students were also well under
+              theirs (0.52&times;), while international (1.88&times;) and Asian/Pacific Islander students
+              (1.47&times;) earned engineering degrees well beyond their share.
+            </p>
+            <div class="story-actions">
+              <button type="button" class="story-button" data-race-radars="groups|Bachelor's|Engineering|all|2021">Show engineering</button>
+            </div>
+          </article>
+          <article class="story">
+            <h3>Computer science: twice the share for Asian and international students</h3>
+            <p>
+              Asian/Pacific Islander (2.22&times;) and international students (2.11&times;) earned computer science
+              bachelor's degrees at more than twice their share of all degrees in 2021&ndash;22, while Hispanic
+              (0.73&times;) and American Indian/Alaska Native students (0.64&times;) earned them well under theirs.
+            </p>
+            <div class="story-actions">
+              <button type="button" class="story-button" data-race-radars="groups|Bachelor's|Computer Science|all|2021">Show computer science</button>
+            </div>
+          </article>
+          <article class="story">
+            <h3>Education and health pull the other way</h3>
+            <p>
+              International students earn few education (0.28&times;) or health (0.25&times;) degrees, and
+              Asian/Pacific Islander students few in education (0.35&times;). Black students are over-represented in
+              health (1.30&times;), and American Indian/Alaska Native (1.43&times;) and White students
+              (1.26&times;) in education. Figures are for bachelor's degrees in 2021&ndash;22.
+            </p>
+            <div class="story-actions">
+              <button type="button" class="story-button" data-race-radars="groups|Bachelor's|Education|all|2021">Show education</button>
+              <button type="button" class="story-button" data-race-radars="groups|Bachelor's|Health|all|2021">Show health</button>
+            </div>
+          </article>
+          <article class="story">
+            <h3>Counting only women changes the engineering picture</h3>
+            <p>
+              Among women, Asian/Pacific Islander graduates earn engineering bachelor's degrees at 1.89&times; their
+              share of women's degrees and international graduates at 2.09&times;, both higher than for all
+              graduates. Black women stay at about half their share (0.48&times;).
+            </p>
+            <div class="story-actions">
+              <button type="button" class="story-button" data-race-radars="groups|Bachelor's|Engineering|women|2021">Show women in engineering</button>
+            </div>
+          </article>
+        </div>
+      </details>
+
+      <details id="race-table-view" class="table-view">
+        <summary>Show the numbers as a table</summary>
+        <div id="race-table" class="table-wrap"></div>
+      </details>
+
+      <p class="race-notes">
+        AI/AN is American Indian/Alaska Native, and multiracial means two or more races.
+        Race groups are non-Hispanic; NCES counts Hispanic origin separately. International students are those NCES
+        calls nonresidents: students in the U.S. on a visa or temporary basis, counted apart from every race group.
+        Asian and Pacific Islander students are combined, as NCES reported them before 2010&ndash;11; two or more
+        races has been reported only since 2010&ndash;11. In the radars, engineering leaves out engineering
+        technologies and business includes culinary and personal services, so they differ slightly from the charts
+        above, and shares of fewer than 30 degrees are left out.
+        <a href="data/race.csv" download>Download the trend data</a> or
+        <a href="data/race-fields.csv" download>the data by major</a> (CSV).
+      </p>
+    </section>
   </main>
 
-  <footer>
-    <p>June 8, 2013 :: Anthony Lazzaro</p>
+  <details class="how-made">
+    <summary>How this was made</summary>
 
-    <p class="about">
-      This graph shows, for each of the majors listed on the side, the percentage of graduates who were women, from the 1970s up to 2009.<br>
-      Click a major in the legend to turn it on or off, and use the two squares under the graph to switch between percentages and numbers of women.<br>
-      Years are academic years: 1970 means 1970&ndash;71. <a href="data/graduates.csv" download>Download the data (CSV)</a>.
+    <p>
+      I made this for CS419, Introduction to Visualization, in the spring of 2013. It looks at the gender gap in
+      U.S. higher education for anyone who is or has been part of the university system, and especially for
+      scientists, engineers and educators. It was built to answer a handful of questions:
+    </p>
+    <ul>
+      <li>Is there a gender disparity in education, and how does it show itself?</li>
+      <li>When is the difference most extreme, and which subjects are the most and least balanced?</li>
+      <li>Does a trend carry on from one degree level to the next?</li>
+      <li>Which subjects have changed the most, and how has the gap changed overall since 1970?</li>
+    </ul>
+
+    <h3>What changed in 2026</h3>
+    <ul>
+      <li>
+        The data now runs to 2020&ndash;21, from the current editions of the NCES tables. NCES has revised some
+        older numbers since 2013, mostly for Health and Business; the
+        <a href="https://github.com/skynab/Female-Graduates-InfoVis/blob/HEAD/data/README.md">data notes</a>
+        explain the sources and the build script.
+      </li>
+      <li>Each line is named at its end with its latest value, instead of in a separate legend.</li>
+      <li>Hovering shows every major's numbers for that year at all three degree levels.</li>
+      <li>The panels stack on narrow screens, and the chart works from the keyboard.</li>
+      <li>
+        Health, Psychology and Computer Science are slightly darker or more saturated so they don't wash out against
+        white, and with every line named at its end, no major depends on color alone.
+      </li>
+      <li>The numbers are available as a table and as a CSV file.</li>
+      <li>Each chart has a panel of trends under it, and each trend can be shown on its chart.</li>
+      <li>
+        A second chart follows each major from bachelor's to master's to doctorate in a chosen year.
+      </li>
+      <li>
+        A heatmap shows when each of 18 majors moved toward or past parity, including ten that have too few
+        years, or too many lines, for the charts above.
+      </li>
+      <li>
+        A race and ethnicity view follows women's share of each group's degrees since 1976&ndash;77, with small
+        radar charts comparing the groups by major: how often each group earns a major for its size, or women's
+        share within each group.
+      </li>
+    </ul>
+  </details>
+
+  <footer>
+    <p>June 8, 2013 :: Anthony Lazzaro &middot; updated December 2026</p>
+
+    <p class="about-data">
+      Years are academic years: 1970 means 1970&ndash;71. Doctorates include professional degrees such as M.D.s and law degrees.<br>
+      <a href="data/graduates.csv" download>Download the data (CSV)</a> &middot;
+      <a href="https://github.com/skynab/Female-Graduates-InfoVis/blob/HEAD/data/README.md">How it was built</a>
     </p>
 
     <p class="sources">
+      Data: U.S. Department of Education, National Center for Education Statistics, <cite>Digest of Education Statistics</cite>,
+      tables <a href="https://nces.ed.gov/programs/digest/d23/tables/dt23_318.10.asp">318.10</a>,
+      <a href="https://nces.ed.gov/programs/digest/d22/tables/dt22_325.25.asp">325.25</a>,
+      <a href="https://nces.ed.gov/programs/digest/d23/tables/dt23_325.35.asp">325.35</a>,
+      <a href="https://nces.ed.gov/programs/digest/d23/tables/dt23_325.40.asp">325.40</a>,
+      <a href="https://nces.ed.gov/programs/digest/d22/tables/dt22_325.45.asp">325.45</a>,
+      <a href="https://nces.ed.gov/programs/digest/d22/tables/dt22_325.60.asp">325.60</a>,
+      <a href="https://nces.ed.gov/programs/digest/d22/tables/dt22_325.65.asp">325.65</a> and
+      <a href="https://nces.ed.gov/programs/digest/d22/tables/dt22_325.80.asp">325.80</a>
+      (2022 and 2023 editions); All Majors 1970&ndash;71 to 1978&ndash;79 from the 2011 edition.
+      <br>
+      Original 2013 sources:
       [1] <a href="https://nces.ed.gov/programs/digest/2011menu_tables.asp">nces.ed.gov/programs/digest/2011menu_tables.asp</a> + Chapter 3. + Degrees
-      <br>
       [2] <a href="https://nces.ed.gov/pubs97/97982.pdf">nces.ed.gov/pubs97/97982.pdf</a>
-      <br>
       [3] <a href="https://www2.census.gov/library/publications/2011/compendia/statab/131ed/tables/12s0299.pdf">census.gov Statistical Abstract 2012, table 299</a>
     </p>
   </footer>

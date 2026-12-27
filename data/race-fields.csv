@@ -1,0 +1,480 @@
+year,academic_year,level,group,field,total,women,source
+2020,2020-21,Bachelor's,All students,All Majors,2066463,1205666,NCES Digest 2023 tables 322.30 and 322.50
+2020,2020-21,Bachelor's,American Indian/Alaska Native,All Majors,9542,6136,NCES Digest 2023 tables 322.30 and 322.50
+2020,2020-21,Bachelor's,Asian/Pacific Islander,All Majors,169289,93569,NCES Digest 2023 tables 322.30 and 322.50
+2020,2020-21,Bachelor's,Asian,All Majors,164870,91019,NCES Digest 2023 tables 322.30 and 322.50
+2020,2020-21,Bachelor's,Pacific Islander,All Majors,4419,2550,NCES Digest 2023 tables 322.30 and 322.50
+2020,2020-21,Bachelor's,Black,All Majors,206530,134443,NCES Digest 2023 tables 322.30 and 322.50
+2020,2020-21,Bachelor's,Hispanic,All Majors,324901,201627,NCES Digest 2023 tables 322.30 and 322.50
+2020,2020-21,Bachelor's,White,All Majors,1172068,673006,NCES Digest 2023 tables 322.30 and 322.50
+2020,2020-21,Bachelor's,Two or more races,All Majors,81386,48376,NCES Digest 2023 tables 322.30 and 322.50
+2020,2020-21,Bachelor's,Nonresident,All Majors,102747,48509,NCES Digest 2023 tables 322.30 and 322.50
+2021,2021-22,Bachelor's,All students,All Majors,2015035,1179719,NCES Digest 2023 tables 322.30 and 322.50
+2021,2021-22,Bachelor's,American Indian/Alaska Native,All Majors,8912,5785,NCES Digest 2023 tables 322.30 and 322.50
+2021,2021-22,Bachelor's,Asian/Pacific Islander,All Majors,174601,96638,NCES Digest 2023 tables 322.30 and 322.50
+2021,2021-22,Bachelor's,Asian,All Majors,170278,94124,NCES Digest 2023 tables 322.30 and 322.50
+2021,2021-22,Bachelor's,Pacific Islander,All Majors,4323,2514,NCES Digest 2023 tables 322.30 and 322.50
+2021,2021-22,Bachelor's,Black,All Majors,199962,130424,NCES Digest 2023 tables 322.30 and 322.50
+2021,2021-22,Bachelor's,Hispanic,All Majors,325929,203025,NCES Digest 2023 tables 322.30 and 322.50
+2021,2021-22,Bachelor's,White,All Majors,1129570,650262,NCES Digest 2023 tables 322.30 and 322.50
+2021,2021-22,Bachelor's,Two or more races,All Majors,81658,48497,NCES Digest 2023 tables 322.30 and 322.50
+2021,2021-22,Bachelor's,Nonresident,All Majors,94403,45088,NCES Digest 2023 tables 322.30 and 322.50
+2020,2020-21,Bachelor's,All students,Health,267993,227251,NCES Digest 2023 tables 322.30 and 322.50
+2020,2020-21,Bachelor's,American Indian/Alaska Native,Health,1537,1319,NCES Digest 2023 tables 322.30 and 322.50
+2020,2020-21,Bachelor's,Asian/Pacific Islander,Health,22230,17270,NCES Digest 2023 tables 322.30 and 322.50
+2020,2020-21,Bachelor's,Asian,Health,21445,16655,NCES Digest 2023 tables 322.30 and 322.50
+2020,2020-21,Bachelor's,Pacific Islander,Health,785,615,NCES Digest 2023 tables 322.30 and 322.50
+2020,2020-21,Bachelor's,Black,Health,33636,28869,NCES Digest 2023 tables 322.30 and 322.50
+2020,2020-21,Bachelor's,Hispanic,Health,38321,31984,NCES Digest 2023 tables 322.30 and 322.50
+2020,2020-21,Bachelor's,White,Health,160203,138016,NCES Digest 2023 tables 322.30 and 322.50
+2020,2020-21,Bachelor's,Two or more races,Health,8583,7093,NCES Digest 2023 tables 322.30 and 322.50
+2020,2020-21,Bachelor's,Nonresident,Health,3483,2700,NCES Digest 2023 tables 322.30 and 322.50
+2021,2021-22,Bachelor's,All students,Health,263765,223909,NCES Digest 2023 tables 322.30 and 322.50
+2021,2021-22,Bachelor's,American Indian/Alaska Native,Health,1339,1139,NCES Digest 2023 tables 322.30 and 322.50
+2021,2021-22,Bachelor's,Asian/Pacific Islander,Health,23470,18221,NCES Digest 2023 tables 322.30 and 322.50
+2021,2021-22,Bachelor's,Asian,Health,22620,17565,NCES Digest 2023 tables 322.30 and 322.50
+2021,2021-22,Bachelor's,Pacific Islander,Health,850,656,NCES Digest 2023 tables 322.30 and 322.50
+2021,2021-22,Bachelor's,Black,Health,34113,29308,NCES Digest 2023 tables 322.30 and 322.50
+2021,2021-22,Bachelor's,Hispanic,Health,39992,33467,NCES Digest 2023 tables 322.30 and 322.50
+2021,2021-22,Bachelor's,White,Health,153014,132095,NCES Digest 2023 tables 322.30 and 322.50
+2021,2021-22,Bachelor's,Two or more races,Health,8753,7236,NCES Digest 2023 tables 322.30 and 322.50
+2021,2021-22,Bachelor's,Nonresident,Health,3084,2443,NCES Digest 2023 tables 322.30 and 322.50
+2020,2020-21,Bachelor's,All students,Education,89477,74070,NCES Digest 2023 tables 322.30 and 322.50
+2020,2020-21,Bachelor's,American Indian/Alaska Native,Education,564,458,NCES Digest 2023 tables 322.30 and 322.50
+2020,2020-21,Bachelor's,Asian/Pacific Islander,Education,2653,2157,NCES Digest 2023 tables 322.30 and 322.50
+2020,2020-21,Bachelor's,Asian,Education,2519,2052,NCES Digest 2023 tables 322.30 and 322.50
+2020,2020-21,Bachelor's,Pacific Islander,Education,134,105,NCES Digest 2023 tables 322.30 and 322.50
+2020,2020-21,Bachelor's,Black,Education,6544,5133,NCES Digest 2023 tables 322.30 and 322.50
+2020,2020-21,Bachelor's,Hispanic,Education,11786,10034,NCES Digest 2023 tables 322.30 and 322.50
+2020,2020-21,Bachelor's,White,Education,64056,53125,NCES Digest 2023 tables 322.30 and 322.50
+2020,2020-21,Bachelor's,Two or more races,Education,2686,2181,NCES Digest 2023 tables 322.30 and 322.50
+2020,2020-21,Bachelor's,Nonresident,Education,1188,982,NCES Digest 2023 tables 322.30 and 322.50
+2021,2021-22,Bachelor's,All students,Education,89410,74381,NCES Digest 2023 tables 322.30 and 322.50
+2021,2021-22,Bachelor's,American Indian/Alaska Native,Education,564,486,NCES Digest 2023 tables 322.30 and 322.50
+2021,2021-22,Bachelor's,Asian/Pacific Islander,Education,2694,2219,NCES Digest 2023 tables 322.30 and 322.50
+2021,2021-22,Bachelor's,Asian,Education,2529,2085,NCES Digest 2023 tables 322.30 and 322.50
+2021,2021-22,Bachelor's,Pacific Islander,Education,165,134,NCES Digest 2023 tables 322.30 and 322.50
+2021,2021-22,Bachelor's,Black,Education,6387,5067,NCES Digest 2023 tables 322.30 and 322.50
+2021,2021-22,Bachelor's,Hispanic,Education,12881,11079,NCES Digest 2023 tables 322.30 and 322.50
+2021,2021-22,Bachelor's,White,Education,62955,52348,NCES Digest 2023 tables 322.30 and 322.50
+2021,2021-22,Bachelor's,Two or more races,Education,2767,2229,NCES Digest 2023 tables 322.30 and 322.50
+2021,2021-22,Bachelor's,Nonresident,Education,1162,953,NCES Digest 2023 tables 322.30 and 322.50
+2020,2020-21,Bachelor's,All students,Psychology,126950,101377,NCES Digest 2023 tables 322.30 and 322.50
+2020,2020-21,Bachelor's,American Indian/Alaska Native,Psychology,579,466,NCES Digest 2023 tables 322.30 and 322.50
+2020,2020-21,Bachelor's,Asian/Pacific Islander,Psychology,8965,6762,NCES Digest 2023 tables 322.30 and 322.50
+2020,2020-21,Bachelor's,Asian,Psychology,8689,6547,NCES Digest 2023 tables 322.30 and 322.50
+2020,2020-21,Bachelor's,Pacific Islander,Psychology,276,215,NCES Digest 2023 tables 322.30 and 322.50
+2020,2020-21,Bachelor's,Black,Psychology,15687,12635,NCES Digest 2023 tables 322.30 and 322.50
+2020,2020-21,Bachelor's,Hispanic,Psychology,27313,21991,NCES Digest 2023 tables 322.30 and 322.50
+2020,2020-21,Bachelor's,White,Psychology,64850,52119,NCES Digest 2023 tables 322.30 and 322.50
+2020,2020-21,Bachelor's,Two or more races,Psychology,5705,4536,NCES Digest 2023 tables 322.30 and 322.50
+2020,2020-21,Bachelor's,Nonresident,Psychology,3851,2868,NCES Digest 2023 tables 322.30 and 322.50
+2021,2021-22,Bachelor's,All students,Psychology,129609,103831,NCES Digest 2023 tables 322.30 and 322.50
+2021,2021-22,Bachelor's,American Indian/Alaska Native,Psychology,606,492,NCES Digest 2023 tables 322.30 and 322.50
+2021,2021-22,Bachelor's,Asian/Pacific Islander,Psychology,9593,7263,NCES Digest 2023 tables 322.30 and 322.50
+2021,2021-22,Bachelor's,Asian,Psychology,9358,7083,NCES Digest 2023 tables 322.30 and 322.50
+2021,2021-22,Bachelor's,Pacific Islander,Psychology,235,180,NCES Digest 2023 tables 322.30 and 322.50
+2021,2021-22,Bachelor's,Black,Psychology,15204,12317,NCES Digest 2023 tables 322.30 and 322.50
+2021,2021-22,Bachelor's,Hispanic,Psychology,28201,22674,NCES Digest 2023 tables 322.30 and 322.50
+2021,2021-22,Bachelor's,White,Psychology,66086,53418,NCES Digest 2023 tables 322.30 and 322.50
+2021,2021-22,Bachelor's,Two or more races,Psychology,5991,4708,NCES Digest 2023 tables 322.30 and 322.50
+2021,2021-22,Bachelor's,Nonresident,Psychology,3928,2959,NCES Digest 2023 tables 322.30 and 322.50
+2020,2020-21,Bachelor's,All students,Mathematics,27106,11386,NCES Digest 2023 tables 322.30 and 322.50
+2020,2020-21,Bachelor's,American Indian/Alaska Native,Mathematics,40,19,NCES Digest 2023 tables 322.30 and 322.50
+2020,2020-21,Bachelor's,Asian/Pacific Islander,Mathematics,3705,1519,NCES Digest 2023 tables 322.30 and 322.50
+2020,2020-21,Bachelor's,Asian,Mathematics,3671,1506,NCES Digest 2023 tables 322.30 and 322.50
+2020,2020-21,Bachelor's,Pacific Islander,Mathematics,34,13,NCES Digest 2023 tables 322.30 and 322.50
+2020,2020-21,Bachelor's,Black,Mathematics,1090,535,NCES Digest 2023 tables 322.30 and 322.50
+2020,2020-21,Bachelor's,Hispanic,Mathematics,2935,1233,NCES Digest 2023 tables 322.30 and 322.50
+2020,2020-21,Bachelor's,White,Mathematics,12782,5200,NCES Digest 2023 tables 322.30 and 322.50
+2020,2020-21,Bachelor's,Two or more races,Mathematics,995,444,NCES Digest 2023 tables 322.30 and 322.50
+2020,2020-21,Bachelor's,Nonresident,Mathematics,5559,2436,NCES Digest 2023 tables 322.30 and 322.50
+2021,2021-22,Bachelor's,All students,Mathematics,26212,10753,NCES Digest 2023 tables 322.30 and 322.50
+2021,2021-22,Bachelor's,American Indian/Alaska Native,Mathematics,45,17,NCES Digest 2023 tables 322.30 and 322.50
+2021,2021-22,Bachelor's,Asian/Pacific Islander,Mathematics,3815,1518,NCES Digest 2023 tables 322.30 and 322.50
+2021,2021-22,Bachelor's,Asian,Mathematics,3787,1509,NCES Digest 2023 tables 322.30 and 322.50
+2021,2021-22,Bachelor's,Pacific Islander,Mathematics,28,9,NCES Digest 2023 tables 322.30 and 322.50
+2021,2021-22,Bachelor's,Black,Mathematics,947,485,NCES Digest 2023 tables 322.30 and 322.50
+2021,2021-22,Bachelor's,Hispanic,Mathematics,2758,1211,NCES Digest 2023 tables 322.30 and 322.50
+2021,2021-22,Bachelor's,White,Mathematics,12289,4854,NCES Digest 2023 tables 322.30 and 322.50
+2021,2021-22,Bachelor's,Two or more races,Mathematics,967,372,NCES Digest 2023 tables 322.30 and 322.50
+2021,2021-22,Bachelor's,Nonresident,Mathematics,5391,2296,NCES Digest 2023 tables 322.30 and 322.50
+2020,2020-21,Bachelor's,All students,Business,391352,182823,NCES Digest 2023 tables 322.30 and 322.50
+2020,2020-21,Bachelor's,American Indian/Alaska Native,Business,1852,1035,NCES Digest 2023 tables 322.30 and 322.50
+2020,2020-21,Bachelor's,Asian/Pacific Islander,Business,30701,15726,NCES Digest 2023 tables 322.30 and 322.50
+2020,2020-21,Bachelor's,Asian,Business,29743,15229,NCES Digest 2023 tables 322.30 and 322.50
+2020,2020-21,Bachelor's,Pacific Islander,Business,958,497,NCES Digest 2023 tables 322.30 and 322.50
+2020,2020-21,Bachelor's,Black,Business,37982,21672,NCES Digest 2023 tables 322.30 and 322.50
+2020,2020-21,Bachelor's,Hispanic,Business,57112,29034,NCES Digest 2023 tables 322.30 and 322.50
+2020,2020-21,Bachelor's,White,Business,224517,97014,NCES Digest 2023 tables 322.30 and 322.50
+2020,2020-21,Bachelor's,Two or more races,Business,13307,6300,NCES Digest 2023 tables 322.30 and 322.50
+2020,2020-21,Bachelor's,Nonresident,Business,25881,12042,NCES Digest 2023 tables 322.30 and 322.50
+2021,2021-22,Bachelor's,All students,Business,375418,174601,NCES Digest 2023 tables 322.30 and 322.50
+2021,2021-22,Bachelor's,American Indian/Alaska Native,Business,1727,991,NCES Digest 2023 tables 322.30 and 322.50
+2021,2021-22,Bachelor's,Asian/Pacific Islander,Business,30609,15526,NCES Digest 2023 tables 322.30 and 322.50
+2021,2021-22,Bachelor's,Asian,Business,29718,15078,NCES Digest 2023 tables 322.30 and 322.50
+2021,2021-22,Bachelor's,Pacific Islander,Business,891,448,NCES Digest 2023 tables 322.30 and 322.50
+2021,2021-22,Bachelor's,Black,Business,36341,20631,NCES Digest 2023 tables 322.30 and 322.50
+2021,2021-22,Bachelor's,Hispanic,Business,56794,28538,NCES Digest 2023 tables 322.30 and 322.50
+2021,2021-22,Bachelor's,White,Business,215026,92562,NCES Digest 2023 tables 322.30 and 322.50
+2021,2021-22,Bachelor's,Two or more races,Business,13062,6261,NCES Digest 2023 tables 322.30 and 322.50
+2021,2021-22,Bachelor's,Nonresident,Business,21859,10092,NCES Digest 2023 tables 322.30 and 322.50
+2020,2020-21,Bachelor's,All students,Computer Science,104883,22957,NCES Digest 2023 tables 322.30 and 322.50
+2020,2020-21,Bachelor's,American Indian/Alaska Native,Computer Science,345,71,NCES Digest 2023 tables 322.30 and 322.50
+2020,2020-21,Bachelor's,Asian/Pacific Islander,Computer Science,18790,5312,NCES Digest 2023 tables 322.30 and 322.50
+2020,2020-21,Bachelor's,Asian,Computer Science,18576,5274,NCES Digest 2023 tables 322.30 and 322.50
+2020,2020-21,Bachelor's,Pacific Islander,Computer Science,214,38,NCES Digest 2023 tables 322.30 and 322.50
+2020,2020-21,Bachelor's,Black,Computer Science,9142,2544,NCES Digest 2023 tables 322.30 and 322.50
+2020,2020-21,Bachelor's,Hispanic,Computer Science,12110,2483,NCES Digest 2023 tables 322.30 and 322.50
+2020,2020-21,Bachelor's,White,Computer Science,49539,8430,NCES Digest 2023 tables 322.30 and 322.50
+2020,2020-21,Bachelor's,Two or more races,Computer Science,4167,1049,NCES Digest 2023 tables 322.30 and 322.50
+2020,2020-21,Bachelor's,Nonresident,Computer Science,10790,3068,NCES Digest 2023 tables 322.30 and 322.50
+2021,2021-22,Bachelor's,All students,Computer Science,108503,24542,NCES Digest 2023 tables 322.30 and 322.50
+2021,2021-22,Bachelor's,American Indian/Alaska Native,Computer Science,307,49,NCES Digest 2023 tables 322.30 and 322.50
+2021,2021-22,Bachelor's,Asian/Pacific Islander,Computer Science,20828,6123,NCES Digest 2023 tables 322.30 and 322.50
+2021,2021-22,Bachelor's,Asian,Computer Science,20609,6083,NCES Digest 2023 tables 322.30 and 322.50
+2021,2021-22,Bachelor's,Pacific Islander,Computer Science,219,40,NCES Digest 2023 tables 322.30 and 322.50
+2021,2021-22,Bachelor's,Black,Computer Science,9594,2710,NCES Digest 2023 tables 322.30 and 322.50
+2021,2021-22,Bachelor's,Hispanic,Computer Science,12892,2709,NCES Digest 2023 tables 322.30 and 322.50
+2021,2021-22,Bachelor's,White,Computer Science,49667,8737,NCES Digest 2023 tables 322.30 and 322.50
+2021,2021-22,Bachelor's,Two or more races,Computer Science,4482,1128,NCES Digest 2023 tables 322.30 and 322.50
+2021,2021-22,Bachelor's,Nonresident,Computer Science,10733,3086,NCES Digest 2023 tables 322.30 and 322.50
+2020,2020-21,Bachelor's,All students,Engineering,126042,30556,NCES Digest 2023 tables 322.30 and 322.50
+2020,2020-21,Bachelor's,American Indian/Alaska Native,Engineering,317,78,NCES Digest 2023 tables 322.30 and 322.50
+2020,2020-21,Bachelor's,Asian/Pacific Islander,Engineering,15085,4401,NCES Digest 2023 tables 322.30 and 322.50
+2020,2020-21,Bachelor's,Asian,Engineering,14952,4374,NCES Digest 2023 tables 322.30 and 322.50
+2020,2020-21,Bachelor's,Pacific Islander,Engineering,133,27,NCES Digest 2023 tables 322.30 and 322.50
+2020,2020-21,Bachelor's,Black,Engineering,5377,1598,NCES Digest 2023 tables 322.30 and 322.50
+2020,2020-21,Bachelor's,Hispanic,Engineering,16003,4073,NCES Digest 2023 tables 322.30 and 322.50
+2020,2020-21,Bachelor's,White,Engineering,71584,16337,NCES Digest 2023 tables 322.30 and 322.50
+2020,2020-21,Bachelor's,Two or more races,Engineering,5040,1404,NCES Digest 2023 tables 322.30 and 322.50
+2020,2020-21,Bachelor's,Nonresident,Engineering,12636,2665,NCES Digest 2023 tables 322.30 and 322.50
+2021,2021-22,Bachelor's,All students,Engineering,123017,31100,NCES Digest 2023 tables 322.30 and 322.50
+2021,2021-22,Bachelor's,American Indian/Alaska Native,Engineering,281,72,NCES Digest 2023 tables 322.30 and 322.50
+2021,2021-22,Bachelor's,Asian/Pacific Islander,Engineering,15630,4809,NCES Digest 2023 tables 322.30 and 322.50
+2021,2021-22,Bachelor's,Asian,Engineering,15474,4769,NCES Digest 2023 tables 322.30 and 322.50
+2021,2021-22,Bachelor's,Pacific Islander,Engineering,156,40,NCES Digest 2023 tables 322.30 and 322.50
+2021,2021-22,Bachelor's,Black,Engineering,5480,1666,NCES Digest 2023 tables 322.30 and 322.50
+2021,2021-22,Bachelor's,Hispanic,Engineering,16028,4078,NCES Digest 2023 tables 322.30 and 322.50
+2021,2021-22,Bachelor's,White,Engineering,69695,16542,NCES Digest 2023 tables 322.30 and 322.50
+2021,2021-22,Bachelor's,Two or more races,Engineering,5042,1444,NCES Digest 2023 tables 322.30 and 322.50
+2021,2021-22,Bachelor's,Nonresident,Engineering,10861,2489,NCES Digest 2023 tables 322.30 and 322.50
+2020,2020-21,Master's,All students,All Majors,866932,536205,NCES Digest 2023 tables 323.30 and 323.50
+2020,2020-21,Master's,American Indian/Alaska Native,All Majors,3783,2646,NCES Digest 2023 tables 323.30 and 323.50
+2020,2020-21,Master's,Asian/Pacific Islander,All Majors,58386,34283,NCES Digest 2023 tables 323.30 and 323.50
+2020,2020-21,Master's,Asian,All Majors,56716,33194,NCES Digest 2023 tables 323.30 and 323.50
+2020,2020-21,Master's,Pacific Islander,All Majors,1670,1089,NCES Digest 2023 tables 323.30 and 323.50
+2020,2020-21,Master's,Black,All Majors,98239,69100,NCES Digest 2023 tables 323.30 and 323.50
+2020,2020-21,Master's,Hispanic,All Majors,93344,62043,NCES Digest 2023 tables 323.30 and 323.50
+2020,2020-21,Master's,White,All Majors,460270,293807,NCES Digest 2023 tables 323.30 and 323.50
+2020,2020-21,Master's,Two or more races,All Majors,23205,15095,NCES Digest 2023 tables 323.30 and 323.50
+2020,2020-21,Master's,Nonresident,All Majors,129705,59231,NCES Digest 2023 tables 323.30 and 323.50
+2021,2021-22,Master's,All students,All Majors,880249,551355,NCES Digest 2023 tables 323.30 and 323.50
+2021,2021-22,Master's,American Indian/Alaska Native,All Majors,3719,2546,NCES Digest 2023 tables 323.30 and 323.50
+2021,2021-22,Master's,Asian/Pacific Islander,All Majors,64143,38102,NCES Digest 2023 tables 323.30 and 323.50
+2021,2021-22,Master's,Asian,All Majors,62427,36988,NCES Digest 2023 tables 323.30 and 323.50
+2021,2021-22,Master's,Pacific Islander,All Majors,1716,1114,NCES Digest 2023 tables 323.30 and 323.50
+2021,2021-22,Master's,Black,All Majors,99068,69568,NCES Digest 2023 tables 323.30 and 323.50
+2021,2021-22,Master's,Hispanic,All Majors,101343,67725,NCES Digest 2023 tables 323.30 and 323.50
+2021,2021-22,Master's,White,All Majors,470784,302671,NCES Digest 2023 tables 323.30 and 323.50
+2021,2021-22,Master's,Two or more races,All Majors,24969,16160,NCES Digest 2023 tables 323.30 and 323.50
+2021,2021-22,Master's,Nonresident,All Majors,116223,54583,NCES Digest 2023 tables 323.30 and 323.50
+2020,2020-21,Master's,All students,Health,141978,116987,NCES Digest 2023 tables 323.30 and 323.50
+2020,2020-21,Master's,American Indian/Alaska Native,Health,745,627,NCES Digest 2023 tables 323.30 and 323.50
+2020,2020-21,Master's,Asian/Pacific Islander,Health,12562,9621,NCES Digest 2023 tables 323.30 and 323.50
+2020,2020-21,Master's,Asian,Health,12180,9322,NCES Digest 2023 tables 323.30 and 323.50
+2020,2020-21,Master's,Pacific Islander,Health,382,299,NCES Digest 2023 tables 323.30 and 323.50
+2020,2020-21,Master's,Black,Health,18825,15966,NCES Digest 2023 tables 323.30 and 323.50
+2020,2020-21,Master's,Hispanic,Health,15262,12142,NCES Digest 2023 tables 323.30 and 323.50
+2020,2020-21,Master's,White,Health,86410,72481,NCES Digest 2023 tables 323.30 and 323.50
+2020,2020-21,Master's,Two or more races,Health,3903,3177,NCES Digest 2023 tables 323.30 and 323.50
+2020,2020-21,Master's,Nonresident,Health,4271,2973,NCES Digest 2023 tables 323.30 and 323.50
+2021,2021-22,Master's,All students,Health,147035,121565,NCES Digest 2023 tables 323.30 and 323.50
+2021,2021-22,Master's,American Indian/Alaska Native,Health,668,554,NCES Digest 2023 tables 323.30 and 323.50
+2021,2021-22,Master's,Asian/Pacific Islander,Health,13617,10532,NCES Digest 2023 tables 323.30 and 323.50
+2021,2021-22,Master's,Asian,Health,13242,10229,NCES Digest 2023 tables 323.30 and 323.50
+2021,2021-22,Master's,Pacific Islander,Health,375,303,NCES Digest 2023 tables 323.30 and 323.50
+2021,2021-22,Master's,Black,Health,19484,16475,NCES Digest 2023 tables 323.30 and 323.50
+2021,2021-22,Master's,Hispanic,Health,16869,13567,NCES Digest 2023 tables 323.30 and 323.50
+2021,2021-22,Master's,White,Health,88175,74201,NCES Digest 2023 tables 323.30 and 323.50
+2021,2021-22,Master's,Two or more races,Health,4139,3384,NCES Digest 2023 tables 323.30 and 323.50
+2021,2021-22,Master's,Nonresident,Health,4083,2852,NCES Digest 2023 tables 323.30 and 323.50
+2020,2020-21,Master's,All students,Education,153745,120914,NCES Digest 2023 tables 323.30 and 323.50
+2020,2020-21,Master's,American Indian/Alaska Native,Education,866,694,NCES Digest 2023 tables 323.30 and 323.50
+2020,2020-21,Master's,Asian/Pacific Islander,Education,5451,4250,NCES Digest 2023 tables 323.30 and 323.50
+2020,2020-21,Master's,Asian,Education,5153,4030,NCES Digest 2023 tables 323.30 and 323.50
+2020,2020-21,Master's,Pacific Islander,Education,298,220,NCES Digest 2023 tables 323.30 and 323.50
+2020,2020-21,Master's,Black,Education,17635,13699,NCES Digest 2023 tables 323.30 and 323.50
+2020,2020-21,Master's,Hispanic,Education,20886,16480,NCES Digest 2023 tables 323.30 and 323.50
+2020,2020-21,Master's,White,Education,101399,79913,NCES Digest 2023 tables 323.30 and 323.50
+2020,2020-21,Master's,Two or more races,Education,3884,3048,NCES Digest 2023 tables 323.30 and 323.50
+2020,2020-21,Master's,Nonresident,Education,3624,2830,NCES Digest 2023 tables 323.30 and 323.50
+2021,2021-22,Master's,All students,Education,151707,119623,NCES Digest 2023 tables 323.30 and 323.50
+2021,2021-22,Master's,American Indian/Alaska Native,Education,773,586,NCES Digest 2023 tables 323.30 and 323.50
+2021,2021-22,Master's,Asian/Pacific Islander,Education,5716,4563,NCES Digest 2023 tables 323.30 and 323.50
+2021,2021-22,Master's,Asian,Education,5389,4325,NCES Digest 2023 tables 323.30 and 323.50
+2021,2021-22,Master's,Pacific Islander,Education,327,238,NCES Digest 2023 tables 323.30 and 323.50
+2021,2021-22,Master's,Black,Education,17271,13399,NCES Digest 2023 tables 323.30 and 323.50
+2021,2021-22,Master's,Hispanic,Education,20865,16575,NCES Digest 2023 tables 323.30 and 323.50
+2021,2021-22,Master's,White,Education,99420,78714,NCES Digest 2023 tables 323.30 and 323.50
+2021,2021-22,Master's,Two or more races,Education,4023,3066,NCES Digest 2023 tables 323.30 and 323.50
+2021,2021-22,Master's,Nonresident,Education,3639,2720,NCES Digest 2023 tables 323.30 and 323.50
+2020,2020-21,Master's,All students,Psychology,31818,25727,NCES Digest 2023 tables 323.30 and 323.50
+2020,2020-21,Master's,American Indian/Alaska Native,Psychology,126,101,NCES Digest 2023 tables 323.30 and 323.50
+2020,2020-21,Master's,Asian/Pacific Islander,Psychology,1713,1325,NCES Digest 2023 tables 323.30 and 323.50
+2020,2020-21,Master's,Asian,Psychology,1614,1251,NCES Digest 2023 tables 323.30 and 323.50
+2020,2020-21,Master's,Pacific Islander,Psychology,99,74,NCES Digest 2023 tables 323.30 and 323.50
+2020,2020-21,Master's,Black,Psychology,4179,3455,NCES Digest 2023 tables 323.30 and 323.50
+2020,2020-21,Master's,Hispanic,Psychology,5145,4219,NCES Digest 2023 tables 323.30 and 323.50
+2020,2020-21,Master's,White,Psychology,18257,14729,NCES Digest 2023 tables 323.30 and 323.50
+2020,2020-21,Master's,Two or more races,Psychology,1191,948,NCES Digest 2023 tables 323.30 and 323.50
+2020,2020-21,Master's,Nonresident,Psychology,1207,950,NCES Digest 2023 tables 323.30 and 323.50
+2021,2021-22,Master's,All students,Psychology,33661,27599,NCES Digest 2023 tables 323.30 and 323.50
+2021,2021-22,Master's,American Indian/Alaska Native,Psychology,147,114,NCES Digest 2023 tables 323.30 and 323.50
+2021,2021-22,Master's,Asian/Pacific Islander,Psychology,1788,1465,NCES Digest 2023 tables 323.30 and 323.50
+2021,2021-22,Master's,Asian,Psychology,1716,1405,NCES Digest 2023 tables 323.30 and 323.50
+2021,2021-22,Master's,Pacific Islander,Psychology,72,60,NCES Digest 2023 tables 323.30 and 323.50
+2021,2021-22,Master's,Black,Psychology,4565,3777,NCES Digest 2023 tables 323.30 and 323.50
+2021,2021-22,Master's,Hispanic,Psychology,5848,4862,NCES Digest 2023 tables 323.30 and 323.50
+2021,2021-22,Master's,White,Psychology,18855,15379,NCES Digest 2023 tables 323.30 and 323.50
+2021,2021-22,Master's,Two or more races,Psychology,1315,1077,NCES Digest 2023 tables 323.30 and 323.50
+2021,2021-22,Master's,Nonresident,Psychology,1143,925,NCES Digest 2023 tables 323.30 and 323.50
+2020,2020-21,Master's,All students,Mathematics,12583,5208,NCES Digest 2023 tables 323.30 and 323.50
+2020,2020-21,Master's,American Indian/Alaska Native,Mathematics,6,2,NCES Digest 2023 tables 323.30 and 323.50
+2020,2020-21,Master's,Asian/Pacific Islander,Mathematics,976,387,NCES Digest 2023 tables 323.30 and 323.50
+2020,2020-21,Master's,Asian,Mathematics,972,386,NCES Digest 2023 tables 323.30 and 323.50
+2020,2020-21,Master's,Pacific Islander,Mathematics,4,1,NCES Digest 2023 tables 323.30 and 323.50
+2020,2020-21,Master's,Black,Mathematics,265,111,NCES Digest 2023 tables 323.30 and 323.50
+2020,2020-21,Master's,Hispanic,Mathematics,595,193,NCES Digest 2023 tables 323.30 and 323.50
+2020,2020-21,Master's,White,Mathematics,3625,1218,NCES Digest 2023 tables 323.30 and 323.50
+2020,2020-21,Master's,Two or more races,Mathematics,191,75,NCES Digest 2023 tables 323.30 and 323.50
+2020,2020-21,Master's,Nonresident,Mathematics,6925,3222,NCES Digest 2023 tables 323.30 and 323.50
+2021,2021-22,Master's,All students,Mathematics,11761,4670,NCES Digest 2023 tables 323.30 and 323.50
+2021,2021-22,Master's,American Indian/Alaska Native,Mathematics,9,2,NCES Digest 2023 tables 323.30 and 323.50
+2021,2021-22,Master's,Asian/Pacific Islander,Mathematics,1130,468,NCES Digest 2023 tables 323.30 and 323.50
+2021,2021-22,Master's,Asian,Mathematics,1126,468,NCES Digest 2023 tables 323.30 and 323.50
+2021,2021-22,Master's,Pacific Islander,Mathematics,4,0,NCES Digest 2023 tables 323.30 and 323.50
+2021,2021-22,Master's,Black,Mathematics,284,114,NCES Digest 2023 tables 323.30 and 323.50
+2021,2021-22,Master's,Hispanic,Mathematics,688,242,NCES Digest 2023 tables 323.30 and 323.50
+2021,2021-22,Master's,White,Mathematics,3789,1250,NCES Digest 2023 tables 323.30 and 323.50
+2021,2021-22,Master's,Two or more races,Mathematics,196,71,NCES Digest 2023 tables 323.30 and 323.50
+2021,2021-22,Master's,Nonresident,Mathematics,5665,2523,NCES Digest 2023 tables 323.30 and 323.50
+2020,2020-21,Master's,All students,Business,202350,99408,NCES Digest 2023 tables 323.30 and 323.50
+2020,2020-21,Master's,American Indian/Alaska Native,Business,820,464,NCES Digest 2023 tables 323.30 and 323.50
+2020,2020-21,Master's,Asian/Pacific Islander,Business,16109,7996,NCES Digest 2023 tables 323.30 and 323.50
+2020,2020-21,Master's,Asian,Business,15671,7753,NCES Digest 2023 tables 323.30 and 323.50
+2020,2020-21,Master's,Pacific Islander,Business,438,243,NCES Digest 2023 tables 323.30 and 323.50
+2020,2020-21,Master's,Black,Business,25630,15724,NCES Digest 2023 tables 323.30 and 323.50
+2020,2020-21,Master's,Hispanic,Business,20501,10814,NCES Digest 2023 tables 323.30 and 323.50
+2020,2020-21,Master's,White,Business,103163,46814,NCES Digest 2023 tables 323.30 and 323.50
+2020,2020-21,Master's,Two or more races,Business,5173,2683,NCES Digest 2023 tables 323.30 and 323.50
+2020,2020-21,Master's,Nonresident,Business,30954,14913,NCES Digest 2023 tables 323.30 and 323.50
+2021,2021-22,Master's,All students,Business,205751,102091,NCES Digest 2023 tables 323.30 and 323.50
+2021,2021-22,Master's,American Indian/Alaska Native,Business,838,483,NCES Digest 2023 tables 323.30 and 323.50
+2021,2021-22,Master's,Asian/Pacific Islander,Business,17385,8917,NCES Digest 2023 tables 323.30 and 323.50
+2021,2021-22,Master's,Asian,Business,16938,8670,NCES Digest 2023 tables 323.30 and 323.50
+2021,2021-22,Master's,Pacific Islander,Business,447,247,NCES Digest 2023 tables 323.30 and 323.50
+2021,2021-22,Master's,Black,Business,25011,15254,NCES Digest 2023 tables 323.30 and 323.50
+2021,2021-22,Master's,Hispanic,Business,22541,11995,NCES Digest 2023 tables 323.30 and 323.50
+2021,2021-22,Master's,White,Business,105477,48929,NCES Digest 2023 tables 323.30 and 323.50
+2021,2021-22,Master's,Two or more races,Business,5468,2827,NCES Digest 2023 tables 323.30 and 323.50
+2021,2021-22,Master's,Nonresident,Business,29031,13686,NCES Digest 2023 tables 323.30 and 323.50
+2020,2020-21,Master's,All students,Computer Science,54174,18286,NCES Digest 2023 tables 323.30 and 323.50
+2020,2020-21,Master's,American Indian/Alaska Native,Computer Science,97,33,NCES Digest 2023 tables 323.30 and 323.50
+2020,2020-21,Master's,Asian/Pacific Islander,Computer Science,5449,1982,NCES Digest 2023 tables 323.30 and 323.50
+2020,2020-21,Master's,Asian,Computer Science,5392,1964,NCES Digest 2023 tables 323.30 and 323.50
+2020,2020-21,Master's,Pacific Islander,Computer Science,57,18,NCES Digest 2023 tables 323.30 and 323.50
+2020,2020-21,Master's,Black,Computer Science,3432,1275,NCES Digest 2023 tables 323.30 and 323.50
+2020,2020-21,Master's,Hispanic,Computer Science,2334,707,NCES Digest 2023 tables 323.30 and 323.50
+2020,2020-21,Master's,White,Computer Science,13152,3378,NCES Digest 2023 tables 323.30 and 323.50
+2020,2020-21,Master's,Two or more races,Computer Science,900,293,NCES Digest 2023 tables 323.30 and 323.50
+2020,2020-21,Master's,Nonresident,Computer Science,28810,10618,NCES Digest 2023 tables 323.30 and 323.50
+2021,2021-22,Master's,All students,Computer Science,51338,17439,NCES Digest 2023 tables 323.30 and 323.50
+2021,2021-22,Master's,American Indian/Alaska Native,Computer Science,117,35,NCES Digest 2023 tables 323.30 and 323.50
+2021,2021-22,Master's,Asian/Pacific Islander,Computer Science,6502,2404,NCES Digest 2023 tables 323.30 and 323.50
+2021,2021-22,Master's,Asian,Computer Science,6447,2387,NCES Digest 2023 tables 323.30 and 323.50
+2021,2021-22,Master's,Pacific Islander,Computer Science,55,17,NCES Digest 2023 tables 323.30 and 323.50
+2021,2021-22,Master's,Black,Computer Science,3755,1470,NCES Digest 2023 tables 323.30 and 323.50
+2021,2021-22,Master's,Hispanic,Computer Science,2919,848,NCES Digest 2023 tables 323.30 and 323.50
+2021,2021-22,Master's,White,Computer Science,14135,3891,NCES Digest 2023 tables 323.30 and 323.50
+2021,2021-22,Master's,Two or more races,Computer Science,1019,334,NCES Digest 2023 tables 323.30 and 323.50
+2021,2021-22,Master's,Nonresident,Computer Science,22891,8457,NCES Digest 2023 tables 323.30 and 323.50
+2020,2020-21,Master's,All students,Engineering,47277,13111,NCES Digest 2023 tables 323.30 and 323.50
+2020,2020-21,Master's,American Indian/Alaska Native,Engineering,68,19,NCES Digest 2023 tables 323.30 and 323.50
+2020,2020-21,Master's,Asian/Pacific Islander,Engineering,4068,1322,NCES Digest 2023 tables 323.30 and 323.50
+2020,2020-21,Master's,Asian,Engineering,4040,1312,NCES Digest 2023 tables 323.30 and 323.50
+2020,2020-21,Master's,Pacific Islander,Engineering,28,10,NCES Digest 2023 tables 323.30 and 323.50
+2020,2020-21,Master's,Black,Engineering,1299,413,NCES Digest 2023 tables 323.30 and 323.50
+2020,2020-21,Master's,Hispanic,Engineering,2644,758,NCES Digest 2023 tables 323.30 and 323.50
+2020,2020-21,Master's,White,Engineering,15338,3903,NCES Digest 2023 tables 323.30 and 323.50
+2020,2020-21,Master's,Two or more races,Engineering,950,316,NCES Digest 2023 tables 323.30 and 323.50
+2020,2020-21,Master's,Nonresident,Engineering,22910,6380,NCES Digest 2023 tables 323.30 and 323.50
+2021,2021-22,Master's,All students,Engineering,42997,12286,NCES Digest 2023 tables 323.30 and 323.50
+2021,2021-22,Master's,American Indian/Alaska Native,Engineering,72,26,NCES Digest 2023 tables 323.30 and 323.50
+2021,2021-22,Master's,Asian/Pacific Islander,Engineering,4637,1498,NCES Digest 2023 tables 323.30 and 323.50
+2021,2021-22,Master's,Asian,Engineering,4609,1494,NCES Digest 2023 tables 323.30 and 323.50
+2021,2021-22,Master's,Pacific Islander,Engineering,28,4,NCES Digest 2023 tables 323.30 and 323.50
+2021,2021-22,Master's,Black,Engineering,1298,414,NCES Digest 2023 tables 323.30 and 323.50
+2021,2021-22,Master's,Hispanic,Engineering,3105,911,NCES Digest 2023 tables 323.30 and 323.50
+2021,2021-22,Master's,White,Engineering,16548,4399,NCES Digest 2023 tables 323.30 and 323.50
+2021,2021-22,Master's,Two or more races,Engineering,1129,388,NCES Digest 2023 tables 323.30 and 323.50
+2021,2021-22,Master's,Nonresident,Engineering,16208,4650,NCES Digest 2023 tables 323.30 and 323.50
+2020,2020-21,Doctorate,All students,All Majors,194052,108689,NCES Digest 2023 tables 324.25 and 324.35
+2020,2020-21,Doctorate,American Indian/Alaska Native,All Majors,690,410,NCES Digest 2023 tables 324.25 and 324.35
+2020,2020-21,Doctorate,Asian/Pacific Islander,All Majors,22529,13116,NCES Digest 2023 tables 324.25 and 324.35
+2020,2020-21,Doctorate,Asian,All Majors,22254,12963,NCES Digest 2023 tables 324.25 and 324.35
+2020,2020-21,Doctorate,Pacific Islander,All Majors,275,153,NCES Digest 2023 tables 324.25 and 324.35
+2020,2020-21,Doctorate,Black,All Majors,17042,11522,NCES Digest 2023 tables 324.25 and 324.35
+2020,2020-21,Doctorate,Hispanic,All Majors,16486,9825,NCES Digest 2023 tables 324.25 and 324.35
+2020,2020-21,Doctorate,White,All Majors,108057,60971,NCES Digest 2023 tables 324.25 and 324.35
+2020,2020-21,Doctorate,Two or more races,All Majors,5769,3479,NCES Digest 2023 tables 324.25 and 324.35
+2020,2020-21,Doctorate,Nonresident,All Majors,23479,9366,NCES Digest 2023 tables 324.25 and 324.35
+2021,2021-22,Doctorate,All students,All Majors,203884,116112,NCES Digest 2023 tables 324.25 and 324.35
+2021,2021-22,Doctorate,American Indian/Alaska Native,All Majors,724,447,NCES Digest 2023 tables 324.25 and 324.35
+2021,2021-22,Doctorate,Asian/Pacific Islander,All Majors,22853,13340,NCES Digest 2023 tables 324.25 and 324.35
+2021,2021-22,Doctorate,Asian,All Majors,22577,13175,NCES Digest 2023 tables 324.25 and 324.35
+2021,2021-22,Doctorate,Pacific Islander,All Majors,276,165,NCES Digest 2023 tables 324.25 and 324.35
+2021,2021-22,Doctorate,Black,All Majors,18490,12638,NCES Digest 2023 tables 324.25 and 324.35
+2021,2021-22,Doctorate,Hispanic,All Majors,17662,10537,NCES Digest 2023 tables 324.25 and 324.35
+2021,2021-22,Doctorate,White,All Majors,112595,65131,NCES Digest 2023 tables 324.25 and 324.35
+2021,2021-22,Doctorate,Two or more races,All Majors,6222,3689,NCES Digest 2023 tables 324.25 and 324.35
+2021,2021-22,Doctorate,Nonresident,All Majors,25338,10330,NCES Digest 2023 tables 324.25 and 324.35
+2020,2020-21,Doctorate,All students,Health,85569,52423,NCES Digest 2023 tables 324.25 and 324.35
+2020,2020-21,Doctorate,American Indian/Alaska Native,Health,278,167,NCES Digest 2023 tables 324.25 and 324.35
+2020,2020-21,Doctorate,Asian/Pacific Islander,Health,16000,9417,NCES Digest 2023 tables 324.25 and 324.35
+2020,2020-21,Doctorate,Asian,Health,15855,9334,NCES Digest 2023 tables 324.25 and 324.35
+2020,2020-21,Doctorate,Pacific Islander,Health,145,83,NCES Digest 2023 tables 324.25 and 324.35
+2020,2020-21,Doctorate,Black,Health,6849,4852,NCES Digest 2023 tables 324.25 and 324.35
+2020,2020-21,Doctorate,Hispanic,Health,7154,4347,NCES Digest 2023 tables 324.25 and 324.35
+2020,2020-21,Doctorate,White,Health,49825,30306,NCES Digest 2023 tables 324.25 and 324.35
+2020,2020-21,Doctorate,Two or more races,Health,2758,1697,NCES Digest 2023 tables 324.25 and 324.35
+2020,2020-21,Doctorate,Nonresident,Health,2705,1637,NCES Digest 2023 tables 324.25 and 324.35
+2021,2021-22,Doctorate,All students,Health,87750,54695,NCES Digest 2023 tables 324.25 and 324.35
+2021,2021-22,Doctorate,American Indian/Alaska Native,Health,294,187,NCES Digest 2023 tables 324.25 and 324.35
+2021,2021-22,Doctorate,Asian/Pacific Islander,Health,15811,9458,NCES Digest 2023 tables 324.25 and 324.35
+2021,2021-22,Doctorate,Asian,Health,15659,9362,NCES Digest 2023 tables 324.25 and 324.35
+2021,2021-22,Doctorate,Pacific Islander,Health,152,96,NCES Digest 2023 tables 324.25 and 324.35
+2021,2021-22,Doctorate,Black,Health,7242,5229,NCES Digest 2023 tables 324.25 and 324.35
+2021,2021-22,Doctorate,Hispanic,Health,7490,4521,NCES Digest 2023 tables 324.25 and 324.35
+2021,2021-22,Doctorate,White,Health,51314,31864,NCES Digest 2023 tables 324.25 and 324.35
+2021,2021-22,Doctorate,Two or more races,Health,2939,1792,NCES Digest 2023 tables 324.25 and 324.35
+2021,2021-22,Doctorate,Nonresident,Health,2660,1644,NCES Digest 2023 tables 324.25 and 324.35
+2020,2020-21,Doctorate,All students,Education,13642,9512,NCES Digest 2023 tables 324.25 and 324.35
+2020,2020-21,Doctorate,American Indian/Alaska Native,Education,73,50,NCES Digest 2023 tables 324.25 and 324.35
+2020,2020-21,Doctorate,Asian/Pacific Islander,Education,560,410,NCES Digest 2023 tables 324.25 and 324.35
+2020,2020-21,Doctorate,Asian,Education,519,385,NCES Digest 2023 tables 324.25 and 324.35
+2020,2020-21,Doctorate,Pacific Islander,Education,41,25,NCES Digest 2023 tables 324.25 and 324.35
+2020,2020-21,Doctorate,Black,Education,3225,2397,NCES Digest 2023 tables 324.25 and 324.35
+2020,2020-21,Doctorate,Hispanic,Education,1272,890,NCES Digest 2023 tables 324.25 and 324.35
+2020,2020-21,Doctorate,White,Education,7423,5035,NCES Digest 2023 tables 324.25 and 324.35
+2020,2020-21,Doctorate,Two or more races,Education,340,249,NCES Digest 2023 tables 324.25 and 324.35
+2020,2020-21,Doctorate,Nonresident,Education,749,481,NCES Digest 2023 tables 324.25 and 324.35
+2021,2021-22,Doctorate,All students,Education,14839,10528,NCES Digest 2023 tables 324.25 and 324.35
+2021,2021-22,Doctorate,American Indian/Alaska Native,Education,88,62,NCES Digest 2023 tables 324.25 and 324.35
+2021,2021-22,Doctorate,Asian/Pacific Islander,Education,559,393,NCES Digest 2023 tables 324.25 and 324.35
+2021,2021-22,Doctorate,Asian,Education,527,370,NCES Digest 2023 tables 324.25 and 324.35
+2021,2021-22,Doctorate,Pacific Islander,Education,32,23,NCES Digest 2023 tables 324.25 and 324.35
+2021,2021-22,Doctorate,Black,Education,3423,2551,NCES Digest 2023 tables 324.25 and 324.35
+2021,2021-22,Doctorate,Hispanic,Education,1522,1066,NCES Digest 2023 tables 324.25 and 324.35
+2021,2021-22,Doctorate,White,Education,8120,5670,NCES Digest 2023 tables 324.25 and 324.35
+2021,2021-22,Doctorate,Two or more races,Education,379,272,NCES Digest 2023 tables 324.25 and 324.35
+2021,2021-22,Doctorate,Nonresident,Education,748,514,NCES Digest 2023 tables 324.25 and 324.35
+2020,2020-21,Doctorate,All students,Psychology,6365,4791,NCES Digest 2023 tables 324.25 and 324.35
+2020,2020-21,Doctorate,American Indian/Alaska Native,Psychology,33,27,NCES Digest 2023 tables 324.25 and 324.35
+2020,2020-21,Doctorate,Asian/Pacific Islander,Psychology,370,278,NCES Digest 2023 tables 324.25 and 324.35
+2020,2020-21,Doctorate,Asian,Psychology,362,273,NCES Digest 2023 tables 324.25 and 324.35
+2020,2020-21,Doctorate,Pacific Islander,Psychology,8,5,NCES Digest 2023 tables 324.25 and 324.35
+2020,2020-21,Doctorate,Black,Psychology,708,560,NCES Digest 2023 tables 324.25 and 324.35
+2020,2020-21,Doctorate,Hispanic,Psychology,688,524,NCES Digest 2023 tables 324.25 and 324.35
+2020,2020-21,Doctorate,White,Psychology,3936,2922,NCES Digest 2023 tables 324.25 and 324.35
+2020,2020-21,Doctorate,Two or more races,Psychology,247,183,NCES Digest 2023 tables 324.25 and 324.35
+2020,2020-21,Doctorate,Nonresident,Psychology,383,297,NCES Digest 2023 tables 324.25 and 324.35
+2021,2021-22,Doctorate,All students,Psychology,6685,5104,NCES Digest 2023 tables 324.25 and 324.35
+2021,2021-22,Doctorate,American Indian/Alaska Native,Psychology,24,15,NCES Digest 2023 tables 324.25 and 324.35
+2021,2021-22,Doctorate,Asian/Pacific Islander,Psychology,394,308,NCES Digest 2023 tables 324.25 and 324.35
+2021,2021-22,Doctorate,Asian,Psychology,390,305,NCES Digest 2023 tables 324.25 and 324.35
+2021,2021-22,Doctorate,Pacific Islander,Psychology,4,3,NCES Digest 2023 tables 324.25 and 324.35
+2021,2021-22,Doctorate,Black,Psychology,773,623,NCES Digest 2023 tables 324.25 and 324.35
+2021,2021-22,Doctorate,Hispanic,Psychology,749,582,NCES Digest 2023 tables 324.25 and 324.35
+2021,2021-22,Doctorate,White,Psychology,4122,3114,NCES Digest 2023 tables 324.25 and 324.35
+2021,2021-22,Doctorate,Two or more races,Psychology,254,197,NCES Digest 2023 tables 324.25 and 324.35
+2021,2021-22,Doctorate,Nonresident,Psychology,369,265,NCES Digest 2023 tables 324.25 and 324.35
+2020,2020-21,Doctorate,All students,Mathematics,1958,546,NCES Digest 2023 tables 324.25 and 324.35
+2020,2020-21,Doctorate,American Indian/Alaska Native,Mathematics,1,0,NCES Digest 2023 tables 324.25 and 324.35
+2020,2020-21,Doctorate,Asian/Pacific Islander,Mathematics,109,39,NCES Digest 2023 tables 324.25 and 324.35
+2020,2020-21,Doctorate,Asian,Mathematics,109,39,NCES Digest 2023 tables 324.25 and 324.35
+2020,2020-21,Doctorate,Black,Mathematics,26,9,NCES Digest 2023 tables 324.25 and 324.35
+2020,2020-21,Doctorate,Hispanic,Mathematics,75,21,NCES Digest 2023 tables 324.25 and 324.35
+2020,2020-21,Doctorate,White,Mathematics,649,173,NCES Digest 2023 tables 324.25 and 324.35
+2020,2020-21,Doctorate,Two or more races,Mathematics,33,9,NCES Digest 2023 tables 324.25 and 324.35
+2020,2020-21,Doctorate,Nonresident,Mathematics,1065,295,NCES Digest 2023 tables 324.25 and 324.35
+2021,2021-22,Doctorate,All students,Mathematics,2209,639,NCES Digest 2023 tables 324.25 and 324.35
+2021,2021-22,Doctorate,American Indian/Alaska Native,Mathematics,2,0,NCES Digest 2023 tables 324.25 and 324.35
+2021,2021-22,Doctorate,Asian/Pacific Islander,Mathematics,128,40,NCES Digest 2023 tables 324.25 and 324.35
+2021,2021-22,Doctorate,Asian,Mathematics,127,39,NCES Digest 2023 tables 324.25 and 324.35
+2021,2021-22,Doctorate,Pacific Islander,Mathematics,1,1,NCES Digest 2023 tables 324.25 and 324.35
+2021,2021-22,Doctorate,Black,Mathematics,32,6,NCES Digest 2023 tables 324.25 and 324.35
+2021,2021-22,Doctorate,Hispanic,Mathematics,72,17,NCES Digest 2023 tables 324.25 and 324.35
+2021,2021-22,Doctorate,White,Mathematics,719,189,NCES Digest 2023 tables 324.25 and 324.35
+2021,2021-22,Doctorate,Two or more races,Mathematics,50,12,NCES Digest 2023 tables 324.25 and 324.35
+2021,2021-22,Doctorate,Nonresident,Mathematics,1206,375,NCES Digest 2023 tables 324.25 and 324.35
+2020,2020-21,Doctorate,All students,Business,3711,1787,NCES Digest 2023 tables 324.25 and 324.35
+2020,2020-21,Doctorate,American Indian/Alaska Native,Business,14,7,NCES Digest 2023 tables 324.25 and 324.35
+2020,2020-21,Doctorate,Asian/Pacific Islander,Business,175,80,NCES Digest 2023 tables 324.25 and 324.35
+2020,2020-21,Doctorate,Asian,Business,172,79,NCES Digest 2023 tables 324.25 and 324.35
+2020,2020-21,Doctorate,Pacific Islander,Business,3,1,NCES Digest 2023 tables 324.25 and 324.35
+2020,2020-21,Doctorate,Black,Business,1004,572,NCES Digest 2023 tables 324.25 and 324.35
+2020,2020-21,Doctorate,Hispanic,Business,239,106,NCES Digest 2023 tables 324.25 and 324.35
+2020,2020-21,Doctorate,White,Business,1480,681,NCES Digest 2023 tables 324.25 and 324.35
+2020,2020-21,Doctorate,Two or more races,Business,91,50,NCES Digest 2023 tables 324.25 and 324.35
+2020,2020-21,Doctorate,Nonresident,Business,708,291,NCES Digest 2023 tables 324.25 and 324.35
+2021,2021-22,Doctorate,All students,Business,4485,2240,NCES Digest 2023 tables 324.25 and 324.35
+2021,2021-22,Doctorate,American Indian/Alaska Native,Business,20,8,NCES Digest 2023 tables 324.25 and 324.35
+2021,2021-22,Doctorate,Asian/Pacific Islander,Business,258,125,NCES Digest 2023 tables 324.25 and 324.35
+2021,2021-22,Doctorate,Asian,Business,245,118,NCES Digest 2023 tables 324.25 and 324.35
+2021,2021-22,Doctorate,Pacific Islander,Business,13,7,NCES Digest 2023 tables 324.25 and 324.35
+2021,2021-22,Doctorate,Black,Business,1342,790,NCES Digest 2023 tables 324.25 and 324.35
+2021,2021-22,Doctorate,Hispanic,Business,277,137,NCES Digest 2023 tables 324.25 and 324.35
+2021,2021-22,Doctorate,White,Business,1734,811,NCES Digest 2023 tables 324.25 and 324.35
+2021,2021-22,Doctorate,Two or more races,Business,73,49,NCES Digest 2023 tables 324.25 and 324.35
+2021,2021-22,Doctorate,Nonresident,Business,781,320,NCES Digest 2023 tables 324.25 and 324.35
+2020,2020-21,Doctorate,All students,Computer Science,2573,650,NCES Digest 2023 tables 324.25 and 324.35
+2020,2020-21,Doctorate,American Indian/Alaska Native,Computer Science,1,0,NCES Digest 2023 tables 324.25 and 324.35
+2020,2020-21,Doctorate,Asian/Pacific Islander,Computer Science,182,52,NCES Digest 2023 tables 324.25 and 324.35
+2020,2020-21,Doctorate,Asian,Computer Science,181,52,NCES Digest 2023 tables 324.25 and 324.35
+2020,2020-21,Doctorate,Pacific Islander,Computer Science,1,0,NCES Digest 2023 tables 324.25 and 324.35
+2020,2020-21,Doctorate,Black,Computer Science,144,51,NCES Digest 2023 tables 324.25 and 324.35
+2020,2020-21,Doctorate,Hispanic,Computer Science,78,12,NCES Digest 2023 tables 324.25 and 324.35
+2020,2020-21,Doctorate,White,Computer Science,656,172,NCES Digest 2023 tables 324.25 and 324.35
+2020,2020-21,Doctorate,Two or more races,Computer Science,31,11,NCES Digest 2023 tables 324.25 and 324.35
+2020,2020-21,Doctorate,Nonresident,Computer Science,1481,352,NCES Digest 2023 tables 324.25 and 324.35
+2021,2021-22,Doctorate,All students,Computer Science,2790,716,NCES Digest 2023 tables 324.25 and 324.35
+2021,2021-22,Doctorate,American Indian/Alaska Native,Computer Science,2,0,NCES Digest 2023 tables 324.25 and 324.35
+2021,2021-22,Doctorate,Asian/Pacific Islander,Computer Science,207,57,NCES Digest 2023 tables 324.25 and 324.35
+2021,2021-22,Doctorate,Asian,Computer Science,205,57,NCES Digest 2023 tables 324.25 and 324.35
+2021,2021-22,Doctorate,Pacific Islander,Computer Science,2,0,NCES Digest 2023 tables 324.25 and 324.35
+2021,2021-22,Doctorate,Black,Computer Science,154,44,NCES Digest 2023 tables 324.25 and 324.35
+2021,2021-22,Doctorate,Hispanic,Computer Science,74,13,NCES Digest 2023 tables 324.25 and 324.35
+2021,2021-22,Doctorate,White,Computer Science,677,173,NCES Digest 2023 tables 324.25 and 324.35
+2021,2021-22,Doctorate,Two or more races,Computer Science,40,8,NCES Digest 2023 tables 324.25 and 324.35
+2021,2021-22,Doctorate,Nonresident,Computer Science,1636,421,NCES Digest 2023 tables 324.25 and 324.35
+2020,2020-21,Doctorate,All students,Engineering,10893,2850,NCES Digest 2023 tables 324.25 and 324.35
+2020,2020-21,Doctorate,American Indian/Alaska Native,Engineering,8,2,NCES Digest 2023 tables 324.25 and 324.35
+2020,2020-21,Doctorate,Asian/Pacific Islander,Engineering,686,247,NCES Digest 2023 tables 324.25 and 324.35
+2020,2020-21,Doctorate,Asian,Engineering,683,246,NCES Digest 2023 tables 324.25 and 324.35
+2020,2020-21,Doctorate,Pacific Islander,Engineering,3,1,NCES Digest 2023 tables 324.25 and 324.35
+2020,2020-21,Doctorate,Black,Engineering,180,62,NCES Digest 2023 tables 324.25 and 324.35
+2020,2020-21,Doctorate,Hispanic,Engineering,370,114,NCES Digest 2023 tables 324.25 and 324.35
+2020,2020-21,Doctorate,White,Engineering,2937,812,NCES Digest 2023 tables 324.25 and 324.35
+2020,2020-21,Doctorate,Two or more races,Engineering,176,75,NCES Digest 2023 tables 324.25 and 324.35
+2020,2020-21,Doctorate,Nonresident,Engineering,6536,1538,NCES Digest 2023 tables 324.25 and 324.35
+2021,2021-22,Doctorate,All students,Engineering,12075,3217,NCES Digest 2023 tables 324.25 and 324.35
+2021,2021-22,Doctorate,American Indian/Alaska Native,Engineering,5,1,NCES Digest 2023 tables 324.25 and 324.35
+2021,2021-22,Doctorate,Asian/Pacific Islander,Engineering,758,254,NCES Digest 2023 tables 324.25 and 324.35
+2021,2021-22,Doctorate,Asian,Engineering,757,253,NCES Digest 2023 tables 324.25 and 324.35
+2021,2021-22,Doctorate,Pacific Islander,Engineering,1,1,NCES Digest 2023 tables 324.25 and 324.35
+2021,2021-22,Doctorate,Black,Engineering,213,76,NCES Digest 2023 tables 324.25 and 324.35
+2021,2021-22,Doctorate,Hispanic,Engineering,419,144,NCES Digest 2023 tables 324.25 and 324.35
+2021,2021-22,Doctorate,White,Engineering,3282,931,NCES Digest 2023 tables 324.25 and 324.35
+2021,2021-22,Doctorate,Two or more races,Engineering,230,80,NCES Digest 2023 tables 324.25 and 324.35
+2021,2021-22,Doctorate,Nonresident,Engineering,7168,1731,NCES Digest 2023 tables 324.25 and 324.35

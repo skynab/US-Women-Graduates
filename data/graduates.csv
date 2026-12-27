@@ -1,961 +1,1225 @@
-year,academic_year,field,level,total,women
-1970,1970-71,All Majors,Bachelor's,839730,364136
-1970,1970-71,All Majors,Master's,235564,92481
-1970,1970-71,All Majors,Doctorate,64998,6861
-1970,1970-71,Health,Bachelor's,25223,19438
-1970,1970-71,Health,Master's,5330,3165
-1970,1970-71,Health,Doctorate,15988,1125
-1970,1970-71,Education,Bachelor's,176307,131411
-1970,1970-71,Education,Master's,87666,49301
-1970,1970-71,Education,Doctorate,6041,1270
-1970,1970-71,Psychology,Bachelor's,38187,16960
-1970,1970-71,Psychology,Master's,5717,2322
-1970,1970-71,Psychology,Doctorate,2144,515
-1970,1970-71,Mathematics,Bachelor's,24801,9432
-1970,1970-71,Mathematics,Master's,5191,1518
-1970,1970-71,Mathematics,Doctorate,1199,93
-1970,1970-71,Business,Bachelor's,115396,10460
-1970,1970-71,Business,Master's,26490,1032
-1970,1970-71,Business,Doctorate,774,21
-1970,1970-71,Computer Science,Bachelor's,2388,324
-1970,1970-71,Computer Science,Master's,1588,164
-1970,1970-71,Computer Science,Doctorate,128,3
-1970,1970-71,Engineering,Bachelor's,50182,407
-1970,1970-71,Engineering,Master's,16947,213
-1970,1970-71,Engineering,Doctorate,3688,25
-1971,1971-72,All Majors,Bachelor's,887273,386683
-1971,1971-72,All Majors,Master's,257201,102191
-1971,1971-72,All Majors,Doctorate,71206,7853
-1971,1971-72,Health,Bachelor's,28611,21606
-1971,1971-72,Health,Master's,6811,4062
-1971,1971-72,Health,Doctorate,16538,1165
-1971,1971-72,Education,Bachelor's,190880,141536
-1971,1971-72,Education,Master's,96668,55527
-1971,1971-72,Education,Doctorate,6648,1544
-1971,1971-72,Psychology,Bachelor's,43433,20081
-1971,1971-72,Psychology,Master's,6764,2830
-1971,1971-72,Psychology,Doctorate,2277,583
-1971,1971-72,Mathematics,Bachelor's,23713,9259
-1971,1971-72,Mathematics,Master's,5198,1543
-1971,1971-72,Mathematics,Doctorate,1128,89
-1971,1971-72,Business,Bachelor's,121917,11586
-1971,1971-72,Business,Master's,30509,1192
-1971,1971-72,Business,Doctorate,876,19
-1971,1971-72,Computer Science,Bachelor's,3402,461
-1971,1971-72,Computer Science,Master's,1977,225
-1971,1971-72,Computer Science,Doctorate,167,12
-1971,1971-72,Engineering,Bachelor's,51258,532
-1971,1971-72,Engineering,Master's,17299,290
-1971,1971-72,Engineering,Doctorate,3708,23
-1972,1972-73,All Majors,Bachelor's,922362,404171
-1972,1972-73,All Majors,Master's,268654,109085
-1972,1972-73,All Majors,Doctorate,79512,9553
-1972,1972-73,Health,Bachelor's,33562,25810
-1972,1972-73,Health,Master's,7978,4789
-1972,1972-73,Health,Doctorate,18215,1345
-1972,1972-73,Education,Bachelor's,193984,142684
-1972,1972-73,Education,Master's,103777,60479
-1972,1972-73,Education,Doctorate,6857,1666
-1972,1972-73,Psychology,Bachelor's,47940,22823
-1972,1972-73,Psychology,Master's,7619,3294
-1972,1972-73,Psychology,Doctorate,2550,753
-1972,1972-73,Mathematics,Bachelor's,23067,9271
-1972,1972-73,Mathematics,Master's,5028,1503
-1972,1972-73,Mathematics,Doctorate,1068,102
-1972,1972-73,Business,Bachelor's,126717,13380
-1972,1972-73,Business,Master's,31208,1519
-1972,1972-73,Business,Doctorate,917,53
-1972,1972-73,Computer Science,Bachelor's,4304,640
-1972,1972-73,Computer Science,Master's,2113,225
-1972,1972-73,Computer Science,Doctorate,196,15
-1972,1972-73,Engineering,Bachelor's,51384,618
-1972,1972-73,Engineering,Master's,16988,294
-1972,1972-73,Engineering,Doctorate,3513,54
-1973,1973-74,All Majors,Bachelor's,945776,418463
-1973,1973-74,All Majors,Master's,282074,119468
-1973,1973-74,All Majors,Doctorate,82591,11460
-1973,1973-74,Health,Bachelor's,41421,32074
-1973,1973-74,Health,Master's,9232,5788
-1973,1973-74,Health,Doctorate,20094,1807
-1973,1973-74,Education,Bachelor's,184907,135910
-1973,1973-74,Education,Master's,110402,66290
-1973,1973-74,Education,Doctorate,6757,1783
-1973,1973-74,Psychology,Bachelor's,52139,26271
-1973,1973-74,Psychology,Master's,8796,3813
-1973,1973-74,Psychology,Doctorate,2872,885
-1973,1973-74,Mathematics,Bachelor's,21635,8844
-1973,1973-74,Mathematics,Master's,4834,1497
-1973,1973-74,Mathematics,Doctorate,1031,100
-1973,1973-74,Business,Bachelor's,132304,16941
-1973,1973-74,Business,Master's,32691,2134
-1973,1973-74,Business,Doctorate,922,49
-1973,1973-74,Computer Science,Bachelor's,4756,780
-1973,1973-74,Computer Science,Master's,2276,293
-1973,1973-74,Computer Science,Doctorate,198,9
-1973,1973-74,Engineering,Bachelor's,50412,801
-1973,1973-74,Engineering,Master's,15851,381
-1973,1973-74,Engineering,Doctorate,3374,56
-1974,1974-75,All Majors,Bachelor's,922933,418092
-1974,1974-75,All Majors,Master's,297545,131227
-1974,1974-75,All Majors,Doctorate,84904,13879
-1974,1974-75,Health,Bachelor's,49002,38158
-1974,1974-75,Health,Master's,10277,6591
-1974,1974-75,Health,Doctorate,22191,2383
-1974,1974-75,Education,Bachelor's,166758,122295
-1974,1974-75,Education,Master's,117841,73411
-1974,1974-75,Education,Doctorate,6975,2119
-1974,1974-75,Psychology,Bachelor's,51245,26961
-1974,1974-75,Psychology,Master's,9394,4359
-1974,1974-75,Psychology,Doctorate,2913,934
-1974,1974-75,Mathematics,Bachelor's,18181,7595
-1974,1974-75,Mathematics,Master's,4327,1422
-1974,1974-75,Mathematics,Doctorate,975,110
-1974,1974-75,Business,Bachelor's,133639,21656
-1974,1974-75,Business,Master's,36315,3041
-1974,1974-75,Business,Doctorate,939,39
-1974,1974-75,Computer Science,Bachelor's,5033,953
-1974,1974-75,Computer Science,Master's,2299,338
-1974,1974-75,Computer Science,Doctorate,213,14
-1974,1974-75,Engineering,Bachelor's,47131,1026
-1974,1974-75,Engineering,Master's,15837,411
-1974,1974-75,Engineering,Doctorate,3181,68
-1975,1975-76,All Majors,Bachelor's,925746,420821
-1975,1975-76,All Majors,Master's,317477,144958
-1975,1975-76,All Majors,Doctorate,91007,17119
-1975,1975-76,Health,Bachelor's,53885,42499
-1975,1975-76,Health,Master's,12164,8327
-1975,1975-76,Health,Doctorate,25267,3287
-1975,1975-76,Education,Bachelor's,154437,112433
-1975,1975-76,Education,Master's,126061,81230
-1975,1975-76,Education,Doctorate,7202,2376
-1975,1975-76,Psychology,Bachelor's,50278,27380
-1975,1975-76,Psychology,Master's,10167,5031
-1975,1975-76,Psychology,Doctorate,3157,1042
-1975,1975-76,Mathematics,Bachelor's,15984,6509
-1975,1975-76,Mathematics,Master's,3857,1310
-1975,1975-76,Mathematics,Doctorate,856,94
-1975,1975-76,Business,Bachelor's,143171,28185
-1975,1975-76,Business,Master's,42592,4938
-1975,1975-76,Business,Doctorate,906,50
-1975,1975-76,Computer Science,Bachelor's,5652,1118
-1975,1975-76,Computer Science,Master's,2603,377
-1975,1975-76,Computer Science,Doctorate,244,23
-1975,1975-76,Engineering,Bachelor's,46676,1492
-1975,1975-76,Engineering,Master's,16800,626
-1975,1975-76,Engineering,Doctorate,2874,69
-1976,1976-77,All Majors,Bachelor's,919549,424004
-1976,1976-77,All Majors,Master's,323025,149935
-1976,1976-77,All Majors,Doctorate,91730,19521
-1976,1976-77,Health,Bachelor's,57222,45326
-1976,1976-77,Health,Master's,12627,8762
-1976,1976-77,Health,Doctorate,24972,3950
-1976,1976-77,Education,Bachelor's,143234,103367
-1976,1976-77,Education,Master's,124267,81959
-1976,1976-77,Education,Doctorate,7338,2506
-1976,1976-77,Psychology,Bachelor's,47861,27234
-1976,1976-77,Psychology,Master's,10859,5566
-1976,1976-77,Psychology,Doctorate,3386,1259
-1976,1976-77,Mathematics,Bachelor's,14196,5893
-1976,1976-77,Mathematics,Master's,3695,1299
-1976,1976-77,Mathematics,Doctorate,823,109
-1976,1976-77,Business,Bachelor's,152010,35616
-1976,1976-77,Business,Master's,46505,6653
-1976,1976-77,Business,Doctorate,839,54
-1976,1976-77,Computer Science,Bachelor's,6407,1531
-1976,1976-77,Computer Science,Master's,2798,466
-1976,1976-77,Computer Science,Doctorate,216,19
-1976,1976-77,Engineering,Bachelor's,49482,2244
-1976,1976-77,Engineering,Master's,16659,768
-1976,1976-77,Engineering,Doctorate,2622,75
-1977,1977-78,All Majors,Bachelor's,921204,433857
-1977,1977-78,All Majors,Master's,317987,151130
-1977,1977-78,All Majors,Doctorate,92345,22062
-1977,1977-78,Health,Bachelor's,59445,47845
-1977,1977-78,Health,Master's,14027,10055
-1977,1977-78,Health,Doctorate,26516,4894
-1977,1977-78,Education,Bachelor's,135821,98411
-1977,1977-78,Education,Master's,116916,79254
-1977,1977-78,Education,Doctorate,7018,2737
-1977,1977-78,Psychology,Bachelor's,44879,26457
-1977,1977-78,Psychology,Master's,10282,5612
-1977,1977-78,Psychology,Doctorate,3164,1190
-1977,1977-78,Mathematics,Bachelor's,12569,5171
-1977,1977-78,Mathematics,Master's,3373,1145
-1977,1977-78,Mathematics,Doctorate,805,124
-1977,1977-78,Business,Bachelor's,160775,43672
-1977,1977-78,Business,Master's,48347,8123
-1977,1977-78,Business,Doctorate,834,74
-1977,1977-78,Computer Science,Bachelor's,7201,1852
-1977,1977-78,Computer Science,Master's,3038,567
-1977,1977-78,Computer Science,Doctorate,196,15
-1977,1977-78,Engineering,Bachelor's,56150,3797
-1977,1977-78,Engineering,Master's,16887,947
-1977,1977-78,Engineering,Doctorate,2483,59
-1978,1978-79,All Majors,Bachelor's,921390,444046
-1978,1978-79,All Majors,Master's,307686,148575
-1978,1978-79,All Majors,Doctorate,94971,24519
-1978,1978-79,Health,Bachelor's,62095,50881
-1978,1978-79,Health,Master's,15110,10955
-1978,1978-79,Health,Doctorate,27766,5572
-1978,1978-79,Education,Bachelor's,125873,92130
-1978,1978-79,Education,Master's,109866,75456
-1978,1978-79,Education,Doctorate,7170,2996
-1978,1978-79,Psychology,Bachelor's,42697,26157
-1978,1978-79,Psychology,Master's,10132,5727
-1978,1978-79,Psychology,Doctorate,3228,1333
-1978,1978-79,Mathematics,Bachelor's,11806,4907
-1978,1978-79,Mathematics,Master's,3036,1051
-1978,1978-79,Mathematics,Doctorate,730,122
-1978,1978-79,Business,Bachelor's,172392,52627
-1978,1978-79,Business,Master's,50397,9631
-1978,1978-79,Business,Doctorate,852,100
-1978,1978-79,Computer Science,Bachelor's,8719,2447
-1978,1978-79,Computer Science,Master's,3055,575
-1978,1978-79,Computer Science,Doctorate,236,30
-1978,1978-79,Engineering,Bachelor's,62898,5295
-1978,1978-79,Engineering,Master's,16012,1041
-1978,1978-79,Engineering,Doctorate,2545,86
-1979,1979-80,All Majors,Bachelor's,929417,455806
-1979,1979-80,All Majors,Master's,305196,148314
-1979,1979-80,All Majors,Doctorate,95631,26105
-1979,1979-80,Health,Bachelor's,63848,52518
-1979,1979-80,Health,Master's,15374,11314
-1979,1979-80,Health,Doctorate,28190,6033
-1979,1979-80,Education,Bachelor's,118038,87137
-1979,1979-80,Education,Master's,101819,71519
-1979,1979-80,Education,Doctorate,7314,3214
-1979,1979-80,Psychology,Bachelor's,42093,26653
-1979,1979-80,Psychology,Master's,9938,5842
-1979,1979-80,Psychology,Doctorate,3395,1474
-1979,1979-80,Mathematics,Bachelor's,11378,4816
-1979,1979-80,Mathematics,Master's,2860,1032
-1979,1979-80,Mathematics,Doctorate,724,100
-1979,1979-80,Business,Bachelor's,186264,62625
-1979,1979-80,Business,Master's,55008,12264
-1979,1979-80,Business,Doctorate,767,117
-1979,1979-80,Computer Science,Bachelor's,11154,3372
-1979,1979-80,Computer Science,Master's,3647,764
-1979,1979-80,Computer Science,Doctorate,240,27
-1979,1979-80,Engineering,Bachelor's,69387,6510
-1979,1979-80,Engineering,Master's,16765,1230
-1979,1979-80,Engineering,Doctorate,2546,99
-1980,1980-81,All Majors,Bachelor's,935140,465257
-1980,1980-81,All Majors,Master's,302637,149658
-1980,1980-81,All Majors,Doctorate,98016,28449
-1980,1980-81,Health,Bachelor's,63665,53134
-1980,1980-81,Health,Master's,16176,12152
-1980,1980-81,Health,Doctorate,29595,6803
-1980,1980-81,Education,Bachelor's,108074,81035
-1980,1980-81,Education,Master's,96713,69165
-1980,1980-81,Education,Doctorate,7279,3436
-1980,1980-81,Psychology,Bachelor's,41068,26736
-1980,1980-81,Psychology,Master's,10223,6157
-1980,1980-81,Psychology,Doctorate,3576,1574
-1980,1980-81,Mathematics,Bachelor's,11078,4736
-1980,1980-81,Mathematics,Master's,2567,875
-1980,1980-81,Mathematics,Doctorate,728,114
-1980,1980-81,Business,Bachelor's,200521,73723
-1980,1980-81,Business,Master's,57888,14477
-1980,1980-81,Business,Doctorate,808,122
-1980,1980-81,Computer Science,Bachelor's,15121,4919
-1980,1980-81,Computer Science,Master's,4218,971
-1980,1980-81,Computer Science,Doctorate,252,25
-1980,1980-81,Engineering,Bachelor's,75355,7782
-1980,1980-81,Engineering,Master's,17216,1455
-1980,1980-81,Engineering,Doctorate,2608,109
-1981,1981-82,All Majors,Bachelor's,952998,479634
-1981,1981-82,All Majors,Master's,302447,151098
-1981,1981-82,All Majors,Doctorate,97838,29208
-1981,1981-82,Health,Bachelor's,63660,53550
-1981,1981-82,Health,Master's,16212,12469
-1981,1981-82,Health,Doctorate,30096,7128
-1981,1981-82,Education,Bachelor's,100932,76552
-1981,1981-82,Education,Master's,91601,66262
-1981,1981-82,Education,Doctorate,6999,3387
-1981,1981-82,Psychology,Bachelor's,41212,27567
-1981,1981-82,Psychology,Master's,9947,6124
-1981,1981-82,Psychology,Doctorate,3461,1605
-1981,1981-82,Mathematics,Bachelor's,11599,5006
-1981,1981-82,Mathematics,Master's,2727,906
-1981,1981-82,Mathematics,Doctorate,681,94
-1981,1981-82,Business,Bachelor's,215190,84497
-1981,1981-82,Business,Master's,61251,17021
-1981,1981-82,Business,Doctorate,826,150
-1981,1981-82,Computer Science,Bachelor's,20267,7049
-1981,1981-82,Computer Science,Master's,4935,1310
-1981,1981-82,Computer Science,Doctorate,251,21
-1981,1981-82,Engineering,Bachelor's,80632,9327
-1981,1981-82,Engineering,Master's,18475,1728
-1981,1981-82,Engineering,Doctorate,2676,144
-1982,1982-83,All Majors,Bachelor's,969510,490370
-1982,1982-83,All Majors,Master's,296415,146323
-1982,1982-83,All Majors,Doctorate,99335,31578
-1982,1982-83,Health,Bachelor's,65642,55395
-1982,1982-83,Health,Master's,16941,12803
-1982,1982-83,Health,Doctorate,30800,7880
-1982,1982-83,Education,Bachelor's,97908,74257
-1982,1982-83,Education,Master's,83254,60430
-1982,1982-83,Education,Doctorate,7063,3513
-1982,1982-83,Psychology,Bachelor's,40460,27329
-1982,1982-83,Psychology,Master's,9981,6334
-1982,1982-83,Psychology,Doctorate,3602,1764
-1982,1982-83,Mathematics,Bachelor's,12294,5406
-1982,1982-83,Mathematics,Master's,2810,972
-1982,1982-83,Mathematics,Doctorate,697,116
-1982,1982-83,Business,Bachelor's,226442,94991
-1982,1982-83,Business,Master's,64741,18754
-1982,1982-83,Business,Doctorate,770,132
-1982,1982-83,Computer Science,Bachelor's,24565,8924
-1982,1982-83,Computer Science,Master's,5321,1508
-1982,1982-83,Computer Science,Doctorate,262,34
-1982,1982-83,Engineering,Bachelor's,89811,11138
-1982,1982-83,Engineering,Master's,19949,1911
-1982,1982-83,Engineering,Doctorate,2871,129
-1983,1983-84,All Majors,Bachelor's,974309,491990
-1983,1983-84,All Majors,Master's,291141,141873
-1983,1983-84,All Majors,Doctorate,100799,33030
-1983,1983-84,Health,Bachelor's,65305,55237
-1983,1983-84,Health,Master's,17351,13227
-1983,1983-84,Health,Doctorate,31655,8804
-1983,1983-84,Education,Bachelor's,92310,70110
-1983,1983-84,Education,Master's,75700,54536
-1983,1983-84,Education,Doctorate,6914,3466
-1983,1983-84,Psychology,Bachelor's,39955,27143
-1983,1983-84,Psychology,Master's,9525,6125
-1983,1983-84,Psychology,Doctorate,3535,1761
-1983,1983-84,Mathematics,Bachelor's,13087,5797
-1983,1983-84,Mathematics,Master's,2723,950
-1983,1983-84,Mathematics,Doctorate,695,126
-1983,1983-84,Business,Bachelor's,229013,99717
-1983,1983-84,Business,Master's,66129,19962
-1983,1983-84,Business,Doctorate,926,199
-1983,1983-84,Computer Science,Bachelor's,32439,12023
-1983,1983-84,Computer Science,Master's,6190,1811
-1983,1983-84,Computer Science,Doctorate,251,26
-1983,1983-84,Engineering,Bachelor's,95295,12454
-1983,1983-84,Engineering,Master's,21197,2281
-1983,1983-84,Engineering,Doctorate,3032,168
-1984,1984-85,All Majors,Bachelor's,979477,496949
-1984,1984-85,All Majors,Master's,293472,144196
-1984,1984-85,All Majors,Doctorate,100785,34516
-1984,1984-85,Health,Bachelor's,65331,55590
-1984,1984-85,Health,Master's,17442,13396
-1984,1984-85,Health,Doctorate,31493,9448
-1984,1984-85,Education,Bachelor's,88078,66824
-1984,1984-85,Education,Master's,74667,54128
-1984,1984-85,Education,Doctorate,6614,3440
-1984,1984-85,Psychology,Bachelor's,39900,27194
-1984,1984-85,Psychology,Master's,9891,6439
-1984,1984-85,Psychology,Doctorate,3447,1708
-1984,1984-85,Mathematics,Bachelor's,15009,6929
-1984,1984-85,Mathematics,Master's,2859,1001
-1984,1984-85,Mathematics,Doctorate,699,109
-1984,1984-85,Business,Bachelor's,232282,104815
-1984,1984-85,Business,Master's,66981,20782
-1984,1984-85,Business,Doctorate,827,142
-1984,1984-85,Computer Science,Bachelor's,39121,14384
-1984,1984-85,Computer Science,Master's,7101,2037
-1984,1984-85,Computer Science,Doctorate,248,25
-1984,1984-85,Engineering,Bachelor's,97099,13108
-1984,1984-85,Engineering,Master's,22124,2436
-1984,1984-85,Engineering,Doctorate,3269,214
-1985,1985-86,All Majors,Bachelor's,987823,501900
-1985,1985-86,All Majors,Master's,295850,146477
-1985,1985-86,All Majors,Doctorate,100280,35065
-1985,1985-86,Health,Bachelor's,65309,55680
-1985,1985-86,Health,Master's,18603,14248
-1985,1985-86,Health,Doctorate,31922,9853
-1985,1985-86,Education,Bachelor's,87147,66165
-1985,1985-86,Education,Master's,74816,54514
-1985,1985-86,Education,Doctorate,6610,3522
-1985,1985-86,Psychology,Bachelor's,40628,28023
-1985,1985-86,Psychology,Master's,9845,6498
-1985,1985-86,Psychology,Doctorate,3593,1869
-1985,1985-86,Mathematics,Bachelor's,16122,7499
-1985,1985-86,Mathematics,Master's,3131,1103
-1985,1985-86,Mathematics,Doctorate,742,124
-1985,1985-86,Business,Bachelor's,236700,108285
-1985,1985-86,Business,Master's,66676,20749
-1985,1985-86,Business,Doctorate,923,203
-1985,1985-86,Computer Science,Bachelor's,42337,15129
-1985,1985-86,Computer Science,Master's,8070,2412
-1985,1985-86,Computer Science,Doctorate,344,45
-1985,1985-86,Engineering,Bachelor's,97122,13072
-1985,1985-86,Engineering,Master's,22146,2601
-1985,1985-86,Engineering,Doctorate,3456,236
-1986,1986-87,All Majors,Bachelor's,991264,510482
-1986,1986-87,All Majors,Master's,296530,149467
-1986,1986-87,All Majors,Doctorate,98477,35687
-1986,1986-87,Health,Bachelor's,63963,54826
-1986,1986-87,Health,Master's,18442,14624
-1986,1986-87,Health,Doctorate,29500,9814
-1986,1986-87,Education,Bachelor's,86788,66083
-1986,1986-87,Education,Master's,72619,53664
-1986,1986-87,Education,Doctorate,5905,3160
-1986,1986-87,Psychology,Bachelor's,43152,29757
-1986,1986-87,Psychology,Master's,11000,7484
-1986,1986-87,Psychology,Doctorate,4062,2261
-1986,1986-87,Mathematics,Bachelor's,16257,7584
-1986,1986-87,Mathematics,Master's,3283,1288
-1986,1986-87,Mathematics,Doctorate,723,125
-1986,1986-87,Business,Bachelor's,240346,111840
-1986,1986-87,Business,Master's,67093,22180
-1986,1986-87,Business,Doctorate,1062,254
-1986,1986-87,Computer Science,Bachelor's,39767,13805
-1986,1986-87,Computer Science,Master's,8481,2496
-1986,1986-87,Computer Science,Doctorate,374,52
-1986,1986-87,Engineering,Bachelor's,93560,13017
-1986,1986-87,Engineering,Master's,23101,2964
-1986,1986-87,Engineering,Doctorate,3854,269
-1987,1987-88,All Majors,Bachelor's,994829,517626
-1987,1987-88,All Majors,Master's,305783,155540
-1987,1987-88,All Majors,Doctorate,99139,36120
-1987,1987-88,Health,Bachelor's,61614,52659
-1987,1987-88,Health,Master's,18774,14770
-1987,1987-88,Health,Doctorate,30060,10207
-1987,1987-88,Education,Bachelor's,90928,69981
-1987,1987-88,Education,Master's,75270,56493
-1987,1987-88,Education,Doctorate,5568,3038
-1987,1987-88,Psychology,Bachelor's,45371,31792
-1987,1987-88,Psychology,Master's,10488,7232
-1987,1987-88,Psychology,Doctorate,3973,2190
-1987,1987-88,Mathematics,Bachelor's,15712,7304
-1987,1987-88,Mathematics,Master's,3413,1361
-1987,1987-88,Mathematics,Doctorate,750,125
-1987,1987-88,Business,Bachelor's,242859,113392
-1987,1987-88,Business,Master's,69230,23250
-1987,1987-88,Business,Doctorate,1063,253
-1987,1987-88,Computer Science,Bachelor's,34651,11237
-1987,1987-88,Computer Science,Master's,9197,2471
-1987,1987-88,Computer Science,Doctorate,428,48
-1987,1987-88,Engineering,Bachelor's,89406,12520
-1987,1987-88,Engineering,Master's,23839,3024
-1987,1987-88,Engineering,Doctorate,4237,296
-1988,1988-89,All Majors,Bachelor's,1018755,535409
-1988,1988-89,All Majors,Master's,316626,162633
-1988,1988-89,All Majors,Doctorate,100571,37516
-1988,1988-89,Health,Bachelor's,59850,50972
-1988,1988-89,Health,Master's,19493,15296
-1988,1988-89,Health,Doctorate,30546,10653
-1988,1988-89,Education,Bachelor's,96740,75097
-1988,1988-89,Education,Master's,79793,60177
-1988,1988-89,Education,Doctorate,5884,3362
-1988,1988-89,Psychology,Bachelor's,49083,34818
-1988,1988-89,Psychology,Master's,11329,7864
-1988,1988-89,Psychology,Doctorate,4143,2370
-1988,1988-89,Mathematics,Bachelor's,15017,6936
-1988,1988-89,Mathematics,Master's,3405,1344
-1988,1988-89,Mathematics,Doctorate,866,166
-1988,1988-89,Business,Bachelor's,246262,115164
-1988,1988-89,Business,Master's,73065,24525
-1988,1988-89,Business,Doctorate,1100,300
-1988,1988-89,Computer Science,Bachelor's,30560,9417
-1988,1988-89,Computer Science,Master's,9414,2639
-1988,1988-89,Computer Science,Doctorate,551,85
-1988,1988-89,Engineering,Bachelor's,85982,11962
-1988,1988-89,Engineering,Master's,25066,3335
-1988,1988-89,Engineering,Doctorate,4572,412
-1989,1989-90,All Majors,Bachelor's,1051344,559648
-1989,1989-90,All Majors,Master's,330152,172100
-1989,1989-90,All Majors,Doctorate,103508,39545
-1989,1989-90,Health,Bachelor's,58983,49908
-1989,1989-90,Health,Master's,20406,15920
-1989,1989-90,Health,Doctorate,30101,10983
-1989,1989-90,Education,Bachelor's,105112,82105
-1989,1989-90,Education,Master's,84890,64421
-1989,1989-90,Education,Doctorate,6503,3727
-1989,1989-90,Psychology,Bachelor's,53952,38616
-1989,1989-90,Psychology,Master's,10730,7353
-1989,1989-90,Psychology,Doctorate,3811,2245
-1989,1989-90,Mathematics,Bachelor's,14276,6602
-1989,1989-90,Mathematics,Master's,3624,1452
-1989,1989-90,Mathematics,Doctorate,917,163
-1989,1989-90,Business,Bachelor's,248568,116284
-1989,1989-90,Business,Master's,76676,26091
-1989,1989-90,Business,Doctorate,1093,275
-1989,1989-90,Computer Science,Bachelor's,27347,8188
-1989,1989-90,Computer Science,Master's,9677,2717
-1989,1989-90,Computer Science,Doctorate,627,93
-1989,1989-90,Engineering,Bachelor's,82480,11621
-1989,1989-90,Engineering,Master's,25294,3541
-1989,1989-90,Engineering,Doctorate,5030,454
-1990,1990-91,All Majors,Bachelor's,1094538,590493
-1990,1990-91,All Majors,Master's,342863,182021
-1990,1990-91,All Majors,Doctorate,105547,41305
-1990,1990-91,Health,Bachelor's,59875,50256
-1990,1990-91,Health,Master's,21354,16931
-1990,1990-91,Health,Doctorate,29842,11350
-1990,1990-91,Education,Bachelor's,110807,87390
-1990,1990-91,Education,Master's,87352,66904
-1990,1990-91,Education,Doctorate,6189,3575
-1990,1990-91,Psychology,Bachelor's,58655,42588
-1990,1990-91,Psychology,Master's,11349,8020
-1990,1990-91,Psychology,Doctorate,3932,2412
-1990,1990-91,Mathematics,Bachelor's,14393,6813
-1990,1990-91,Mathematics,Master's,3549,1453
-1990,1990-91,Mathematics,Doctorate,978,188
-1990,1990-91,Business,Bachelor's,249165,117608
-1990,1990-91,Business,Master's,78255,27372
-1990,1990-91,Business,Doctorate,1185,309
-1990,1990-91,Computer Science,Bachelor's,25159,7388
-1990,1990-91,Computer Science,Master's,9324,2761
-1990,1990-91,Computer Science,Doctorate,676,92
-1990,1990-91,Engineering,Bachelor's,79751,11269
-1990,1990-91,Engineering,Master's,25450,3670
-1990,1990-91,Engineering,Doctorate,5330,496
-1991,1991-92,All Majors,Bachelor's,1136553,615742
-1991,1991-92,All Majors,Master's,358089,192222
-1991,1991-92,All Majors,Doctorate,109554,42951
-1991,1991-92,Health,Bachelor's,62779,52449
-1991,1991-92,Health,Master's,23671,18877
-1991,1991-92,Health,Doctorate,31479,12117
-1991,1991-92,Education,Bachelor's,107836,85181
-1991,1991-92,Education,Master's,91225,70328
-1991,1991-92,Education,Doctorate,6423,3771
-1991,1991-92,Psychology,Bachelor's,63683,46621
-1991,1991-92,Psychology,Master's,11659,8324
-1991,1991-92,Psychology,Doctorate,3814,2324
-1991,1991-92,Mathematics,Bachelor's,14468,6800
-1991,1991-92,Mathematics,Master's,3558,1407
-1991,1991-92,Mathematics,Doctorate,1048,223
-1991,1991-92,Business,Bachelor's,256298,121035
-1991,1991-92,Business,Master's,84517,29908
-1991,1991-92,Business,Doctorate,1242,289
-1991,1991-92,Computer Science,Bachelor's,24821,7136
-1991,1991-92,Computer Science,Master's,9655,2675
-1991,1991-92,Computer Science,Doctorate,772,103
-1991,1991-92,Engineering,Bachelor's,78036,10950
-1991,1991-92,Engineering,Master's,26373,3976
-1991,1991-92,Engineering,Doctorate,5499,532
-1992,1992-93,All Majors,Bachelor's,1165178,632297
-1992,1992-93,All Majors,Master's,375032,201678
-1992,1992-93,All Majors,Doctorate,112072,44942
-1992,1992-93,Health,Bachelor's,68434,56829
-1992,1992-93,Health,Master's,26190,20941
-1992,1992-93,Health,Doctorate,31089,12643
-1992,1992-93,Education,Bachelor's,107578,84379
-1992,1992-93,Education,Master's,94497,72640
-1992,1992-93,Education,Doctorate,6581,3869
-1992,1992-93,Psychology,Bachelor's,66931,48989
-1992,1992-93,Psychology,Master's,12518,9138
-1992,1992-93,Psychology,Doctorate,4100,2530
-1992,1992-93,Mathematics,Bachelor's,14384,6818
-1992,1992-93,Mathematics,Master's,3644,1493
-1992,1992-93,Mathematics,Doctorate,1138,271
-1992,1992-93,Business,Bachelor's,256473,121105
-1992,1992-93,Business,Master's,89425,31921
-1992,1992-93,Business,Doctorate,1346,377
-1992,1992-93,Computer Science,Bachelor's,24519,6913
-1992,1992-93,Computer Science,Master's,10353,2796
-1992,1992-93,Computer Science,Doctorate,805,116
-1992,1992-93,Engineering,Bachelor's,78619,11405
-1992,1992-93,Engineering,Master's,29103,4382
-1992,1992-93,Engineering,Doctorate,5870,570
-1993,1993-94,All Majors,Bachelor's,1169275,636853
-1993,1993-94,All Majors,Master's,393037,212466
-1993,1993-94,All Majors,Doctorate,112636,45863
-1993,1993-94,Health,Bachelor's,75890,62513
-1993,1993-94,Health,Master's,28442,22629
-1993,1993-94,Health,Doctorate,30959,12971
-1993,1993-94,Education,Bachelor's,107440,83016
-1993,1993-94,Education,Master's,97427,74771
-1993,1993-94,Education,Doctorate,6450,3895
-1993,1993-94,Psychology,Bachelor's,69419,50751
-1993,1993-94,Psychology,Master's,13723,9960
-1993,1993-94,Psychology,Doctorate,4021,2524
-1993,1993-94,Mathematics,Bachelor's,14171,6577
-1993,1993-94,Mathematics,Master's,3682,1445
-1993,1993-94,Mathematics,Doctorate,1125,245
-1993,1993-94,Business,Bachelor's,246265,117319
-1993,1993-94,Business,Master's,93285,34062
-1993,1993-94,Business,Doctorate,1364,384
-1993,1993-94,Computer Science,Bachelor's,24527,6999
-1993,1993-94,Computer Science,Master's,10568,2732
-1993,1993-94,Computer Science,Doctorate,810,125
-1993,1993-94,Engineering,Bachelor's,78580,11713
-1993,1993-94,Engineering,Master's,30102,4708
-1993,1993-94,Engineering,Doctorate,5954,666
-1994,1994-95,All Majors,Bachelor's,1160134,634003
-1994,1994-95,All Majors,Master's,403609,220566
-1994,1994-95,All Majors,Doctorate,114266,46942
-1994,1994-95,Health,Bachelor's,81596,66784
-1994,1994-95,Health,Master's,31770,25052
-1994,1994-95,Health,Doctorate,32124,13661
-1994,1994-95,Education,Bachelor's,105929,80310
-1994,1994-95,Education,Master's,99835,76324
-1994,1994-95,Education,Doctorate,6475,3985
-1994,1994-95,Psychology,Bachelor's,72233,52663
-1994,1994-95,Psychology,Master's,15378,11168
-1994,1994-95,Psychology,Doctorate,4252,2690
-1994,1994-95,Mathematics,Bachelor's,13494,6340
-1994,1994-95,Mathematics,Master's,3820,1531
-1994,1994-95,Mathematics,Doctorate,1181,262
-1994,1994-95,Business,Bachelor's,233895,112232
-1994,1994-95,Business,Master's,93540,34609
-1994,1994-95,Business,Doctorate,1391,380
-1994,1994-95,Computer Science,Bachelor's,24737,7053
-1994,1994-95,Computer Science,Master's,10595,2790
-1994,1994-95,Computer Science,Doctorate,887,161
-1994,1994-95,Engineering,Bachelor's,78483,12326
-1994,1994-95,Engineering,Master's,29949,4921
-1994,1994-95,Engineering,Doctorate,6108,730
-1995,1995-96,All Majors,Bachelor's,1164792,642338
-1995,1995-96,All Majors,Master's,412180,228699
-1995,1995-96,All Majors,Doctorate,115507,48318
-1995,1995-96,Health,Bachelor's,86087,70145
-1995,1995-96,Health,Master's,33920,26903
-1995,1995-96,Health,Doctorate,32678,14183
-1995,1995-96,Education,Bachelor's,105384,79170
-1995,1995-96,Education,Master's,104936,79981
-1995,1995-96,Education,Doctorate,6246,3842
-1995,1995-96,Psychology,Bachelor's,73416,53580
-1995,1995-96,Psychology,Master's,15152,11062
-1995,1995-96,Psychology,Doctorate,4141,2761
-1995,1995-96,Mathematics,Bachelor's,12713,5866
-1995,1995-96,Mathematics,Master's,3651,1473
-1995,1995-96,Mathematics,Doctorate,1158,239
-1995,1995-96,Business,Bachelor's,226623,110078
-1995,1995-96,Business,Master's,93554,35154
-1995,1995-96,Business,Doctorate,1366,394
-1995,1995-96,Computer Science,Bachelor's,24506,6749
-1995,1995-96,Computer Science,Master's,10579,2850
-1995,1995-96,Computer Science,Doctorate,869,126
-1995,1995-96,Engineering,Bachelor's,77997,12635
-1995,1995-96,Engineering,Master's,28843,5003
-1995,1995-96,Engineering,Doctorate,6354,795
-1996,1996-97,All Majors,Bachelor's,1172879,652364
-1996,1996-97,All Majors,Master's,425260,239990
-1996,1996-97,All Majors,Doctorate,118747,50360
-1996,1996-97,Health,Bachelor's,87997,71557
-1996,1996-97,Health,Master's,36162,28626
-1996,1996-97,Health,Doctorate,34971,15352
-1996,1996-97,Education,Bachelor's,105116,78874
-1996,1996-97,Education,Master's,108720,83202
-1996,1996-97,Education,Doctorate,6297,3930
-1996,1996-97,Psychology,Bachelor's,74308,54900
-1996,1996-97,Psychology,Master's,15769,11614
-1996,1996-97,Psychology,Doctorate,4507,3012
-1996,1996-97,Mathematics,Bachelor's,12401,5752
-1996,1996-97,Mathematics,Master's,3504,1449
-1996,1996-97,Mathematics,Doctorate,1134,273
-1996,1996-97,Business,Bachelor's,225934,109911
-1996,1996-97,Business,Master's,97204,37871
-1996,1996-97,Business,Doctorate,1336,389
-1996,1996-97,Computer Science,Bachelor's,25422,6895
-1996,1996-97,Computer Science,Master's,10513,2987
-1996,1996-97,Computer Science,Doctorate,857,136
-1996,1996-97,Engineering,Bachelor's,75659,12665
-1996,1996-97,Engineering,Master's,27016,4969
-1996,1996-97,Engineering,Doctorate,6166,758
-1997,1997-98,All Majors,Bachelor's,1184406,664450
-1997,1997-98,All Majors,Master's,436037,247319
-1997,1997-98,All Majors,Doctorate,118735,51503
-1997,1997-98,Health,Bachelor's,86843,71143
-1997,1997-98,Health,Master's,39567,30923
-1997,1997-98,Health,Doctorate,35369,15999
-1997,1997-98,Education,Bachelor's,105833,79548
-1997,1997-98,Education,Master's,113374,86560
-1997,1997-98,Education,Doctorate,6261,3927
-1997,1997-98,Psychology,Bachelor's,74107,55131
-1997,1997-98,Psychology,Master's,15142,11164
-1997,1997-98,Psychology,Doctorate,4541,3071
-1997,1997-98,Mathematics,Bachelor's,11795,5548
-1997,1997-98,Mathematics,Master's,3409,1424
-1997,1997-98,Mathematics,Doctorate,1215,312
-1997,1997-98,Business,Bachelor's,232079,112700
-1997,1997-98,Business,Master's,101652,39295
-1997,1997-98,Business,Doctorate,1290,405
-1997,1997-98,Computer Science,Bachelor's,27829,7457
-1997,1997-98,Computer Science,Master's,11765,3422
-1997,1997-98,Computer Science,Doctorate,858,140
-1997,1997-98,Engineering,Bachelor's,74557,12677
-1997,1997-98,Engineering,Master's,27244,5444
-1997,1997-98,Engineering,Doctorate,5966,736
-1998,1998-99,All Majors,Bachelor's,1202239,682278
-1998,1998-99,All Majors,Master's,446038,255808
-1998,1998-99,All Majors,Doctorate,116700,51360
-1998,1998-99,Health,Bachelor's,84989,69798
-1998,1998-99,Health,Master's,40628,31476
-1998,1998-99,Health,Doctorate,35939,16266
-1998,1998-99,Education,Bachelor's,107372,81051
-1998,1998-99,Education,Master's,118226,90149
-1998,1998-99,Education,Doctorate,6471,4174
-1998,1998-99,Psychology,Bachelor's,73747,55371
-1998,1998-99,Psychology,Master's,15560,11601
-1998,1998-99,Psychology,Doctorate,4678,3150
-1998,1998-99,Mathematics,Bachelor's,12011,5805
-1998,1998-99,Mathematics,Master's,3304,1392
-1998,1998-99,Mathematics,Doctorate,1107,295
-1998,1998-99,Business,Bachelor's,239924,118183
-1998,1998-99,Business,Master's,106830,42559
-1998,1998-99,Business,Doctorate,1216,368
-1998,1998-99,Computer Science,Bachelor's,30552,8263
-1998,1998-99,Computer Science,Master's,12843,3977
-1998,1998-99,Computer Science,Doctorate,806,150
-1998,1998-99,Engineering,Bachelor's,72796,12937
-1998,1998-99,Engineering,Master's,26689,5341
-1998,1998-99,Engineering,Doctorate,5413,770
-1999,1999-00,All Majors,Bachelor's,1237875,707508
-1999,1999-00,All Majors,Master's,463185,267056
-1999,1999-00,All Majors,Doctorate,118736,53806
-1999,1999-00,Health,Bachelor's,80863,67521
-1999,1999-00,Health,Master's,42593,33093
-1999,1999-00,Health,Doctorate,37829,17845
-1999,1999-00,Education,Bachelor's,108034,81931
-1999,1999-00,Education,Master's,123045,93964
-1999,1999-00,Education,Doctorate,6409,4114
-1999,1999-00,Psychology,Bachelor's,74194,56743
-1999,1999-00,Psychology,Master's,15740,11919
-1999,1999-00,Psychology,Doctorate,4731,3202
-1999,1999-00,Mathematics,Bachelor's,11418,5463
-1999,1999-00,Mathematics,Master's,3208,1459
-1999,1999-00,Mathematics,Doctorate,1075,272
-1999,1999-00,Business,Bachelor's,256070,127549
-1999,1999-00,Business,Master's,111532,44454
-1999,1999-00,Business,Doctorate,1194,382
-1999,1999-00,Computer Science,Bachelor's,37788,10603
-1999,1999-00,Computer Science,Master's,14990,5012
-1999,1999-00,Computer Science,Doctorate,779,131
-1999,1999-00,Engineering,Bachelor's,73323,13655
-1999,1999-00,Engineering,Master's,26648,5601
-1999,1999-00,Engineering,Doctorate,5367,828
-2000,2000-01,All Majors,Bachelor's,1244171,712331
-2000,2000-01,All Majors,Master's,473502,275732
-2000,2000-01,All Majors,Doctorate,119585,55414
-2000,2000-01,Health,Bachelor's,75933,63419
-2000,2000-01,Health,Master's,43623,33912
-2000,2000-01,Health,Doctorate,39019,18759
-2000,2000-01,Education,Bachelor's,105458,80878
-2000,2000-01,Education,Master's,127829,97832
-2000,2000-01,Education,Doctorate,6284,4047
-2000,2000-01,Psychology,Bachelor's,73645,57060
-2000,2000-01,Psychology,Master's,16539,12647
-2000,2000-01,Psychology,Doctorate,5091,3493
-2000,2000-01,Mathematics,Bachelor's,11171,5380
-2000,2000-01,Mathematics,Master's,3209,1352
-2000,2000-01,Mathematics,Doctorate,997,282
-2000,2000-01,Business,Bachelor's,263515,131240
-2000,2000-01,Business,Master's,115602,47131
-2000,2000-01,Business,Doctorate,1180,397
-2000,2000-01,Computer Science,Bachelor's,44142,12219
-2000,2000-01,Computer Science,Master's,16911,5716
-2000,2000-01,Computer Science,Doctorate,768,136
-2000,2000-01,Engineering,Bachelor's,72869,13380
-2000,2000-01,Engineering,Master's,27187,5846
-2000,2000-01,Engineering,Doctorate,5547,917
-2001,2001-02,All Majors,Bachelor's,1291900,742084
-2001,2001-02,All Majors,Master's,487313,284709
-2001,2001-02,All Majors,Doctorate,119663,56932
-2001,2001-02,Health,Bachelor's,72887,62018
-2001,2001-02,Health,Master's,43560,33972
-2001,2001-02,Health,Doctorate,39435,19675
-2001,2001-02,Education,Bachelor's,106295,82246
-2001,2001-02,Education,Master's,135189,103282
-2001,2001-02,Education,Doctorate,6549,4338
-2001,2001-02,Psychology,Bachelor's,76775,59491
-2001,2001-02,Psychology,Master's,16357,12543
-2001,2001-02,Psychology,Doctorate,4759,3256
-2001,2001-02,Mathematics,Bachelor's,11950,5617
-2001,2001-02,Mathematics,Master's,3350,1437
-2001,2001-02,Mathematics,Doctorate,923,265
-2001,2001-02,Business,Bachelor's,278217,139874
-2001,2001-02,Business,Master's,119725,49262
-2001,2001-02,Business,Doctorate,1156,410
-2001,2001-02,Computer Science,Bachelor's,50365,13903
-2001,2001-02,Computer Science,Master's,17173,5726
-2001,2001-02,Computer Science,Doctorate,752,171
-2001,2001-02,Engineering,Bachelor's,74588,14171
-2001,2001-02,Engineering,Master's,26987,5775
-2001,2001-02,Engineering,Doctorate,5181,896
-2002,2002-03,All Majors,Bachelor's,1348811,775553
-2002,2002-03,All Majors,Master's,518699,303527
-2002,2002-03,All Majors,Doctorate,121579,58849
-2002,2002-03,Health,Bachelor's,71261,61165
-2002,2002-03,Health,Master's,42748,33468
-2002,2002-03,Health,Doctorate,39799,20306
-2002,2002-03,Education,Bachelor's,105845,83241
-2002,2002-03,Education,Master's,147883,113850
-2002,2002-03,Education,Doctorate,6832,4518
-2002,2002-03,Psychology,Bachelor's,78650,61136
-2002,2002-03,Psychology,Master's,17161,13322
-2002,2002-03,Psychology,Doctorate,4835,3352
-2002,2002-03,Mathematics,Bachelor's,12505,5721
-2002,2002-03,Mathematics,Master's,3620,1624
-2002,2002-03,Mathematics,Doctorate,1007,273
-2002,2002-03,Business,Bachelor's,293391,148316
-2002,2002-03,Business,Master's,127685,52446
-2002,2002-03,Business,Doctorate,1252,432
-2002,2002-03,Computer Science,Bachelor's,57433,15483
-2002,2002-03,Computer Science,Master's,19509,6242
-2002,2002-03,Computer Science,Doctorate,816,168
-2002,2002-03,Engineering,Bachelor's,77231,14410
-2002,2002-03,Engineering,Master's,30583,6486
-2002,2002-03,Engineering,Doctorate,5252,899
-2003,2003-04,All Majors,Bachelor's,1399542,804117
-2003,2003-04,All Majors,Master's,564272,331216
-2003,2003-04,All Majors,Doctorate,126087,62106
-2003,2003-04,Health,Bachelor's,73934,63917
-2003,2003-04,Health,Master's,44939,35269
-2003,2003-04,Health,Doctorate,41861,22274
-2003,2003-04,Education,Bachelor's,106278,83476
-2003,2003-04,Education,Master's,162345,124502
-2003,2003-04,Education,Doctorate,7088,4685
-2003,2003-04,Psychology,Bachelor's,82098,63905
-2003,2003-04,Psychology,Master's,17898,14109
-2003,2003-04,Psychology,Doctorate,4827,3331
-2003,2003-04,Mathematics,Bachelor's,13327,6124
-2003,2003-04,Mathematics,Master's,4191,1889
-2003,2003-04,Mathematics,Doctorate,1060,298
-2003,2003-04,Business,Bachelor's,307149,154636
-2003,2003-04,Business,Master's,139347,58489
-2003,2003-04,Business,Doctorate,1481,521
-2003,2003-04,Computer Science,Bachelor's,59488,14903
-2003,2003-04,Computer Science,Master's,20143,6275
-2003,2003-04,Computer Science,Doctorate,909,200
-2003,2003-04,Engineering,Bachelor's,78079,14678
-2003,2003-04,Engineering,Master's,35053,7492
-2003,2003-04,Engineering,Doctorate,5859,1038
-2004,2004-05,All Majors,Bachelor's,1439264,826264
-2004,2004-05,All Majors,Master's,580151,342996
-2004,2004-05,All Majors,Doctorate,134387,67130
-2004,2004-05,Health,Bachelor's,80685,69827
-2004,2004-05,Health,Master's,46703,36887
-2004,2004-05,Health,Doctorate,44201,24504
-2004,2004-05,Education,Bachelor's,105451,82938
-2004,2004-05,Education,Master's,167490,128627
-2004,2004-05,Education,Doctorate,7681,5124
-2004,2004-05,Psychology,Bachelor's,85614,66614
-2004,2004-05,Psychology,Master's,18830,14930
-2004,2004-05,Psychology,Doctorate,5106,3640
-2004,2004-05,Mathematics,Bachelor's,14351,6414
-2004,2004-05,Mathematics,Master's,4477,1952
-2004,2004-05,Mathematics,Doctorate,1176,335
-2004,2004-05,Business,Bachelor's,311574,155634
-2004,2004-05,Business,Master's,142617,60466
-2004,2004-05,Business,Doctorate,1498,597
-2004,2004-05,Computer Science,Bachelor's,54111,11986
-2004,2004-05,Computer Science,Master's,18416,5280
-2004,2004-05,Computer Science,Doctorate,1119,214
-2004,2004-05,Engineering,Bachelor's,79544,14511
-2004,2004-05,Engineering,Master's,34988,7939
-2004,2004-05,Engineering,Doctorate,6467,1204
-2005,2005-06,All Majors,Bachelor's,1485242,854642
-2005,2005-06,All Majors,Master's,599731,358075
-2005,2005-06,All Majors,Doctorate,138056,69144
-2005,2005-06,Health,Bachelor's,91973,79059
-2005,2005-06,Health,Master's,51380,40750
-2005,2005-06,Health,Doctorate,45677,26037
-2005,2005-06,Education,Bachelor's,107238,84790
-2005,2005-06,Education,Master's,174620,133920
-2005,2005-06,Education,Doctorate,7584,4920
-2005,2005-06,Psychology,Bachelor's,88134,68269
-2005,2005-06,Psychology,Master's,19770,15691
-2005,2005-06,Psychology,Doctorate,4921,3574
-2005,2005-06,Mathematics,Bachelor's,14770,6655
-2005,2005-06,Mathematics,Master's,4730,2018
-2005,2005-06,Mathematics,Doctorate,1293,382
-2005,2005-06,Business,Bachelor's,318042,158359
-2005,2005-06,Business,Master's,146406,62856
-2005,2005-06,Business,Doctorate,1711,662
-2005,2005-06,Computer Science,Bachelor's,47480,9775
-2005,2005-06,Computer Science,Master's,17055,4585
-2005,2005-06,Computer Science,Doctorate,1416,307
-2005,2005-06,Engineering,Bachelor's,81406,14540
-2005,2005-06,Engineering,Master's,33389,7821
-2005,2005-06,Engineering,Doctorate,7318,1470
-2006,2006-07,All Majors,Bachelor's,1524092,874522
-2006,2006-07,All Majors,Master's,610597,368408
-2006,2006-07,All Majors,Doctorate,144690,73382
-2006,2006-07,Health,Bachelor's,101810,87485
-2006,2006-07,Health,Master's,54531,43895
-2006,2006-07,Health,Doctorate,48943,28421
-2006,2006-07,Education,Bachelor's,105641,83125
-2006,2006-07,Education,Master's,176572,136408
-2006,2006-07,Education,Doctorate,8261,5580
-2006,2006-07,Psychology,Bachelor's,90039,69696
-2006,2006-07,Psychology,Master's,21037,16772
-2006,2006-07,Psychology,Doctorate,5153,3771
-2006,2006-07,Mathematics,Bachelor's,14954,6594
-2006,2006-07,Mathematics,Master's,4884,2025
-2006,2006-07,Mathematics,Doctorate,1351,402
-2006,2006-07,Business,Bachelor's,327531,161181
-2006,2006-07,Business,Master's,150211,66096
-2006,2006-07,Business,Doctorate,2029,841
-2006,2006-07,Computer Science,Bachelor's,42170,7828
-2006,2006-07,Computer Science,Master's,16232,4247
-2006,2006-07,Computer Science,Doctorate,1595,328
-2006,2006-07,Engineering,Bachelor's,81854,13773
-2006,2006-07,Engineering,Master's,31989,7243
-2006,2006-07,Engineering,Doctorate,7928,1643
-2007,2007-08,All Majors,Bachelor's,1563069,895141
-2007,2007-08,All Majors,Master's,630666,380497
-2007,2007-08,All Majors,Doctorate,149378,75925
-2007,2007-08,Health,Bachelor's,111478,95192
-2007,2007-08,Health,Master's,58120,47110
-2007,2007-08,Health,Doctorate,51675,30059
-2007,2007-08,Education,Bachelor's,102582,80754
-2007,2007-08,Education,Master's,175880,135825
-2007,2007-08,Education,Doctorate,8491,5718
-2007,2007-08,Psychology,Bachelor's,92587,71385
-2007,2007-08,Psychology,Master's,21431,17075
-2007,2007-08,Psychology,Doctorate,5296,3856
-2007,2007-08,Mathematics,Bachelor's,15192,6702
-2007,2007-08,Mathematics,Master's,4980,2120
-2007,2007-08,Mathematics,Doctorate,1360,422
-2007,2007-08,Business,Bachelor's,335254,164276
-2007,2007-08,Business,Master's,155637,69379
-2007,2007-08,Business,Doctorate,2084,834
-2007,2007-08,Computer Science,Bachelor's,38476,6782
-2007,2007-08,Computer Science,Master's,17087,4574
-2007,2007-08,Computer Science,Doctorate,1698,375
-2007,2007-08,Engineering,Bachelor's,83608,14068
-2007,2007-08,Engineering,Master's,34430,7969
-2007,2007-08,Engineering,Doctorate,7977,1714
-2008,2008-09,All Majors,Bachelor's,1601368,915986
-2008,2008-09,All Majors,Master's,662079,398541
-2008,2008-09,All Majors,Doctorate,154425,78786
-2008,2008-09,Health,Bachelor's,120488,102696
-2008,2008-09,Health,Master's,62620,50751
-2008,2008-09,Health,Doctorate,54709,32064
-2008,2008-09,Education,Bachelor's,101708,80549
-2008,2008-09,Education,Master's,178564,138240
-2008,2008-09,Education,Doctorate,9028,6072
-2008,2008-09,Psychology,Bachelor's,94271,72783
-2008,2008-09,Psychology,Master's,23415,18626
-2008,2008-09,Psychology,Doctorate,5477,3999
-2008,2008-09,Mathematics,Bachelor's,15496,6703
-2008,2008-09,Mathematics,Master's,5211,2147
-2008,2008-09,Mathematics,Doctorate,1535,476
-2008,2008-09,Business,Bachelor's,347985,170123
-2008,2008-09,Business,Master's,168375,76394
-2008,2008-09,Business,Doctorate,2123,821
-2008,2008-09,Computer Science,Bachelor's,37994,6779
-2008,2008-09,Computer Science,Master's,17907,4844
-2008,2008-09,Computer Science,Doctorate,1580,354
-2008,2008-09,Engineering,Bachelor's,84414,13903
-2008,2008-09,Engineering,Master's,38001,8549
-2008,2008-09,Engineering,Doctorate,7801,1680
-2009,2009-10,All Majors,Bachelor's,1650014,943381
-2009,2009-10,All Majors,Master's,693025,417828
-2009,2009-10,All Majors,Doctorate,158558,81953
-2009,2009-10,Health,Bachelor's,129634,110328
-2009,2009-10,Health,Master's,69084,56213
-2009,2009-10,Health,Doctorate,57746,33800
-2009,2009-10,Education,Bachelor's,101265,80539
-2009,2009-10,Education,Master's,182139,140843
-2009,2009-10,Education,Doctorate,9233,6210
-2009,2009-10,Psychology,Bachelor's,97216,74941
-2009,2009-10,Psychology,Master's,23752,18955
-2009,2009-10,Psychology,Doctorate,5540,4062
-2009,2009-10,Mathematics,Bachelor's,16030,6943
-2009,2009-10,Mathematics,Master's,5634,2258
-2009,2009-10,Mathematics,Doctorate,1592,476
-2009,2009-10,Business,Bachelor's,358293,174992
-2009,2009-10,Business,Master's,177684,80975
-2009,2009-10,Business,Doctorate,2245,910
-2009,2009-10,Computer Science,Bachelor's,39589,7179
-2009,2009-10,Computer Science,Master's,17953,4936
-2009,2009-10,Computer Science,Doctorate,1599,349
-2009,2009-10,Engineering,Bachelor's,88729,14896
-2009,2009-10,Engineering,Master's,39346,8825
-2009,2009-10,Engineering,Doctorate,7771,1787
+year,academic_year,field,level,total,women,source
+1970,1970-71,All Majors,Bachelor's,839730,364136,"NCES Digest 2011, via the 2013 project data"
+1970,1970-71,All Majors,Master's,235564,92481,"NCES Digest 2011, via the 2013 project data"
+1970,1970-71,All Majors,Doctorate,64998,6861,"NCES Digest 2011, via the 2013 project data"
+1970,1970-71,Health,Bachelor's,25226,19438,NCES Digest 2022 table 325.60
+1970,1970-71,Health,Master's,5691,3181,NCES Digest 2022 table 325.60
+1970,1970-71,Health,Doctorate,14704,1026,NCES Digest 2022 table 325.60
+1970,1970-71,Education,Bachelor's,176307,131411,NCES Digest 2023 table 325.40
+1970,1970-71,Education,Master's,87666,49301,NCES Digest 2023 table 325.40
+1970,1970-71,Education,Doctorate,6041,1270,NCES Digest 2023 table 325.40
+1970,1970-71,Psychology,Bachelor's,38187,16960,NCES Digest 2022 table 325.80
+1970,1970-71,Psychology,Master's,5717,2322,NCES Digest 2022 table 325.80
+1970,1970-71,Psychology,Doctorate,2144,515,NCES Digest 2022 table 325.80
+1970,1970-71,Mathematics,Bachelor's,24801,9432,NCES Digest 2022 table 325.65
+1970,1970-71,Mathematics,Master's,5191,1518,NCES Digest 2022 table 325.65
+1970,1970-71,Mathematics,Doctorate,1199,93,NCES Digest 2022 table 325.65
+1970,1970-71,Business,Bachelor's,114729,10454,NCES Digest 2022 table 325.25
+1970,1970-71,Business,Master's,25977,1010,NCES Digest 2022 table 325.25
+1970,1970-71,Business,Doctorate,757,21,NCES Digest 2022 table 325.25
+1970,1970-71,Computer Science,Bachelor's,2388,324,NCES Digest 2023 table 325.35
+1970,1970-71,Computer Science,Master's,1588,164,NCES Digest 2023 table 325.35
+1970,1970-71,Computer Science,Doctorate,128,3,NCES Digest 2023 table 325.35
+1970,1970-71,Engineering,Bachelor's,50182,407,NCES Digest 2022 table 325.45
+1970,1970-71,Engineering,Master's,16947,213,NCES Digest 2022 table 325.45
+1970,1970-71,Engineering,Doctorate,3688,25,NCES Digest 2022 table 325.45
+1971,1971-72,All Majors,Bachelor's,887273,386683,"NCES Digest 2011, via the 2013 project data"
+1971,1971-72,All Majors,Master's,257201,102191,"NCES Digest 2011, via the 2013 project data"
+1971,1971-72,All Majors,Doctorate,71206,7853,"NCES Digest 2011, via the 2013 project data"
+1971,1971-72,Health,Bachelor's,28536,21595,NCES Digest 2022 table 325.60
+1971,1971-72,Health,Master's,7146,4068,NCES Digest 2022 table 325.60
+1971,1971-72,Health,Doctorate,15266,1048,NCES Digest 2022 table 325.60
+1971,1971-72,Education,Bachelor's,190880,141536,NCES Digest 2023 table 325.40
+1971,1971-72,Education,Master's,96668,55527,NCES Digest 2023 table 325.40
+1971,1971-72,Education,Doctorate,6648,1544,NCES Digest 2023 table 325.40
+1971,1971-72,Psychology,Bachelor's,43433,20081,NCES Digest 2022 table 325.80
+1971,1971-72,Psychology,Master's,6764,2830,NCES Digest 2022 table 325.80
+1971,1971-72,Psychology,Doctorate,2277,583,NCES Digest 2022 table 325.80
+1971,1971-72,Mathematics,Bachelor's,23713,9259,NCES Digest 2022 table 325.65
+1971,1971-72,Mathematics,Master's,5198,1543,NCES Digest 2022 table 325.65
+1971,1971-72,Mathematics,Doctorate,1128,89,NCES Digest 2022 table 325.65
+1971,1971-72,Business,Bachelor's,121266,11578,NCES Digest 2022 table 325.25
+1971,1971-72,Business,Master's,30028,1183,NCES Digest 2022 table 325.25
+1971,1971-72,Business,Doctorate,859,19,NCES Digest 2022 table 325.25
+1971,1971-72,Computer Science,Bachelor's,3402,461,NCES Digest 2023 table 325.35
+1971,1971-72,Computer Science,Master's,1977,225,NCES Digest 2023 table 325.35
+1971,1971-72,Computer Science,Doctorate,167,12,NCES Digest 2023 table 325.35
+1971,1971-72,Engineering,Bachelor's,51258,532,NCES Digest 2022 table 325.45
+1971,1971-72,Engineering,Master's,17299,290,NCES Digest 2022 table 325.45
+1971,1971-72,Engineering,Doctorate,3708,23,NCES Digest 2022 table 325.45
+1972,1972-73,All Majors,Bachelor's,922362,404171,"NCES Digest 2011, via the 2013 project data"
+1972,1972-73,All Majors,Master's,268654,109085,"NCES Digest 2011, via the 2013 project data"
+1972,1972-73,All Majors,Doctorate,79512,9553,"NCES Digest 2011, via the 2013 project data"
+1972,1972-73,Health,Bachelor's,33565,25810,NCES Digest 2022 table 325.60
+1972,1972-73,Health,Master's,8298,4793,NCES Digest 2022 table 325.60
+1972,1972-73,Health,Doctorate,16888,1209,NCES Digest 2022 table 325.60
+1972,1972-73,Education,Bachelor's,193984,142684,NCES Digest 2023 table 325.40
+1972,1972-73,Education,Master's,103777,60479,NCES Digest 2023 table 325.40
+1972,1972-73,Education,Doctorate,6857,1666,NCES Digest 2023 table 325.40
+1972,1972-73,Psychology,Bachelor's,47940,22823,NCES Digest 2022 table 325.80
+1972,1972-73,Psychology,Master's,7619,3294,NCES Digest 2022 table 325.80
+1972,1972-73,Psychology,Doctorate,2550,753,NCES Digest 2022 table 325.80
+1972,1972-73,Mathematics,Bachelor's,23067,9271,NCES Digest 2022 table 325.65
+1972,1972-73,Mathematics,Master's,5028,1503,NCES Digest 2022 table 325.65
+1972,1972-73,Mathematics,Doctorate,1068,102,NCES Digest 2022 table 325.65
+1972,1972-73,Business,Bachelor's,126144,13361,NCES Digest 2022 table 325.25
+1972,1972-73,Business,Master's,30638,1510,NCES Digest 2022 table 325.25
+1972,1972-73,Business,Doctorate,902,52,NCES Digest 2022 table 325.25
+1972,1972-73,Computer Science,Bachelor's,4304,640,NCES Digest 2023 table 325.35
+1972,1972-73,Computer Science,Master's,2113,225,NCES Digest 2023 table 325.35
+1972,1972-73,Computer Science,Doctorate,196,15,NCES Digest 2023 table 325.35
+1972,1972-73,Engineering,Bachelor's,51384,618,NCES Digest 2022 table 325.45
+1972,1972-73,Engineering,Master's,16988,294,NCES Digest 2022 table 325.45
+1972,1972-73,Engineering,Doctorate,3513,54,NCES Digest 2022 table 325.45
+1973,1973-74,All Majors,Bachelor's,945776,418463,"NCES Digest 2011, via the 2013 project data"
+1973,1973-74,All Majors,Master's,282074,119468,"NCES Digest 2011, via the 2013 project data"
+1973,1973-74,All Majors,Doctorate,82591,11460,"NCES Digest 2011, via the 2013 project data"
+1973,1973-74,Health,Bachelor's,41363,32039,NCES Digest 2022 table 325.60
+1973,1973-74,Health,Master's,9532,5779,NCES Digest 2022 table 325.60
+1973,1973-74,Health,Doctorate,18665,1650,NCES Digest 2022 table 325.60
+1973,1973-74,Education,Bachelor's,184907,135910,NCES Digest 2023 table 325.40
+1973,1973-74,Education,Master's,110402,66290,NCES Digest 2023 table 325.40
+1973,1973-74,Education,Doctorate,6757,1783,NCES Digest 2023 table 325.40
+1973,1973-74,Psychology,Bachelor's,52139,26271,NCES Digest 2022 table 325.80
+1973,1973-74,Psychology,Master's,8796,3813,NCES Digest 2022 table 325.80
+1973,1973-74,Psychology,Doctorate,2872,885,NCES Digest 2022 table 325.80
+1973,1973-74,Mathematics,Bachelor's,21635,8844,NCES Digest 2022 table 325.65
+1973,1973-74,Mathematics,Master's,4834,1497,NCES Digest 2022 table 325.65
+1973,1973-74,Mathematics,Doctorate,1031,100,NCES Digest 2022 table 325.65
+1973,1973-74,Business,Bachelor's,131640,16911,NCES Digest 2022 table 325.25
+1973,1973-74,Business,Master's,32172,2128,NCES Digest 2022 table 325.25
+1973,1973-74,Business,Doctorate,919,49,NCES Digest 2022 table 325.25
+1973,1973-74,Computer Science,Bachelor's,4756,780,NCES Digest 2023 table 325.35
+1973,1973-74,Computer Science,Master's,2276,293,NCES Digest 2023 table 325.35
+1973,1973-74,Computer Science,Doctorate,198,9,NCES Digest 2023 table 325.35
+1973,1973-74,Engineering,Bachelor's,50412,801,NCES Digest 2022 table 325.45
+1973,1973-74,Engineering,Master's,15851,381,NCES Digest 2022 table 325.45
+1973,1973-74,Engineering,Doctorate,3374,56,NCES Digest 2022 table 325.45
+1974,1974-75,All Majors,Bachelor's,922933,418092,"NCES Digest 2011, via the 2013 project data"
+1974,1974-75,All Majors,Master's,297545,131227,"NCES Digest 2011, via the 2013 project data"
+1974,1974-75,All Majors,Doctorate,84904,13879,"NCES Digest 2011, via the 2013 project data"
+1974,1974-75,Health,Bachelor's,49062,38154,NCES Digest 2022 table 325.60
+1974,1974-75,Health,Master's,10619,6592,NCES Digest 2022 table 325.60
+1974,1974-75,Health,Doctorate,20740,2152,NCES Digest 2022 table 325.60
+1974,1974-75,Education,Bachelor's,166758,122295,NCES Digest 2023 table 325.40
+1974,1974-75,Education,Master's,117841,73411,NCES Digest 2023 table 325.40
+1974,1974-75,Education,Doctorate,6975,2119,NCES Digest 2023 table 325.40
+1974,1974-75,Psychology,Bachelor's,51245,26961,NCES Digest 2022 table 325.80
+1974,1974-75,Psychology,Master's,9394,4359,NCES Digest 2022 table 325.80
+1974,1974-75,Psychology,Doctorate,2913,934,NCES Digest 2022 table 325.80
+1974,1974-75,Mathematics,Bachelor's,18181,7595,NCES Digest 2022 table 325.65
+1974,1974-75,Mathematics,Master's,4327,1422,NCES Digest 2022 table 325.65
+1974,1974-75,Mathematics,Doctorate,975,110,NCES Digest 2022 table 325.65
+1974,1974-75,Business,Bachelor's,132731,21587,NCES Digest 2022 table 325.25
+1974,1974-75,Business,Master's,35758,3026,NCES Digest 2022 table 325.25
+1974,1974-75,Business,Doctorate,936,39,NCES Digest 2022 table 325.25
+1974,1974-75,Computer Science,Bachelor's,5033,953,NCES Digest 2023 table 325.35
+1974,1974-75,Computer Science,Master's,2299,338,NCES Digest 2023 table 325.35
+1974,1974-75,Computer Science,Doctorate,213,14,NCES Digest 2023 table 325.35
+1974,1974-75,Engineering,Bachelor's,47131,1026,NCES Digest 2022 table 325.45
+1974,1974-75,Engineering,Master's,15837,411,NCES Digest 2022 table 325.45
+1974,1974-75,Engineering,Doctorate,3181,68,NCES Digest 2022 table 325.45
+1975,1975-76,All Majors,Bachelor's,925746,420821,"NCES Digest 2011, via the 2013 project data"
+1975,1975-76,All Majors,Master's,317477,144958,"NCES Digest 2011, via the 2013 project data"
+1975,1975-76,All Majors,Doctorate,91007,17119,"NCES Digest 2011, via the 2013 project data"
+1975,1975-76,Health,Bachelor's,53965,42505,NCES Digest 2022 table 325.60
+1975,1975-76,Health,Master's,12481,8327,NCES Digest 2022 table 325.60
+1975,1975-76,Health,Doctorate,23697,3010,NCES Digest 2022 table 325.60
+1975,1975-76,Education,Bachelor's,154437,112433,NCES Digest 2023 table 325.40
+1975,1975-76,Education,Master's,126061,81230,NCES Digest 2023 table 325.40
+1975,1975-76,Education,Doctorate,7202,2376,NCES Digest 2023 table 325.40
+1975,1975-76,Psychology,Bachelor's,50278,27380,NCES Digest 2022 table 325.80
+1975,1975-76,Psychology,Master's,10167,5031,NCES Digest 2022 table 325.80
+1975,1975-76,Psychology,Doctorate,3157,1042,NCES Digest 2022 table 325.80
+1975,1975-76,Mathematics,Bachelor's,15984,6509,NCES Digest 2022 table 325.65
+1975,1975-76,Mathematics,Master's,3857,1310,NCES Digest 2022 table 325.65
+1975,1975-76,Mathematics,Doctorate,856,94,NCES Digest 2022 table 325.65
+1975,1975-76,Business,Bachelor's,142034,28080,NCES Digest 2022 table 325.25
+1975,1975-76,Business,Master's,42054,4909,NCES Digest 2022 table 325.25
+1975,1975-76,Business,Doctorate,900,49,NCES Digest 2022 table 325.25
+1975,1975-76,Computer Science,Bachelor's,5652,1118,NCES Digest 2023 table 325.35
+1975,1975-76,Computer Science,Master's,2603,377,NCES Digest 2023 table 325.35
+1975,1975-76,Computer Science,Doctorate,244,23,NCES Digest 2023 table 325.35
+1975,1975-76,Engineering,Bachelor's,46676,1492,NCES Digest 2022 table 325.45
+1975,1975-76,Engineering,Master's,16800,626,NCES Digest 2022 table 325.45
+1975,1975-76,Engineering,Doctorate,2874,69,NCES Digest 2022 table 325.45
+1976,1976-77,All Majors,Bachelor's,919549,424004,"NCES Digest 2011, via the 2013 project data"
+1976,1976-77,All Majors,Master's,323025,149935,"NCES Digest 2011, via the 2013 project data"
+1976,1976-77,All Majors,Doctorate,91730,19521,"NCES Digest 2011, via the 2013 project data"
+1976,1976-77,Health,Bachelor's,57343,45385,NCES Digest 2022 table 325.60
+1976,1976-77,Health,Master's,12898,8775,NCES Digest 2022 table 325.60
+1976,1976-77,Health,Doctorate,23370,3587,NCES Digest 2022 table 325.60
+1976,1976-77,Education,Bachelor's,143234,103367,NCES Digest 2023 table 325.40
+1976,1976-77,Education,Master's,124267,81959,NCES Digest 2023 table 325.40
+1976,1976-77,Education,Doctorate,7338,2506,NCES Digest 2023 table 325.40
+1976,1976-77,Psychology,Bachelor's,47861,27234,NCES Digest 2022 table 325.80
+1976,1976-77,Psychology,Master's,10859,5566,NCES Digest 2022 table 325.80
+1976,1976-77,Psychology,Doctorate,3386,1259,NCES Digest 2022 table 325.80
+1976,1976-77,Mathematics,Bachelor's,14196,5893,NCES Digest 2022 table 325.65
+1976,1976-77,Mathematics,Master's,3695,1299,NCES Digest 2022 table 325.65
+1976,1976-77,Mathematics,Doctorate,823,109,NCES Digest 2022 table 325.65
+1976,1976-77,Business,Bachelor's,150765,35412,NCES Digest 2022 table 325.25
+1976,1976-77,Business,Master's,46006,6606,NCES Digest 2022 table 325.25
+1976,1976-77,Business,Doctorate,827,52,NCES Digest 2022 table 325.25
+1976,1976-77,Computer Science,Bachelor's,6407,1531,NCES Digest 2023 table 325.35
+1976,1976-77,Computer Science,Master's,2798,466,NCES Digest 2023 table 325.35
+1976,1976-77,Computer Science,Doctorate,216,19,NCES Digest 2023 table 325.35
+1976,1976-77,Engineering,Bachelor's,49482,2244,NCES Digest 2022 table 325.45
+1976,1976-77,Engineering,Master's,16659,768,NCES Digest 2022 table 325.45
+1976,1976-77,Engineering,Doctorate,2622,75,NCES Digest 2022 table 325.45
+1977,1977-78,All Majors,Bachelor's,921204,433857,"NCES Digest 2011, via the 2013 project data"
+1977,1977-78,All Majors,Master's,317987,151130,"NCES Digest 2011, via the 2013 project data"
+1977,1977-78,All Majors,Doctorate,92345,22062,"NCES Digest 2011, via the 2013 project data"
+1977,1977-78,Health,Bachelor's,59445,47845,NCES Digest 2022 table 325.60
+1977,1977-78,Health,Master's,14229,10044,NCES Digest 2022 table 325.60
+1977,1977-78,Health,Doctorate,24860,4493,NCES Digest 2022 table 325.60
+1977,1977-78,Education,Bachelor's,135821,98411,NCES Digest 2023 table 325.40
+1977,1977-78,Education,Master's,116916,79254,NCES Digest 2023 table 325.40
+1977,1977-78,Education,Doctorate,7018,2737,NCES Digest 2023 table 325.40
+1977,1977-78,Psychology,Bachelor's,44879,26457,NCES Digest 2022 table 325.80
+1977,1977-78,Psychology,Master's,10282,5612,NCES Digest 2022 table 325.80
+1977,1977-78,Psychology,Doctorate,3164,1190,NCES Digest 2022 table 325.80
+1977,1977-78,Mathematics,Bachelor's,12569,5171,NCES Digest 2022 table 325.65
+1977,1977-78,Mathematics,Master's,3373,1145,NCES Digest 2022 table 325.65
+1977,1977-78,Mathematics,Doctorate,805,124,NCES Digest 2022 table 325.65
+1977,1977-78,Business,Bachelor's,159691,43520,NCES Digest 2022 table 325.25
+1977,1977-78,Business,Master's,47837,8094,NCES Digest 2022 table 325.25
+1977,1977-78,Business,Doctorate,823,70,NCES Digest 2022 table 325.25
+1977,1977-78,Computer Science,Bachelor's,7201,1852,NCES Digest 2023 table 325.35
+1977,1977-78,Computer Science,Master's,3038,567,NCES Digest 2023 table 325.35
+1977,1977-78,Computer Science,Doctorate,196,15,NCES Digest 2023 table 325.35
+1977,1977-78,Engineering,Bachelor's,56150,3797,NCES Digest 2022 table 325.45
+1977,1977-78,Engineering,Master's,16887,947,NCES Digest 2022 table 325.45
+1977,1977-78,Engineering,Doctorate,2483,59,NCES Digest 2022 table 325.45
+1978,1978-79,All Majors,Bachelor's,921390,444046,"NCES Digest 2011, via the 2013 project data"
+1978,1978-79,All Majors,Master's,307686,148575,"NCES Digest 2011, via the 2013 project data"
+1978,1978-79,All Majors,Doctorate,94971,24519,"NCES Digest 2011, via the 2013 project data"
+1978,1978-79,Health,Bachelor's,62095,50881,NCES Digest 2022 table 325.60
+1978,1978-79,Health,Master's,15382,10972,NCES Digest 2022 table 325.60
+1978,1978-79,Health,Doctorate,26023,5073,NCES Digest 2022 table 325.60
+1978,1978-79,Education,Bachelor's,125873,92130,NCES Digest 2023 table 325.40
+1978,1978-79,Education,Master's,109866,75456,NCES Digest 2023 table 325.40
+1978,1978-79,Education,Doctorate,7170,2996,NCES Digest 2023 table 325.40
+1978,1978-79,Psychology,Bachelor's,42697,26157,NCES Digest 2022 table 325.80
+1978,1978-79,Psychology,Master's,10132,5727,NCES Digest 2022 table 325.80
+1978,1978-79,Psychology,Doctorate,3228,1333,NCES Digest 2022 table 325.80
+1978,1978-79,Mathematics,Bachelor's,11806,4907,NCES Digest 2022 table 325.65
+1978,1978-79,Mathematics,Master's,3036,1051,NCES Digest 2022 table 325.65
+1978,1978-79,Mathematics,Doctorate,730,122,NCES Digest 2022 table 325.65
+1978,1978-79,Business,Bachelor's,171241,52416,NCES Digest 2022 table 325.25
+1978,1978-79,Business,Master's,49855,9581,NCES Digest 2022 table 325.25
+1978,1978-79,Business,Doctorate,821,97,NCES Digest 2022 table 325.25
+1978,1978-79,Computer Science,Bachelor's,8719,2447,NCES Digest 2023 table 325.35
+1978,1978-79,Computer Science,Master's,3055,575,NCES Digest 2023 table 325.35
+1978,1978-79,Computer Science,Doctorate,236,30,NCES Digest 2023 table 325.35
+1978,1978-79,Engineering,Bachelor's,62898,5295,NCES Digest 2022 table 325.45
+1978,1978-79,Engineering,Master's,16012,1041,NCES Digest 2022 table 325.45
+1978,1978-79,Engineering,Doctorate,2545,86,NCES Digest 2022 table 325.45
+1979,1979-80,All Majors,Bachelor's,929417,455806,NCES Digest 2023 table 318.10
+1979,1979-80,All Majors,Master's,305196,148314,NCES Digest 2023 table 318.10
+1979,1979-80,All Majors,Doctorate,95631,26105,NCES Digest 2023 table 318.10
+1979,1979-80,Health,Bachelor's,63923,52529,NCES Digest 2022 table 325.60
+1979,1979-80,Health,Master's,15608,11317,NCES Digest 2022 table 325.60
+1979,1979-80,Health,Doctorate,26298,5421,NCES Digest 2022 table 325.60
+1979,1979-80,Education,Bachelor's,118038,87137,NCES Digest 2023 table 325.40
+1979,1979-80,Education,Master's,101819,71519,NCES Digest 2023 table 325.40
+1979,1979-80,Education,Doctorate,7314,3214,NCES Digest 2023 table 325.40
+1979,1979-80,Psychology,Bachelor's,42093,26653,NCES Digest 2022 table 325.80
+1979,1979-80,Psychology,Master's,9938,5842,NCES Digest 2022 table 325.80
+1979,1979-80,Psychology,Doctorate,3395,1474,NCES Digest 2022 table 325.80
+1979,1979-80,Mathematics,Bachelor's,11378,4816,NCES Digest 2022 table 325.65
+1979,1979-80,Mathematics,Master's,2860,1032,NCES Digest 2022 table 325.65
+1979,1979-80,Mathematics,Doctorate,724,100,NCES Digest 2022 table 325.65
+1979,1979-80,Business,Bachelor's,184867,62359,NCES Digest 2022 table 325.25
+1979,1979-80,Business,Master's,54484,12196,NCES Digest 2022 table 325.25
+1979,1979-80,Business,Doctorate,753,111,NCES Digest 2022 table 325.25
+1979,1979-80,Computer Science,Bachelor's,11154,3372,NCES Digest 2023 table 325.35
+1979,1979-80,Computer Science,Master's,3647,764,NCES Digest 2023 table 325.35
+1979,1979-80,Computer Science,Doctorate,240,27,NCES Digest 2023 table 325.35
+1979,1979-80,Engineering,Bachelor's,69387,6510,NCES Digest 2022 table 325.45
+1979,1979-80,Engineering,Master's,16765,1230,NCES Digest 2022 table 325.45
+1979,1979-80,Engineering,Doctorate,2546,99,NCES Digest 2022 table 325.45
+1980,1980-81,All Majors,Bachelor's,935140,465257,NCES Digest 2023 table 318.10
+1980,1980-81,All Majors,Master's,302637,149658,NCES Digest 2023 table 318.10
+1980,1980-81,All Majors,Doctorate,98016,28449,NCES Digest 2023 table 318.10
+1980,1980-81,Health,Bachelor's,63665,53134,NCES Digest 2022 table 325.60
+1980,1980-81,Health,Master's,16406,12169,NCES Digest 2022 table 325.60
+1980,1980-81,Health,Doctorate,27610,6111,NCES Digest 2022 table 325.60
+1980,1980-81,Education,Bachelor's,108074,81035,NCES Digest 2023 table 325.40
+1980,1980-81,Education,Master's,96713,69165,NCES Digest 2023 table 325.40
+1980,1980-81,Education,Doctorate,7279,3436,NCES Digest 2023 table 325.40
+1980,1980-81,Psychology,Bachelor's,41068,26736,NCES Digest 2022 table 325.80
+1980,1980-81,Psychology,Master's,10223,6157,NCES Digest 2022 table 325.80
+1980,1980-81,Psychology,Doctorate,3576,1574,NCES Digest 2022 table 325.80
+1980,1980-81,Mathematics,Bachelor's,11078,4736,NCES Digest 2022 table 325.65
+1980,1980-81,Mathematics,Master's,2567,875,NCES Digest 2022 table 325.65
+1980,1980-81,Mathematics,Doctorate,728,114,NCES Digest 2022 table 325.65
+1980,1980-81,Business,Bachelor's,198983,73460,NCES Digest 2022 table 325.25
+1980,1980-81,Business,Master's,57391,14411,NCES Digest 2022 table 325.25
+1980,1980-81,Business,Doctorate,795,120,NCES Digest 2022 table 325.25
+1980,1980-81,Computer Science,Bachelor's,15121,4919,NCES Digest 2023 table 325.35
+1980,1980-81,Computer Science,Master's,4218,971,NCES Digest 2023 table 325.35
+1980,1980-81,Computer Science,Doctorate,252,25,NCES Digest 2023 table 325.35
+1980,1980-81,Engineering,Bachelor's,75355,7782,NCES Digest 2022 table 325.45
+1980,1980-81,Engineering,Master's,17216,1455,NCES Digest 2022 table 325.45
+1980,1980-81,Engineering,Doctorate,2608,109,NCES Digest 2022 table 325.45
+1981,1981-82,All Majors,Bachelor's,952998,479634,NCES Digest 2023 table 318.10
+1981,1981-82,All Majors,Master's,302447,151098,NCES Digest 2023 table 318.10
+1981,1981-82,All Majors,Doctorate,97838,29208,NCES Digest 2023 table 318.10
+1981,1981-82,Health,Bachelor's,63660,53550,NCES Digest 2022 table 325.60
+1981,1981-82,Health,Master's,16387,12463,NCES Digest 2022 table 325.60
+1981,1981-82,Health,Doctorate,28002,6382,NCES Digest 2022 table 325.60
+1981,1981-82,Education,Bachelor's,100932,76552,NCES Digest 2023 table 325.40
+1981,1981-82,Education,Master's,91601,66262,NCES Digest 2023 table 325.40
+1981,1981-82,Education,Doctorate,6999,3387,NCES Digest 2023 table 325.40
+1981,1981-82,Psychology,Bachelor's,41212,27567,NCES Digest 2022 table 325.80
+1981,1981-82,Psychology,Master's,9947,6124,NCES Digest 2022 table 325.80
+1981,1981-82,Psychology,Doctorate,3461,1605,NCES Digest 2022 table 325.80
+1981,1981-82,Mathematics,Bachelor's,11599,5006,NCES Digest 2022 table 325.65
+1981,1981-82,Mathematics,Master's,2727,906,NCES Digest 2022 table 325.65
+1981,1981-82,Mathematics,Doctorate,681,94,NCES Digest 2022 table 325.65
+1981,1981-82,Business,Bachelor's,213374,84112,NCES Digest 2022 table 325.25
+1981,1981-82,Business,Master's,60763,16956,NCES Digest 2022 table 325.25
+1981,1981-82,Business,Doctorate,815,147,NCES Digest 2022 table 325.25
+1981,1981-82,Computer Science,Bachelor's,20267,7049,NCES Digest 2023 table 325.35
+1981,1981-82,Computer Science,Master's,4935,1310,NCES Digest 2023 table 325.35
+1981,1981-82,Computer Science,Doctorate,251,21,NCES Digest 2023 table 325.35
+1981,1981-82,Engineering,Bachelor's,80632,9327,NCES Digest 2022 table 325.45
+1981,1981-82,Engineering,Master's,18475,1728,NCES Digest 2022 table 325.45
+1981,1981-82,Engineering,Doctorate,2676,144,NCES Digest 2022 table 325.45
+1982,1982-83,All Majors,Bachelor's,969510,490370,NCES Digest 2023 table 318.10
+1982,1982-83,All Majors,Master's,296415,146323,NCES Digest 2023 table 318.10
+1982,1982-83,All Majors,Doctorate,99335,31578,NCES Digest 2023 table 318.10
+1982,1982-83,Health,Bachelor's,65266,55227,NCES Digest 2022 table 325.60
+1982,1982-83,Health,Master's,16753,12734,NCES Digest 2022 table 325.60
+1982,1982-83,Health,Doctorate,28649,7001,NCES Digest 2022 table 325.60
+1982,1982-83,Education,Bachelor's,97908,74257,NCES Digest 2023 table 325.40
+1982,1982-83,Education,Master's,83254,60430,NCES Digest 2023 table 325.40
+1982,1982-83,Education,Doctorate,7063,3513,NCES Digest 2023 table 325.40
+1982,1982-83,Psychology,Bachelor's,40460,27329,NCES Digest 2022 table 325.80
+1982,1982-83,Psychology,Master's,9981,6334,NCES Digest 2022 table 325.80
+1982,1982-83,Psychology,Doctorate,3602,1764,NCES Digest 2022 table 325.80
+1982,1982-83,Mathematics,Bachelor's,12294,5406,NCES Digest 2022 table 325.65
+1982,1982-83,Mathematics,Master's,2810,972,NCES Digest 2022 table 325.65
+1982,1982-83,Mathematics,Doctorate,697,116,NCES Digest 2022 table 325.65
+1982,1982-83,Business,Bachelor's,226442,94991,NCES Digest 2022 table 325.25
+1982,1982-83,Business,Master's,64741,18754,NCES Digest 2022 table 325.25
+1982,1982-83,Business,Doctorate,770,132,NCES Digest 2022 table 325.25
+1982,1982-83,Computer Science,Bachelor's,24565,8924,NCES Digest 2023 table 325.35
+1982,1982-83,Computer Science,Master's,5321,1508,NCES Digest 2023 table 325.35
+1982,1982-83,Computer Science,Doctorate,262,34,NCES Digest 2023 table 325.35
+1982,1982-83,Engineering,Bachelor's,89811,11138,NCES Digest 2022 table 325.45
+1982,1982-83,Engineering,Master's,19949,1911,NCES Digest 2022 table 325.45
+1982,1982-83,Engineering,Doctorate,2871,129,NCES Digest 2022 table 325.45
+1983,1983-84,All Majors,Bachelor's,974309,491990,NCES Digest 2023 table 318.10
+1983,1983-84,All Majors,Master's,291141,141873,NCES Digest 2023 table 318.10
+1983,1983-84,All Majors,Doctorate,100799,33030,NCES Digest 2023 table 318.10
+1983,1983-84,Health,Bachelor's,64906,55050,NCES Digest 2022 table 325.60
+1983,1983-84,Health,Master's,17182,13166,NCES Digest 2022 table 325.60
+1983,1983-84,Health,Doctorate,29282,7821,NCES Digest 2022 table 325.60
+1983,1983-84,Education,Bachelor's,92310,70110,NCES Digest 2023 table 325.40
+1983,1983-84,Education,Master's,75700,54536,NCES Digest 2023 table 325.40
+1983,1983-84,Education,Doctorate,6914,3466,NCES Digest 2023 table 325.40
+1983,1983-84,Psychology,Bachelor's,39955,27143,NCES Digest 2022 table 325.80
+1983,1983-84,Psychology,Master's,9525,6125,NCES Digest 2022 table 325.80
+1983,1983-84,Psychology,Doctorate,3535,1761,NCES Digest 2022 table 325.80
+1983,1983-84,Mathematics,Bachelor's,13087,5797,NCES Digest 2022 table 325.65
+1983,1983-84,Mathematics,Master's,2723,950,NCES Digest 2022 table 325.65
+1983,1983-84,Mathematics,Doctorate,695,126,NCES Digest 2022 table 325.65
+1983,1983-84,Business,Bachelor's,229013,99717,NCES Digest 2022 table 325.25
+1983,1983-84,Business,Master's,66129,19962,NCES Digest 2022 table 325.25
+1983,1983-84,Business,Doctorate,926,199,NCES Digest 2022 table 325.25
+1983,1983-84,Computer Science,Bachelor's,32439,12023,NCES Digest 2023 table 325.35
+1983,1983-84,Computer Science,Master's,6190,1811,NCES Digest 2023 table 325.35
+1983,1983-84,Computer Science,Doctorate,251,26,NCES Digest 2023 table 325.35
+1983,1983-84,Engineering,Bachelor's,95295,12454,NCES Digest 2022 table 325.45
+1983,1983-84,Engineering,Master's,21197,2281,NCES Digest 2022 table 325.45
+1983,1983-84,Engineering,Doctorate,3032,168,NCES Digest 2022 table 325.45
+1984,1984-85,All Majors,Bachelor's,979477,496949,NCES Digest 2023 table 318.10
+1984,1984-85,All Majors,Master's,293472,144196,NCES Digest 2023 table 318.10
+1984,1984-85,All Majors,Doctorate,100785,34516,NCES Digest 2023 table 318.10
+1984,1984-85,Health,Bachelor's,64944,55399,NCES Digest 2022 table 325.60
+1984,1984-85,Health,Master's,17312,13355,NCES Digest 2022 table 325.60
+1984,1984-85,Health,Doctorate,29189,8362,NCES Digest 2022 table 325.60
+1984,1984-85,Education,Bachelor's,88078,66824,NCES Digest 2023 table 325.40
+1984,1984-85,Education,Master's,74667,54128,NCES Digest 2023 table 325.40
+1984,1984-85,Education,Doctorate,6614,3440,NCES Digest 2023 table 325.40
+1984,1984-85,Psychology,Bachelor's,39900,27194,NCES Digest 2022 table 325.80
+1984,1984-85,Psychology,Master's,9891,6439,NCES Digest 2022 table 325.80
+1984,1984-85,Psychology,Doctorate,3447,1708,NCES Digest 2022 table 325.80
+1984,1984-85,Mathematics,Bachelor's,15009,6929,NCES Digest 2022 table 325.65
+1984,1984-85,Mathematics,Master's,2859,1001,NCES Digest 2022 table 325.65
+1984,1984-85,Mathematics,Doctorate,699,109,NCES Digest 2022 table 325.65
+1984,1984-85,Business,Bachelor's,232282,104815,NCES Digest 2022 table 325.25
+1984,1984-85,Business,Master's,66981,20782,NCES Digest 2022 table 325.25
+1984,1984-85,Business,Doctorate,827,142,NCES Digest 2022 table 325.25
+1984,1984-85,Computer Science,Bachelor's,39121,14384,NCES Digest 2023 table 325.35
+1984,1984-85,Computer Science,Master's,7101,2037,NCES Digest 2023 table 325.35
+1984,1984-85,Computer Science,Doctorate,248,25,NCES Digest 2023 table 325.35
+1984,1984-85,Engineering,Bachelor's,97099,13108,NCES Digest 2022 table 325.45
+1984,1984-85,Engineering,Master's,22124,2436,NCES Digest 2022 table 325.45
+1984,1984-85,Engineering,Doctorate,3269,214,NCES Digest 2022 table 325.45
+1985,1985-86,All Majors,Bachelor's,987823,501900,NCES Digest 2023 table 318.10
+1985,1985-86,All Majors,Master's,295850,146477,NCES Digest 2023 table 318.10
+1985,1985-86,All Majors,Doctorate,100280,35065,NCES Digest 2023 table 318.10
+1985,1985-86,Health,Bachelor's,64941,55498,NCES Digest 2022 table 325.60
+1985,1985-86,Health,Master's,18496,14215,NCES Digest 2022 table 325.60
+1985,1985-86,Health,Doctorate,29551,8741,NCES Digest 2022 table 325.60
+1985,1985-86,Education,Bachelor's,87147,66165,NCES Digest 2023 table 325.40
+1985,1985-86,Education,Master's,74816,54514,NCES Digest 2023 table 325.40
+1985,1985-86,Education,Doctorate,6610,3522,NCES Digest 2023 table 325.40
+1985,1985-86,Psychology,Bachelor's,40628,28023,NCES Digest 2022 table 325.80
+1985,1985-86,Psychology,Master's,9845,6498,NCES Digest 2022 table 325.80
+1985,1985-86,Psychology,Doctorate,3593,1869,NCES Digest 2022 table 325.80
+1985,1985-86,Mathematics,Bachelor's,16122,7499,NCES Digest 2022 table 325.65
+1985,1985-86,Mathematics,Master's,3131,1103,NCES Digest 2022 table 325.65
+1985,1985-86,Mathematics,Doctorate,742,124,NCES Digest 2022 table 325.65
+1985,1985-86,Business,Bachelor's,236700,108285,NCES Digest 2022 table 325.25
+1985,1985-86,Business,Master's,66676,20749,NCES Digest 2022 table 325.25
+1985,1985-86,Business,Doctorate,923,203,NCES Digest 2022 table 325.25
+1985,1985-86,Computer Science,Bachelor's,42337,15129,NCES Digest 2023 table 325.35
+1985,1985-86,Computer Science,Master's,8070,2412,NCES Digest 2023 table 325.35
+1985,1985-86,Computer Science,Doctorate,344,45,NCES Digest 2023 table 325.35
+1985,1985-86,Engineering,Bachelor's,97122,13072,NCES Digest 2022 table 325.45
+1985,1985-86,Engineering,Master's,22146,2601,NCES Digest 2022 table 325.45
+1985,1985-86,Engineering,Doctorate,3456,236,NCES Digest 2022 table 325.45
+1986,1986-87,All Majors,Bachelor's,991264,510482,NCES Digest 2023 table 318.10
+1986,1986-87,All Majors,Master's,296530,149467,NCES Digest 2023 table 318.10
+1986,1986-87,All Majors,Doctorate,98477,35687,NCES Digest 2023 table 318.10
+1986,1986-87,Health,Bachelor's,63720,54707,NCES Digest 2022 table 325.60
+1986,1986-87,Health,Master's,18324,14573,NCES Digest 2022 table 325.60
+1986,1986-87,Health,Doctorate,27208,8714,NCES Digest 2022 table 325.60
+1986,1986-87,Education,Bachelor's,86788,66083,NCES Digest 2023 table 325.40
+1986,1986-87,Education,Master's,72619,53664,NCES Digest 2023 table 325.40
+1986,1986-87,Education,Doctorate,5905,3160,NCES Digest 2023 table 325.40
+1986,1986-87,Psychology,Bachelor's,43152,29757,NCES Digest 2022 table 325.80
+1986,1986-87,Psychology,Master's,11000,7484,NCES Digest 2022 table 325.80
+1986,1986-87,Psychology,Doctorate,4062,2261,NCES Digest 2022 table 325.80
+1986,1986-87,Mathematics,Bachelor's,16257,7584,NCES Digest 2022 table 325.65
+1986,1986-87,Mathematics,Master's,3283,1288,NCES Digest 2022 table 325.65
+1986,1986-87,Mathematics,Doctorate,723,125,NCES Digest 2022 table 325.65
+1986,1986-87,Business,Bachelor's,240346,111840,NCES Digest 2022 table 325.25
+1986,1986-87,Business,Master's,67093,22180,NCES Digest 2022 table 325.25
+1986,1986-87,Business,Doctorate,1062,254,NCES Digest 2022 table 325.25
+1986,1986-87,Computer Science,Bachelor's,39767,13805,NCES Digest 2023 table 325.35
+1986,1986-87,Computer Science,Master's,8481,2496,NCES Digest 2023 table 325.35
+1986,1986-87,Computer Science,Doctorate,374,52,NCES Digest 2023 table 325.35
+1986,1986-87,Engineering,Bachelor's,93560,13017,NCES Digest 2022 table 325.45
+1986,1986-87,Engineering,Master's,23101,2964,NCES Digest 2022 table 325.45
+1986,1986-87,Engineering,Doctorate,3854,269,NCES Digest 2022 table 325.45
+1987,1987-88,All Majors,Bachelor's,994829,517626,NCES Digest 2023 table 318.10
+1987,1987-88,All Majors,Master's,305783,155540,NCES Digest 2023 table 318.10
+1987,1987-88,All Majors,Doctorate,99139,36120,NCES Digest 2023 table 318.10
+1987,1987-88,Health,Bachelor's,61196,52426,NCES Digest 2022 table 325.60
+1987,1987-88,Health,Master's,18642,14708,NCES Digest 2022 table 325.60
+1987,1987-88,Health,Doctorate,27756,9063,NCES Digest 2022 table 325.60
+1987,1987-88,Education,Bachelor's,90928,69981,NCES Digest 2023 table 325.40
+1987,1987-88,Education,Master's,75270,56493,NCES Digest 2023 table 325.40
+1987,1987-88,Education,Doctorate,5568,3038,NCES Digest 2023 table 325.40
+1987,1987-88,Psychology,Bachelor's,45371,31792,NCES Digest 2022 table 325.80
+1987,1987-88,Psychology,Master's,10488,7232,NCES Digest 2022 table 325.80
+1987,1987-88,Psychology,Doctorate,3973,2190,NCES Digest 2022 table 325.80
+1987,1987-88,Mathematics,Bachelor's,15712,7304,NCES Digest 2022 table 325.65
+1987,1987-88,Mathematics,Master's,3413,1361,NCES Digest 2022 table 325.65
+1987,1987-88,Mathematics,Doctorate,750,125,NCES Digest 2022 table 325.65
+1987,1987-88,Business,Bachelor's,242859,113392,NCES Digest 2022 table 325.25
+1987,1987-88,Business,Master's,69230,23250,NCES Digest 2022 table 325.25
+1987,1987-88,Business,Doctorate,1063,253,NCES Digest 2022 table 325.25
+1987,1987-88,Computer Science,Bachelor's,34651,11237,NCES Digest 2023 table 325.35
+1987,1987-88,Computer Science,Master's,9197,2471,NCES Digest 2023 table 325.35
+1987,1987-88,Computer Science,Doctorate,428,48,NCES Digest 2023 table 325.35
+1987,1987-88,Engineering,Bachelor's,89406,12520,NCES Digest 2022 table 325.45
+1987,1987-88,Engineering,Master's,23839,3024,NCES Digest 2022 table 325.45
+1987,1987-88,Engineering,Doctorate,4237,296,NCES Digest 2022 table 325.45
+1988,1988-89,All Majors,Bachelor's,1018755,535409,NCES Digest 2023 table 318.10
+1988,1988-89,All Majors,Master's,316626,162633,NCES Digest 2023 table 318.10
+1988,1988-89,All Majors,Doctorate,100571,37516,NCES Digest 2023 table 318.10
+1988,1988-89,Health,Bachelor's,59551,50804,NCES Digest 2022 table 325.60
+1988,1988-89,Health,Master's,19379,15253,NCES Digest 2022 table 325.60
+1988,1988-89,Health,Doctorate,28321,9451,NCES Digest 2022 table 325.60
+1988,1988-89,Education,Bachelor's,96740,75097,NCES Digest 2023 table 325.40
+1988,1988-89,Education,Master's,79793,60177,NCES Digest 2023 table 325.40
+1988,1988-89,Education,Doctorate,5884,3362,NCES Digest 2023 table 325.40
+1988,1988-89,Psychology,Bachelor's,49083,34818,NCES Digest 2022 table 325.80
+1988,1988-89,Psychology,Master's,11329,7864,NCES Digest 2022 table 325.80
+1988,1988-89,Psychology,Doctorate,4143,2370,NCES Digest 2022 table 325.80
+1988,1988-89,Mathematics,Bachelor's,15017,6936,NCES Digest 2022 table 325.65
+1988,1988-89,Mathematics,Master's,3405,1344,NCES Digest 2022 table 325.65
+1988,1988-89,Mathematics,Doctorate,866,166,NCES Digest 2022 table 325.65
+1988,1988-89,Business,Bachelor's,246262,115164,NCES Digest 2022 table 325.25
+1988,1988-89,Business,Master's,73065,24525,NCES Digest 2022 table 325.25
+1988,1988-89,Business,Doctorate,1100,300,NCES Digest 2022 table 325.25
+1988,1988-89,Computer Science,Bachelor's,30560,9417,NCES Digest 2023 table 325.35
+1988,1988-89,Computer Science,Master's,9414,2639,NCES Digest 2023 table 325.35
+1988,1988-89,Computer Science,Doctorate,551,85,NCES Digest 2023 table 325.35
+1988,1988-89,Engineering,Bachelor's,85982,11962,NCES Digest 2022 table 325.45
+1988,1988-89,Engineering,Master's,25066,3335,NCES Digest 2022 table 325.45
+1988,1988-89,Engineering,Doctorate,4572,412,NCES Digest 2022 table 325.45
+1989,1989-90,All Majors,Bachelor's,1051344,559648,NCES Digest 2023 table 318.10
+1989,1989-90,All Majors,Master's,330152,172100,NCES Digest 2023 table 318.10
+1989,1989-90,All Majors,Doctorate,103508,39545,NCES Digest 2023 table 318.10
+1989,1989-90,Health,Bachelor's,58694,49730,NCES Digest 2022 table 325.60
+1989,1989-90,Health,Master's,20300,15879,NCES Digest 2022 table 325.60
+1989,1989-90,Health,Doctorate,27864,9702,NCES Digest 2022 table 325.60
+1989,1989-90,Education,Bachelor's,105112,82105,NCES Digest 2023 table 325.40
+1989,1989-90,Education,Master's,84890,64421,NCES Digest 2023 table 325.40
+1989,1989-90,Education,Doctorate,6503,3727,NCES Digest 2023 table 325.40
+1989,1989-90,Psychology,Bachelor's,53952,38616,NCES Digest 2022 table 325.80
+1989,1989-90,Psychology,Master's,10730,7353,NCES Digest 2022 table 325.80
+1989,1989-90,Psychology,Doctorate,3811,2245,NCES Digest 2022 table 325.80
+1989,1989-90,Mathematics,Bachelor's,14276,6602,NCES Digest 2022 table 325.65
+1989,1989-90,Mathematics,Master's,3624,1452,NCES Digest 2022 table 325.65
+1989,1989-90,Mathematics,Doctorate,917,163,NCES Digest 2022 table 325.65
+1989,1989-90,Business,Bachelor's,248568,116284,NCES Digest 2022 table 325.25
+1989,1989-90,Business,Master's,76676,26091,NCES Digest 2022 table 325.25
+1989,1989-90,Business,Doctorate,1093,275,NCES Digest 2022 table 325.25
+1989,1989-90,Computer Science,Bachelor's,27347,8188,NCES Digest 2023 table 325.35
+1989,1989-90,Computer Science,Master's,9677,2717,NCES Digest 2023 table 325.35
+1989,1989-90,Computer Science,Doctorate,627,93,NCES Digest 2023 table 325.35
+1989,1989-90,Engineering,Bachelor's,82480,11621,NCES Digest 2022 table 325.45
+1989,1989-90,Engineering,Master's,25294,3541,NCES Digest 2022 table 325.45
+1989,1989-90,Engineering,Doctorate,5030,454,NCES Digest 2022 table 325.45
+1990,1990-91,All Majors,Bachelor's,1094538,590493,NCES Digest 2023 table 318.10
+1990,1990-91,All Majors,Master's,342863,182021,NCES Digest 2023 table 318.10
+1990,1990-91,All Majors,Doctorate,105547,41305,NCES Digest 2023 table 318.10
+1990,1990-91,Health,Bachelor's,59636,50105,NCES Digest 2022 table 325.60
+1990,1990-91,Health,Master's,21247,16886,NCES Digest 2022 table 325.60
+1990,1990-91,Health,Doctorate,27708,10155,NCES Digest 2022 table 325.60
+1990,1990-91,Education,Bachelor's,110807,87390,NCES Digest 2023 table 325.40
+1990,1990-91,Education,Master's,87352,66904,NCES Digest 2023 table 325.40
+1990,1990-91,Education,Doctorate,6189,3575,NCES Digest 2023 table 325.40
+1990,1990-91,Psychology,Bachelor's,58655,42588,NCES Digest 2022 table 325.80
+1990,1990-91,Psychology,Master's,11349,8020,NCES Digest 2022 table 325.80
+1990,1990-91,Psychology,Doctorate,3932,2412,NCES Digest 2022 table 325.80
+1990,1990-91,Mathematics,Bachelor's,14393,6813,NCES Digest 2022 table 325.65
+1990,1990-91,Mathematics,Master's,3549,1453,NCES Digest 2022 table 325.65
+1990,1990-91,Mathematics,Doctorate,978,188,NCES Digest 2022 table 325.65
+1990,1990-91,Business,Bachelor's,249165,117608,NCES Digest 2022 table 325.25
+1990,1990-91,Business,Master's,78255,27372,NCES Digest 2022 table 325.25
+1990,1990-91,Business,Doctorate,1185,309,NCES Digest 2022 table 325.25
+1990,1990-91,Computer Science,Bachelor's,25159,7388,NCES Digest 2023 table 325.35
+1990,1990-91,Computer Science,Master's,9324,2761,NCES Digest 2023 table 325.35
+1990,1990-91,Computer Science,Doctorate,676,92,NCES Digest 2023 table 325.35
+1990,1990-91,Engineering,Bachelor's,79751,11269,NCES Digest 2022 table 325.45
+1990,1990-91,Engineering,Master's,25450,3670,NCES Digest 2022 table 325.45
+1990,1990-91,Engineering,Doctorate,5330,496,NCES Digest 2022 table 325.45
+1991,1991-92,All Majors,Bachelor's,1136553,615742,NCES Digest 2023 table 318.10
+1991,1991-92,All Majors,Master's,358089,192222,NCES Digest 2023 table 318.10
+1991,1991-92,All Majors,Doctorate,109554,42951,NCES Digest 2023 table 318.10
+1991,1991-92,Health,Bachelor's,62490,52279,NCES Digest 2022 table 325.60
+1991,1991-92,Health,Master's,23493,18798,NCES Digest 2022 table 325.60
+1991,1991-92,Health,Doctorate,29323,10893,NCES Digest 2022 table 325.60
+1991,1991-92,Education,Bachelor's,107836,85181,NCES Digest 2023 table 325.40
+1991,1991-92,Education,Master's,91225,70328,NCES Digest 2023 table 325.40
+1991,1991-92,Education,Doctorate,6423,3771,NCES Digest 2023 table 325.40
+1991,1991-92,Psychology,Bachelor's,63683,46621,NCES Digest 2022 table 325.80
+1991,1991-92,Psychology,Master's,11659,8324,NCES Digest 2022 table 325.80
+1991,1991-92,Psychology,Doctorate,3814,2324,NCES Digest 2022 table 325.80
+1991,1991-92,Mathematics,Bachelor's,14468,6800,NCES Digest 2022 table 325.65
+1991,1991-92,Mathematics,Master's,3558,1407,NCES Digest 2022 table 325.65
+1991,1991-92,Mathematics,Doctorate,1048,223,NCES Digest 2022 table 325.65
+1991,1991-92,Business,Bachelor's,256298,121035,NCES Digest 2022 table 325.25
+1991,1991-92,Business,Master's,84517,29908,NCES Digest 2022 table 325.25
+1991,1991-92,Business,Doctorate,1242,289,NCES Digest 2022 table 325.25
+1991,1991-92,Computer Science,Bachelor's,24821,7136,NCES Digest 2023 table 325.35
+1991,1991-92,Computer Science,Master's,9655,2675,NCES Digest 2023 table 325.35
+1991,1991-92,Computer Science,Doctorate,772,103,NCES Digest 2023 table 325.35
+1991,1991-92,Engineering,Bachelor's,78036,10950,NCES Digest 2022 table 325.45
+1991,1991-92,Engineering,Master's,26373,3976,NCES Digest 2022 table 325.45
+1991,1991-92,Engineering,Doctorate,5499,532,NCES Digest 2022 table 325.45
+1992,1992-93,All Majors,Bachelor's,1165178,632297,NCES Digest 2023 table 318.10
+1992,1992-93,All Majors,Master's,375032,201678,NCES Digest 2023 table 318.10
+1992,1992-93,All Majors,Doctorate,112072,44942,NCES Digest 2023 table 318.10
+1992,1992-93,Health,Bachelor's,68008,56563,NCES Digest 2022 table 325.60
+1992,1992-93,Health,Master's,26035,20874,NCES Digest 2022 table 325.60
+1992,1992-93,Health,Doctorate,28900,11307,NCES Digest 2022 table 325.60
+1992,1992-93,Education,Bachelor's,107578,84379,NCES Digest 2023 table 325.40
+1992,1992-93,Education,Master's,94497,72640,NCES Digest 2023 table 325.40
+1992,1992-93,Education,Doctorate,6581,3869,NCES Digest 2023 table 325.40
+1992,1992-93,Psychology,Bachelor's,66931,48989,NCES Digest 2022 table 325.80
+1992,1992-93,Psychology,Master's,12518,9138,NCES Digest 2022 table 325.80
+1992,1992-93,Psychology,Doctorate,4100,2530,NCES Digest 2022 table 325.80
+1992,1992-93,Mathematics,Bachelor's,14384,6818,NCES Digest 2022 table 325.65
+1992,1992-93,Mathematics,Master's,3644,1493,NCES Digest 2022 table 325.65
+1992,1992-93,Mathematics,Doctorate,1138,271,NCES Digest 2022 table 325.65
+1992,1992-93,Business,Bachelor's,256473,121105,NCES Digest 2022 table 325.25
+1992,1992-93,Business,Master's,89425,31921,NCES Digest 2022 table 325.25
+1992,1992-93,Business,Doctorate,1346,377,NCES Digest 2022 table 325.25
+1992,1992-93,Computer Science,Bachelor's,24519,6913,NCES Digest 2023 table 325.35
+1992,1992-93,Computer Science,Master's,10353,2796,NCES Digest 2023 table 325.35
+1992,1992-93,Computer Science,Doctorate,805,116,NCES Digest 2023 table 325.35
+1992,1992-93,Engineering,Bachelor's,78619,11405,NCES Digest 2022 table 325.45
+1992,1992-93,Engineering,Master's,29103,4382,NCES Digest 2022 table 325.45
+1992,1992-93,Engineering,Doctorate,5870,570,NCES Digest 2022 table 325.45
+1993,1993-94,All Majors,Bachelor's,1169275,636853,NCES Digest 2023 table 318.10
+1993,1993-94,All Majors,Master's,393037,212466,NCES Digest 2023 table 318.10
+1993,1993-94,All Majors,Doctorate,112636,45863,NCES Digest 2023 table 318.10
+1993,1993-94,Health,Bachelor's,75444,62202,NCES Digest 2022 table 325.60
+1993,1993-94,Health,Master's,28261,22544,NCES Digest 2022 table 325.60
+1993,1993-94,Health,Doctorate,28753,11638,NCES Digest 2022 table 325.60
+1993,1993-94,Education,Bachelor's,107440,83016,NCES Digest 2023 table 325.40
+1993,1993-94,Education,Master's,97427,74771,NCES Digest 2023 table 325.40
+1993,1993-94,Education,Doctorate,6450,3895,NCES Digest 2023 table 325.40
+1993,1993-94,Psychology,Bachelor's,69419,50751,NCES Digest 2022 table 325.80
+1993,1993-94,Psychology,Master's,13723,9960,NCES Digest 2022 table 325.80
+1993,1993-94,Psychology,Doctorate,4021,2524,NCES Digest 2022 table 325.80
+1993,1993-94,Mathematics,Bachelor's,14171,6577,NCES Digest 2022 table 325.65
+1993,1993-94,Mathematics,Master's,3682,1445,NCES Digest 2022 table 325.65
+1993,1993-94,Mathematics,Doctorate,1125,245,NCES Digest 2022 table 325.65
+1993,1993-94,Business,Bachelor's,246265,117319,NCES Digest 2022 table 325.25
+1993,1993-94,Business,Master's,93285,34062,NCES Digest 2022 table 325.25
+1993,1993-94,Business,Doctorate,1364,384,NCES Digest 2022 table 325.25
+1993,1993-94,Computer Science,Bachelor's,24527,6999,NCES Digest 2023 table 325.35
+1993,1993-94,Computer Science,Master's,10568,2732,NCES Digest 2023 table 325.35
+1993,1993-94,Computer Science,Doctorate,810,125,NCES Digest 2023 table 325.35
+1993,1993-94,Engineering,Bachelor's,78580,11713,NCES Digest 2022 table 325.45
+1993,1993-94,Engineering,Master's,30102,4708,NCES Digest 2022 table 325.45
+1993,1993-94,Engineering,Doctorate,5954,666,NCES Digest 2022 table 325.45
+1994,1994-95,All Majors,Bachelor's,1160134,634003,NCES Digest 2023 table 318.10
+1994,1994-95,All Majors,Master's,403609,220566,NCES Digest 2023 table 318.10
+1994,1994-95,All Majors,Doctorate,114266,46942,NCES Digest 2023 table 318.10
+1994,1994-95,Health,Bachelor's,81357,66621,NCES Digest 2022 table 325.60
+1994,1994-95,Health,Master's,31618,24977,NCES Digest 2022 table 325.60
+1994,1994-95,Health,Doctorate,29880,12245,NCES Digest 2022 table 325.60
+1994,1994-95,Education,Bachelor's,105929,80310,NCES Digest 2023 table 325.40
+1994,1994-95,Education,Master's,99835,76324,NCES Digest 2023 table 325.40
+1994,1994-95,Education,Doctorate,6475,3985,NCES Digest 2023 table 325.40
+1994,1994-95,Psychology,Bachelor's,72233,52663,NCES Digest 2022 table 325.80
+1994,1994-95,Psychology,Master's,15378,11168,NCES Digest 2022 table 325.80
+1994,1994-95,Psychology,Doctorate,4252,2690,NCES Digest 2022 table 325.80
+1994,1994-95,Mathematics,Bachelor's,13494,6340,NCES Digest 2022 table 325.65
+1994,1994-95,Mathematics,Master's,3820,1531,NCES Digest 2022 table 325.65
+1994,1994-95,Mathematics,Doctorate,1181,262,NCES Digest 2022 table 325.65
+1994,1994-95,Business,Bachelor's,233895,112232,NCES Digest 2022 table 325.25
+1994,1994-95,Business,Master's,93540,34609,NCES Digest 2022 table 325.25
+1994,1994-95,Business,Doctorate,1391,380,NCES Digest 2022 table 325.25
+1994,1994-95,Computer Science,Bachelor's,24737,7053,NCES Digest 2023 table 325.35
+1994,1994-95,Computer Science,Master's,10595,2790,NCES Digest 2023 table 325.35
+1994,1994-95,Computer Science,Doctorate,887,161,NCES Digest 2023 table 325.35
+1994,1994-95,Engineering,Bachelor's,78483,12326,NCES Digest 2022 table 325.45
+1994,1994-95,Engineering,Master's,29949,4921,NCES Digest 2022 table 325.45
+1994,1994-95,Engineering,Doctorate,6108,730,NCES Digest 2022 table 325.45
+1995,1995-96,All Majors,Bachelor's,1164792,642338,NCES Digest 2023 table 318.10
+1995,1995-96,All Majors,Master's,412180,228699,NCES Digest 2023 table 318.10
+1995,1995-96,All Majors,Doctorate,115507,48318,NCES Digest 2023 table 318.10
+1995,1995-96,Health,Bachelor's,85755,69908,NCES Digest 2022 table 325.60
+1995,1995-96,Health,Master's,33778,26828,NCES Digest 2022 table 325.60
+1995,1995-96,Health,Doctorate,30437,12741,NCES Digest 2022 table 325.60
+1995,1995-96,Education,Bachelor's,105384,79170,NCES Digest 2023 table 325.40
+1995,1995-96,Education,Master's,104936,79981,NCES Digest 2023 table 325.40
+1995,1995-96,Education,Doctorate,6246,3842,NCES Digest 2023 table 325.40
+1995,1995-96,Psychology,Bachelor's,73416,53580,NCES Digest 2022 table 325.80
+1995,1995-96,Psychology,Master's,15152,11062,NCES Digest 2022 table 325.80
+1995,1995-96,Psychology,Doctorate,4141,2761,NCES Digest 2022 table 325.80
+1995,1995-96,Mathematics,Bachelor's,12713,5866,NCES Digest 2022 table 325.65
+1995,1995-96,Mathematics,Master's,3651,1473,NCES Digest 2022 table 325.65
+1995,1995-96,Mathematics,Doctorate,1158,239,NCES Digest 2022 table 325.65
+1995,1995-96,Business,Bachelor's,226623,110078,NCES Digest 2022 table 325.25
+1995,1995-96,Business,Master's,93554,35154,NCES Digest 2022 table 325.25
+1995,1995-96,Business,Doctorate,1366,394,NCES Digest 2022 table 325.25
+1995,1995-96,Computer Science,Bachelor's,24506,6749,NCES Digest 2023 table 325.35
+1995,1995-96,Computer Science,Master's,10579,2850,NCES Digest 2023 table 325.35
+1995,1995-96,Computer Science,Doctorate,869,126,NCES Digest 2023 table 325.35
+1995,1995-96,Engineering,Bachelor's,77997,12635,NCES Digest 2022 table 325.45
+1995,1995-96,Engineering,Master's,28843,5003,NCES Digest 2022 table 325.45
+1995,1995-96,Engineering,Doctorate,6354,795,NCES Digest 2022 table 325.45
+1996,1996-97,All Majors,Bachelor's,1172879,652364,NCES Digest 2023 table 318.10
+1996,1996-97,All Majors,Master's,425260,239990,NCES Digest 2023 table 318.10
+1996,1996-97,All Majors,Doctorate,118747,50360,NCES Digest 2023 table 318.10
+1996,1996-97,Health,Bachelor's,87634,71319,NCES Digest 2022 table 325.60
+1996,1996-97,Health,Master's,35987,28534,NCES Digest 2022 table 325.60
+1996,1996-97,Health,Doctorate,32657,13847,NCES Digest 2022 table 325.60
+1996,1996-97,Education,Bachelor's,105116,78874,NCES Digest 2023 table 325.40
+1996,1996-97,Education,Master's,108720,83202,NCES Digest 2023 table 325.40
+1996,1996-97,Education,Doctorate,6297,3930,NCES Digest 2023 table 325.40
+1996,1996-97,Psychology,Bachelor's,74308,54900,NCES Digest 2022 table 325.80
+1996,1996-97,Psychology,Master's,15769,11614,NCES Digest 2022 table 325.80
+1996,1996-97,Psychology,Doctorate,4507,3012,NCES Digest 2022 table 325.80
+1996,1996-97,Mathematics,Bachelor's,12401,5752,NCES Digest 2022 table 325.65
+1996,1996-97,Mathematics,Master's,3504,1449,NCES Digest 2022 table 325.65
+1996,1996-97,Mathematics,Doctorate,1134,273,NCES Digest 2022 table 325.65
+1996,1996-97,Business,Bachelor's,225934,109911,NCES Digest 2022 table 325.25
+1996,1996-97,Business,Master's,97204,37871,NCES Digest 2022 table 325.25
+1996,1996-97,Business,Doctorate,1336,389,NCES Digest 2022 table 325.25
+1996,1996-97,Computer Science,Bachelor's,25422,6895,NCES Digest 2023 table 325.35
+1996,1996-97,Computer Science,Master's,10513,2987,NCES Digest 2023 table 325.35
+1996,1996-97,Computer Science,Doctorate,857,136,NCES Digest 2023 table 325.35
+1996,1996-97,Engineering,Bachelor's,75659,12665,NCES Digest 2022 table 325.45
+1996,1996-97,Engineering,Master's,27016,4969,NCES Digest 2022 table 325.45
+1996,1996-97,Engineering,Doctorate,6166,758,NCES Digest 2022 table 325.45
+1997,1997-98,All Majors,Bachelor's,1184406,664450,NCES Digest 2023 table 318.10
+1997,1997-98,All Majors,Master's,436037,247319,NCES Digest 2023 table 318.10
+1997,1997-98,All Majors,Doctorate,118735,51503,NCES Digest 2023 table 318.10
+1997,1997-98,Health,Bachelor's,86481,70861,NCES Digest 2022 table 325.60
+1997,1997-98,Health,Master's,39438,30858,NCES Digest 2022 table 325.60
+1997,1997-98,Health,Doctorate,33084,14523,NCES Digest 2022 table 325.60
+1997,1997-98,Education,Bachelor's,105833,79548,NCES Digest 2023 table 325.40
+1997,1997-98,Education,Master's,113374,86560,NCES Digest 2023 table 325.40
+1997,1997-98,Education,Doctorate,6261,3927,NCES Digest 2023 table 325.40
+1997,1997-98,Psychology,Bachelor's,74107,55131,NCES Digest 2022 table 325.80
+1997,1997-98,Psychology,Master's,15142,11164,NCES Digest 2022 table 325.80
+1997,1997-98,Psychology,Doctorate,4541,3071,NCES Digest 2022 table 325.80
+1997,1997-98,Mathematics,Bachelor's,11795,5548,NCES Digest 2022 table 325.65
+1997,1997-98,Mathematics,Master's,3409,1424,NCES Digest 2022 table 325.65
+1997,1997-98,Mathematics,Doctorate,1215,312,NCES Digest 2022 table 325.65
+1997,1997-98,Business,Bachelor's,232079,112700,NCES Digest 2022 table 325.25
+1997,1997-98,Business,Master's,101652,39295,NCES Digest 2022 table 325.25
+1997,1997-98,Business,Doctorate,1290,405,NCES Digest 2022 table 325.25
+1997,1997-98,Computer Science,Bachelor's,27829,7457,NCES Digest 2023 table 325.35
+1997,1997-98,Computer Science,Master's,11765,3422,NCES Digest 2023 table 325.35
+1997,1997-98,Computer Science,Doctorate,858,140,NCES Digest 2023 table 325.35
+1997,1997-98,Engineering,Bachelor's,74557,12677,NCES Digest 2022 table 325.45
+1997,1997-98,Engineering,Master's,27244,5444,NCES Digest 2022 table 325.45
+1997,1997-98,Engineering,Doctorate,5966,736,NCES Digest 2022 table 325.45
+1998,1998-99,All Majors,Bachelor's,1202239,682278,NCES Digest 2023 table 318.10
+1998,1998-99,All Majors,Master's,446038,255808,NCES Digest 2023 table 318.10
+1998,1998-99,All Majors,Doctorate,116700,51360,NCES Digest 2023 table 318.10
+1998,1998-99,Health,Bachelor's,84610,69527,NCES Digest 2022 table 325.60
+1998,1998-99,Health,Master's,40465,31396,NCES Digest 2022 table 325.60
+1998,1998-99,Health,Doctorate,33599,14725,NCES Digest 2022 table 325.60
+1998,1998-99,Education,Bachelor's,107372,81051,NCES Digest 2023 table 325.40
+1998,1998-99,Education,Master's,118226,90149,NCES Digest 2023 table 325.40
+1998,1998-99,Education,Doctorate,6471,4174,NCES Digest 2023 table 325.40
+1998,1998-99,Psychology,Bachelor's,73747,55371,NCES Digest 2022 table 325.80
+1998,1998-99,Psychology,Master's,15560,11601,NCES Digest 2022 table 325.80
+1998,1998-99,Psychology,Doctorate,4678,3150,NCES Digest 2022 table 325.80
+1998,1998-99,Mathematics,Bachelor's,12011,5805,NCES Digest 2022 table 325.65
+1998,1998-99,Mathematics,Master's,3304,1392,NCES Digest 2022 table 325.65
+1998,1998-99,Mathematics,Doctorate,1107,295,NCES Digest 2022 table 325.65
+1998,1998-99,Business,Bachelor's,239924,118183,NCES Digest 2022 table 325.25
+1998,1998-99,Business,Master's,106830,42559,NCES Digest 2022 table 325.25
+1998,1998-99,Business,Doctorate,1216,368,NCES Digest 2022 table 325.25
+1998,1998-99,Computer Science,Bachelor's,30552,8263,NCES Digest 2023 table 325.35
+1998,1998-99,Computer Science,Master's,12843,3977,NCES Digest 2023 table 325.35
+1998,1998-99,Computer Science,Doctorate,806,150,NCES Digest 2023 table 325.35
+1998,1998-99,Engineering,Bachelor's,72796,12937,NCES Digest 2022 table 325.45
+1998,1998-99,Engineering,Master's,26689,5341,NCES Digest 2022 table 325.45
+1998,1998-99,Engineering,Doctorate,5413,770,NCES Digest 2022 table 325.45
+1999,1999-00,All Majors,Bachelor's,1237875,707508,NCES Digest 2023 table 318.10
+1999,1999-00,All Majors,Master's,463185,267056,NCES Digest 2023 table 318.10
+1999,1999-00,All Majors,Doctorate,118736,53806,NCES Digest 2023 table 318.10
+1999,1999-00,Health,Bachelor's,80521,67244,NCES Digest 2022 table 325.60
+1999,1999-00,Health,Master's,42429,33001,NCES Digest 2022 table 325.60
+1999,1999-00,Health,Doctorate,35467,16256,NCES Digest 2022 table 325.60
+1999,1999-00,Education,Bachelor's,108034,81931,NCES Digest 2023 table 325.40
+1999,1999-00,Education,Master's,123045,93964,NCES Digest 2023 table 325.40
+1999,1999-00,Education,Doctorate,6409,4114,NCES Digest 2023 table 325.40
+1999,1999-00,Psychology,Bachelor's,74194,56743,NCES Digest 2022 table 325.80
+1999,1999-00,Psychology,Master's,15740,11919,NCES Digest 2022 table 325.80
+1999,1999-00,Psychology,Doctorate,4731,3202,NCES Digest 2022 table 325.80
+1999,1999-00,Mathematics,Bachelor's,11418,5463,NCES Digest 2022 table 325.65
+1999,1999-00,Mathematics,Master's,3208,1459,NCES Digest 2022 table 325.65
+1999,1999-00,Mathematics,Doctorate,1075,272,NCES Digest 2022 table 325.65
+1999,1999-00,Business,Bachelor's,256070,127549,NCES Digest 2022 table 325.25
+1999,1999-00,Business,Master's,111532,44454,NCES Digest 2022 table 325.25
+1999,1999-00,Business,Doctorate,1194,382,NCES Digest 2022 table 325.25
+1999,1999-00,Computer Science,Bachelor's,37788,10603,NCES Digest 2023 table 325.35
+1999,1999-00,Computer Science,Master's,14990,5012,NCES Digest 2023 table 325.35
+1999,1999-00,Computer Science,Doctorate,779,131,NCES Digest 2023 table 325.35
+1999,1999-00,Engineering,Bachelor's,73323,13655,NCES Digest 2022 table 325.45
+1999,1999-00,Engineering,Master's,26648,5601,NCES Digest 2022 table 325.45
+1999,1999-00,Engineering,Doctorate,5367,828,NCES Digest 2022 table 325.45
+2000,2000-01,All Majors,Bachelor's,1244171,712331,NCES Digest 2023 table 318.10
+2000,2000-01,All Majors,Master's,473502,275732,NCES Digest 2023 table 318.10
+2000,2000-01,All Majors,Doctorate,119585,55414,NCES Digest 2023 table 318.10
+2000,2000-01,Health,Bachelor's,75537,63116,NCES Digest 2022 table 325.60
+2000,2000-01,Health,Master's,43464,33823,NCES Digest 2022 table 325.60
+2000,2000-01,Health,Doctorate,36663,17141,NCES Digest 2022 table 325.60
+2000,2000-01,Education,Bachelor's,105458,80878,NCES Digest 2023 table 325.40
+2000,2000-01,Education,Master's,127829,97832,NCES Digest 2023 table 325.40
+2000,2000-01,Education,Doctorate,6284,4047,NCES Digest 2023 table 325.40
+2000,2000-01,Psychology,Bachelor's,73645,57060,NCES Digest 2022 table 325.80
+2000,2000-01,Psychology,Master's,16539,12647,NCES Digest 2022 table 325.80
+2000,2000-01,Psychology,Doctorate,5091,3493,NCES Digest 2022 table 325.80
+2000,2000-01,Mathematics,Bachelor's,11171,5380,NCES Digest 2022 table 325.65
+2000,2000-01,Mathematics,Master's,3209,1352,NCES Digest 2022 table 325.65
+2000,2000-01,Mathematics,Doctorate,997,282,NCES Digest 2022 table 325.65
+2000,2000-01,Business,Bachelor's,263515,131240,NCES Digest 2022 table 325.25
+2000,2000-01,Business,Master's,115602,47131,NCES Digest 2022 table 325.25
+2000,2000-01,Business,Doctorate,1180,397,NCES Digest 2022 table 325.25
+2000,2000-01,Computer Science,Bachelor's,44142,12219,NCES Digest 2023 table 325.35
+2000,2000-01,Computer Science,Master's,16911,5716,NCES Digest 2023 table 325.35
+2000,2000-01,Computer Science,Doctorate,768,136,NCES Digest 2023 table 325.35
+2000,2000-01,Engineering,Bachelor's,72869,13380,NCES Digest 2022 table 325.45
+2000,2000-01,Engineering,Master's,27187,5846,NCES Digest 2022 table 325.45
+2000,2000-01,Engineering,Doctorate,5547,917,NCES Digest 2022 table 325.45
+2001,2001-02,All Majors,Bachelor's,1291900,742084,NCES Digest 2023 table 318.10
+2001,2001-02,All Majors,Master's,487313,284709,NCES Digest 2023 table 318.10
+2001,2001-02,All Majors,Doctorate,119663,56932,NCES Digest 2023 table 318.10
+2001,2001-02,Health,Bachelor's,72482,61677,NCES Digest 2022 table 325.60
+2001,2001-02,Health,Master's,43403,33876,NCES Digest 2022 table 325.60
+2001,2001-02,Health,Doctorate,37030,17992,NCES Digest 2022 table 325.60
+2001,2001-02,Education,Bachelor's,106295,82246,NCES Digest 2023 table 325.40
+2001,2001-02,Education,Master's,135189,103282,NCES Digest 2023 table 325.40
+2001,2001-02,Education,Doctorate,6549,4338,NCES Digest 2023 table 325.40
+2001,2001-02,Psychology,Bachelor's,76775,59491,NCES Digest 2022 table 325.80
+2001,2001-02,Psychology,Master's,16357,12543,NCES Digest 2022 table 325.80
+2001,2001-02,Psychology,Doctorate,4759,3256,NCES Digest 2022 table 325.80
+2001,2001-02,Mathematics,Bachelor's,11950,5617,NCES Digest 2022 table 325.65
+2001,2001-02,Mathematics,Master's,3350,1437,NCES Digest 2022 table 325.65
+2001,2001-02,Mathematics,Doctorate,923,265,NCES Digest 2022 table 325.65
+2001,2001-02,Business,Bachelor's,278217,139874,NCES Digest 2022 table 325.25
+2001,2001-02,Business,Master's,119725,49262,NCES Digest 2022 table 325.25
+2001,2001-02,Business,Doctorate,1156,410,NCES Digest 2022 table 325.25
+2001,2001-02,Computer Science,Bachelor's,50365,13903,NCES Digest 2023 table 325.35
+2001,2001-02,Computer Science,Master's,17173,5726,NCES Digest 2023 table 325.35
+2001,2001-02,Computer Science,Doctorate,752,171,NCES Digest 2023 table 325.35
+2001,2001-02,Engineering,Bachelor's,74588,14171,NCES Digest 2022 table 325.45
+2001,2001-02,Engineering,Master's,26987,5775,NCES Digest 2022 table 325.45
+2001,2001-02,Engineering,Doctorate,5181,896,NCES Digest 2022 table 325.45
+2002,2002-03,All Majors,Bachelor's,1348811,775553,NCES Digest 2023 table 318.10
+2002,2002-03,All Majors,Master's,518699,303527,NCES Digest 2023 table 318.10
+2002,2002-03,All Majors,Doctorate,121579,58849,NCES Digest 2023 table 318.10
+2002,2002-03,Health,Bachelor's,70832,60800,NCES Digest 2022 table 325.60
+2002,2002-03,Health,Master's,42581,33360,NCES Digest 2022 table 325.60
+2002,2002-03,Health,Doctorate,37314,18572,NCES Digest 2022 table 325.60
+2002,2002-03,Education,Bachelor's,105845,83241,NCES Digest 2023 table 325.40
+2002,2002-03,Education,Master's,147883,113850,NCES Digest 2023 table 325.40
+2002,2002-03,Education,Doctorate,6832,4518,NCES Digest 2023 table 325.40
+2002,2002-03,Psychology,Bachelor's,78650,61136,NCES Digest 2022 table 325.80
+2002,2002-03,Psychology,Master's,17161,13322,NCES Digest 2022 table 325.80
+2002,2002-03,Psychology,Doctorate,4835,3352,NCES Digest 2022 table 325.80
+2002,2002-03,Mathematics,Bachelor's,12505,5721,NCES Digest 2022 table 325.65
+2002,2002-03,Mathematics,Master's,3620,1624,NCES Digest 2022 table 325.65
+2002,2002-03,Mathematics,Doctorate,1007,273,NCES Digest 2022 table 325.65
+2002,2002-03,Business,Bachelor's,293391,148316,NCES Digest 2022 table 325.25
+2002,2002-03,Business,Master's,127685,52446,NCES Digest 2022 table 325.25
+2002,2002-03,Business,Doctorate,1252,432,NCES Digest 2022 table 325.25
+2002,2002-03,Computer Science,Bachelor's,57433,15483,NCES Digest 2023 table 325.35
+2002,2002-03,Computer Science,Master's,19509,6242,NCES Digest 2023 table 325.35
+2002,2002-03,Computer Science,Doctorate,816,168,NCES Digest 2023 table 325.35
+2002,2002-03,Engineering,Bachelor's,77231,14410,NCES Digest 2022 table 325.45
+2002,2002-03,Engineering,Master's,30583,6486,NCES Digest 2022 table 325.45
+2002,2002-03,Engineering,Doctorate,5252,899,NCES Digest 2022 table 325.45
+2003,2003-04,All Majors,Bachelor's,1399760,804192,NCES Digest 2023 table 318.10
+2003,2003-04,All Majors,Master's,564606,331436,NCES Digest 2023 table 318.10
+2003,2003-04,All Majors,Doctorate,126325,62280,NCES Digest 2023 table 318.10
+2003,2003-04,Health,Bachelor's,73429,63504,NCES Digest 2022 table 325.60
+2003,2003-04,Health,Master's,44728,35155,NCES Digest 2022 table 325.60
+2003,2003-04,Health,Doctorate,39503,20553,NCES Digest 2022 table 325.60
+2003,2003-04,Education,Bachelor's,106278,83476,NCES Digest 2023 table 325.40
+2003,2003-04,Education,Master's,162345,124502,NCES Digest 2023 table 325.40
+2003,2003-04,Education,Doctorate,7088,4685,NCES Digest 2023 table 325.40
+2003,2003-04,Psychology,Bachelor's,82098,63905,NCES Digest 2022 table 325.80
+2003,2003-04,Psychology,Master's,17898,14109,NCES Digest 2022 table 325.80
+2003,2003-04,Psychology,Doctorate,4827,3331,NCES Digest 2022 table 325.80
+2003,2003-04,Mathematics,Bachelor's,13327,6124,NCES Digest 2022 table 325.65
+2003,2003-04,Mathematics,Master's,4191,1889,NCES Digest 2022 table 325.65
+2003,2003-04,Mathematics,Doctorate,1060,298,NCES Digest 2022 table 325.65
+2003,2003-04,Business,Bachelor's,307149,154636,NCES Digest 2022 table 325.25
+2003,2003-04,Business,Master's,139347,58489,NCES Digest 2022 table 325.25
+2003,2003-04,Business,Doctorate,1481,521,NCES Digest 2022 table 325.25
+2003,2003-04,Computer Science,Bachelor's,59488,14903,NCES Digest 2023 table 325.35
+2003,2003-04,Computer Science,Master's,20143,6275,NCES Digest 2023 table 325.35
+2003,2003-04,Computer Science,Doctorate,909,200,NCES Digest 2023 table 325.35
+2003,2003-04,Engineering,Bachelor's,78079,14678,NCES Digest 2022 table 325.45
+2003,2003-04,Engineering,Master's,35053,7492,NCES Digest 2022 table 325.45
+2003,2003-04,Engineering,Doctorate,5859,1038,NCES Digest 2022 table 325.45
+2004,2004-05,All Majors,Bachelor's,1439848,826665,NCES Digest 2023 table 318.10
+2004,2004-05,All Majors,Master's,580562,343206,NCES Digest 2023 table 318.10
+2004,2004-05,All Majors,Doctorate,134271,67040,NCES Digest 2023 table 318.10
+2004,2004-05,Health,Bachelor's,80281,69479,NCES Digest 2022 table 325.60
+2004,2004-05,Health,Master's,46491,36753,NCES Digest 2022 table 325.60
+2004,2004-05,Health,Doctorate,41713,22659,NCES Digest 2022 table 325.60
+2004,2004-05,Education,Bachelor's,105451,82938,NCES Digest 2023 table 325.40
+2004,2004-05,Education,Master's,167490,128627,NCES Digest 2023 table 325.40
+2004,2004-05,Education,Doctorate,7681,5124,NCES Digest 2023 table 325.40
+2004,2004-05,Psychology,Bachelor's,85614,66614,NCES Digest 2022 table 325.80
+2004,2004-05,Psychology,Master's,18830,14930,NCES Digest 2022 table 325.80
+2004,2004-05,Psychology,Doctorate,5106,3640,NCES Digest 2022 table 325.80
+2004,2004-05,Mathematics,Bachelor's,14351,6414,NCES Digest 2022 table 325.65
+2004,2004-05,Mathematics,Master's,4477,1952,NCES Digest 2022 table 325.65
+2004,2004-05,Mathematics,Doctorate,1176,335,NCES Digest 2022 table 325.65
+2004,2004-05,Business,Bachelor's,311574,155634,NCES Digest 2022 table 325.25
+2004,2004-05,Business,Master's,142617,60466,NCES Digest 2022 table 325.25
+2004,2004-05,Business,Doctorate,1498,597,NCES Digest 2022 table 325.25
+2004,2004-05,Computer Science,Bachelor's,54111,11986,NCES Digest 2023 table 325.35
+2004,2004-05,Computer Science,Master's,18416,5280,NCES Digest 2023 table 325.35
+2004,2004-05,Computer Science,Doctorate,1119,214,NCES Digest 2023 table 325.35
+2004,2004-05,Engineering,Bachelor's,79544,14511,NCES Digest 2022 table 325.45
+2004,2004-05,Engineering,Master's,34988,7939,NCES Digest 2022 table 325.45
+2004,2004-05,Engineering,Doctorate,6467,1204,NCES Digest 2022 table 325.45
+2005,2005-06,All Majors,Bachelor's,1485104,854602,NCES Digest 2023 table 318.10
+2005,2005-06,All Majors,Master's,599862,358161,NCES Digest 2023 table 318.10
+2005,2005-06,All Majors,Doctorate,138056,69144,NCES Digest 2023 table 318.10
+2005,2005-06,Health,Bachelor's,91528,78716,NCES Digest 2022 table 325.60
+2005,2005-06,Health,Master's,51045,40559,NCES Digest 2022 table 325.60
+2005,2005-06,Health,Doctorate,43071,24092,NCES Digest 2022 table 325.60
+2005,2005-06,Education,Bachelor's,107235,84788,NCES Digest 2023 table 325.40
+2005,2005-06,Education,Master's,174622,133921,NCES Digest 2023 table 325.40
+2005,2005-06,Education,Doctorate,7584,4920,NCES Digest 2023 table 325.40
+2005,2005-06,Psychology,Bachelor's,88132,68267,NCES Digest 2022 table 325.80
+2005,2005-06,Psychology,Master's,19775,15696,NCES Digest 2022 table 325.80
+2005,2005-06,Psychology,Doctorate,4921,3574,NCES Digest 2022 table 325.80
+2005,2005-06,Mathematics,Bachelor's,14760,6649,NCES Digest 2022 table 325.65
+2005,2005-06,Mathematics,Master's,4729,2017,NCES Digest 2022 table 325.65
+2005,2005-06,Mathematics,Doctorate,1293,382,NCES Digest 2022 table 325.65
+2005,2005-06,Business,Bachelor's,318043,158359,NCES Digest 2022 table 325.25
+2005,2005-06,Business,Master's,146396,62849,NCES Digest 2022 table 325.25
+2005,2005-06,Business,Doctorate,1711,662,NCES Digest 2022 table 325.25
+2005,2005-06,Computer Science,Bachelor's,47702,9797,NCES Digest 2023 table 325.35
+2005,2005-06,Computer Science,Master's,17195,4616,NCES Digest 2023 table 325.35
+2005,2005-06,Computer Science,Doctorate,1416,307,NCES Digest 2023 table 325.35
+2005,2005-06,Engineering,Bachelor's,81406,14540,NCES Digest 2022 table 325.45
+2005,2005-06,Engineering,Master's,33386,7821,NCES Digest 2022 table 325.45
+2005,2005-06,Engineering,Doctorate,7318,1470,NCES Digest 2022 table 325.45
+2006,2006-07,All Majors,Bachelor's,1524729,874913,NCES Digest 2023 table 318.10
+2006,2006-07,All Majors,Master's,610703,368490,NCES Digest 2023 table 318.10
+2006,2006-07,All Majors,Doctorate,144694,73383,NCES Digest 2023 table 318.10
+2006,2006-07,Health,Bachelor's,101516,87238,NCES Digest 2022 table 325.60
+2006,2006-07,Health,Master's,54081,43601,NCES Digest 2022 table 325.60
+2006,2006-07,Health,Doctorate,46216,26373,NCES Digest 2022 table 325.60
+2006,2006-07,Education,Bachelor's,105683,83149,NCES Digest 2023 table 325.40
+2006,2006-07,Education,Master's,176583,136417,NCES Digest 2023 table 325.40
+2006,2006-07,Education,Doctorate,8261,5580,NCES Digest 2023 table 325.40
+2006,2006-07,Psychology,Bachelor's,90073,69737,NCES Digest 2022 table 325.80
+2006,2006-07,Psychology,Master's,21096,16823,NCES Digest 2022 table 325.80
+2006,2006-07,Psychology,Doctorate,5156,3773,NCES Digest 2022 table 325.80
+2006,2006-07,Mathematics,Bachelor's,14958,6594,NCES Digest 2022 table 325.65
+2006,2006-07,Mathematics,Master's,4884,2025,NCES Digest 2022 table 325.65
+2006,2006-07,Mathematics,Doctorate,1351,402,NCES Digest 2022 table 325.65
+2006,2006-07,Business,Bachelor's,327850,161306,NCES Digest 2022 table 325.25
+2006,2006-07,Business,Master's,150213,66097,NCES Digest 2022 table 325.25
+2006,2006-07,Business,Doctorate,2029,841,NCES Digest 2022 table 325.25
+2006,2006-07,Computer Science,Bachelor's,42164,7826,NCES Digest 2023 table 325.35
+2006,2006-07,Computer Science,Master's,16232,4247,NCES Digest 2023 table 325.35
+2006,2006-07,Computer Science,Doctorate,1595,328,NCES Digest 2023 table 325.35
+2006,2006-07,Engineering,Bachelor's,81868,13775,NCES Digest 2022 table 325.45
+2006,2006-07,Engineering,Master's,31990,7243,NCES Digest 2022 table 325.45
+2006,2006-07,Engineering,Doctorate,7928,1643,NCES Digest 2022 table 325.45
+2007,2007-08,All Majors,Bachelor's,1563734,895550,NCES Digest 2023 table 318.10
+2007,2007-08,All Majors,Master's,630844,380641,NCES Digest 2023 table 318.10
+2007,2007-08,All Majors,Doctorate,149190,75850,NCES Digest 2023 table 318.10
+2007,2007-08,Health,Bachelor's,111133,94899,NCES Digest 2022 table 325.60
+2007,2007-08,Health,Master's,57636,46823,NCES Digest 2022 table 325.60
+2007,2007-08,Health,Doctorate,48869,27998,NCES Digest 2022 table 325.60
+2007,2007-08,Education,Bachelor's,102849,80969,NCES Digest 2023 table 325.40
+2007,2007-08,Education,Master's,175880,135829,NCES Digest 2023 table 325.40
+2007,2007-08,Education,Doctorate,8496,5723,NCES Digest 2023 table 325.40
+2007,2007-08,Psychology,Bachelor's,92562,71371,NCES Digest 2022 table 325.80
+2007,2007-08,Psychology,Master's,21420,17066,NCES Digest 2022 table 325.80
+2007,2007-08,Psychology,Doctorate,5296,3856,NCES Digest 2022 table 325.80
+2007,2007-08,Mathematics,Bachelor's,15169,6691,NCES Digest 2022 table 325.65
+2007,2007-08,Mathematics,Master's,4993,2127,NCES Digest 2022 table 325.65
+2007,2007-08,Mathematics,Doctorate,1360,422,NCES Digest 2022 table 325.65
+2007,2007-08,Business,Bachelor's,335495,164434,NCES Digest 2022 table 325.25
+2007,2007-08,Business,Master's,155804,69523,NCES Digest 2022 table 325.25
+2007,2007-08,Business,Doctorate,2084,834,NCES Digest 2022 table 325.25
+2007,2007-08,Computer Science,Bachelor's,38523,6792,NCES Digest 2023 table 325.35
+2007,2007-08,Computer Science,Master's,17096,4580,NCES Digest 2023 table 325.35
+2007,2007-08,Computer Science,Doctorate,1697,375,NCES Digest 2023 table 325.35
+2007,2007-08,Engineering,Bachelor's,83682,14078,NCES Digest 2022 table 325.45
+2007,2007-08,Engineering,Master's,34443,7966,NCES Digest 2022 table 325.45
+2007,2007-08,Engineering,Doctorate,7984,1715,NCES Digest 2022 table 325.45
+2008,2008-09,All Majors,Bachelor's,1601399,915977,NCES Digest 2023 table 318.10
+2008,2008-09,All Majors,Master's,662082,398567,NCES Digest 2023 table 318.10
+2008,2008-09,All Majors,Doctorate,154564,78890,NCES Digest 2023 table 318.10
+2008,2008-09,Health,Bachelor's,120034,102303,NCES Digest 2022 table 325.60
+2008,2008-09,Health,Master's,62396,50633,NCES Digest 2022 table 325.60
+2008,2008-09,Health,Doctorate,52182,30124,NCES Digest 2022 table 325.60
+2008,2008-09,Education,Bachelor's,101716,80553,NCES Digest 2023 table 325.40
+2008,2008-09,Education,Master's,178538,138226,NCES Digest 2023 table 325.40
+2008,2008-09,Education,Doctorate,9028,6072,NCES Digest 2023 table 325.40
+2008,2008-09,Psychology,Bachelor's,94273,72783,NCES Digest 2022 table 325.80
+2008,2008-09,Psychology,Master's,23415,18626,NCES Digest 2022 table 325.80
+2008,2008-09,Psychology,Doctorate,5477,3999,NCES Digest 2022 table 325.80
+2008,2008-09,Mathematics,Bachelor's,15507,6706,NCES Digest 2022 table 325.65
+2008,2008-09,Mathematics,Master's,5211,2147,NCES Digest 2022 table 325.65
+2008,2008-09,Mathematics,Doctorate,1535,476,NCES Digest 2022 table 325.65
+2008,2008-09,Business,Bachelor's,348056,170132,NCES Digest 2022 table 325.25
+2008,2008-09,Business,Master's,168404,76413,NCES Digest 2022 table 325.25
+2008,2008-09,Business,Doctorate,2123,821,NCES Digest 2022 table 325.25
+2008,2008-09,Computer Science,Bachelor's,37992,6779,NCES Digest 2023 table 325.35
+2008,2008-09,Computer Science,Master's,17907,4844,NCES Digest 2023 table 325.35
+2008,2008-09,Computer Science,Doctorate,1580,354,NCES Digest 2023 table 325.35
+2008,2008-09,Engineering,Bachelor's,84404,13900,NCES Digest 2022 table 325.45
+2008,2008-09,Engineering,Master's,38008,8550,NCES Digest 2022 table 325.45
+2008,2008-09,Engineering,Doctorate,7803,1680,NCES Digest 2022 table 325.45
+2009,2009-10,All Majors,Bachelor's,1649919,943259,NCES Digest 2023 table 318.10
+2009,2009-10,All Majors,Master's,693313,417996,NCES Digest 2023 table 318.10
+2009,2009-10,All Majors,Doctorate,158590,81980,NCES Digest 2023 table 318.10
+2009,2009-10,Health,Bachelor's,129143,109898,NCES Digest 2022 table 325.60
+2009,2009-10,Health,Master's,68882,56084,NCES Digest 2022 table 325.60
+2009,2009-10,Health,Doctorate,55061,31748,NCES Digest 2022 table 325.60
+2009,2009-10,Education,Bachelor's,101287,80548,NCES Digest 2023 table 325.40
+2009,2009-10,Education,Master's,182165,140881,NCES Digest 2023 table 325.40
+2009,2009-10,Education,Doctorate,9237,6214,NCES Digest 2023 table 325.40
+2009,2009-10,Psychology,Bachelor's,97215,74953,NCES Digest 2022 table 325.80
+2009,2009-10,Psychology,Master's,23763,18964,NCES Digest 2022 table 325.80
+2009,2009-10,Psychology,Doctorate,5540,4062,NCES Digest 2022 table 325.80
+2009,2009-10,Mathematics,Bachelor's,16029,6942,NCES Digest 2022 table 325.65
+2009,2009-10,Mathematics,Master's,5639,2261,NCES Digest 2022 table 325.65
+2009,2009-10,Mathematics,Doctorate,1596,478,NCES Digest 2022 table 325.65
+2009,2009-10,Business,Bachelor's,358119,174847,NCES Digest 2022 table 325.25
+2009,2009-10,Business,Master's,177748,81006,NCES Digest 2022 table 325.25
+2009,2009-10,Business,Doctorate,2249,911,NCES Digest 2022 table 325.25
+2009,2009-10,Computer Science,Bachelor's,39593,7179,NCES Digest 2023 table 325.35
+2009,2009-10,Computer Science,Master's,17955,4936,NCES Digest 2023 table 325.35
+2009,2009-10,Computer Science,Doctorate,1599,349,NCES Digest 2023 table 325.35
+2009,2009-10,Engineering,Bachelor's,88735,14897,NCES Digest 2022 table 325.45
+2009,2009-10,Engineering,Master's,39391,8837,NCES Digest 2022 table 325.45
+2009,2009-10,Engineering,Doctorate,7773,1787,NCES Digest 2022 table 325.45
+2010,2010-11,All Majors,Bachelor's,1716053,981894,NCES Digest 2023 table 318.10
+2010,2010-11,All Majors,Master's,730922,439242,NCES Digest 2023 table 318.10
+2010,2010-11,All Majors,Doctorate,163827,84155,NCES Digest 2023 table 318.10
+2010,2010-11,Health,Bachelor's,142890,121422,NCES Digest 2022 table 325.60
+2010,2010-11,Health,Master's,75313,61384,NCES Digest 2022 table 325.60
+2010,2010-11,Health,Doctorate,57439,32711,NCES Digest 2022 table 325.60
+2010,2010-11,Education,Bachelor's,104008,82802,NCES Digest 2023 table 325.40
+2010,2010-11,Education,Master's,185127,143084,NCES Digest 2023 table 325.40
+2010,2010-11,Education,Doctorate,9642,6572,NCES Digest 2023 table 325.40
+2010,2010-11,Psychology,Bachelor's,100906,77676,NCES Digest 2022 table 325.80
+2010,2010-11,Psychology,Master's,25062,19935,NCES Digest 2022 table 325.80
+2010,2010-11,Psychology,Doctorate,5851,4370,NCES Digest 2022 table 325.80
+2010,2010-11,Mathematics,Bachelor's,17182,7400,NCES Digest 2022 table 325.65
+2010,2010-11,Mathematics,Master's,5866,2407,NCES Digest 2022 table 325.65
+2010,2010-11,Mathematics,Doctorate,1586,454,NCES Digest 2022 table 325.65
+2010,2010-11,Business,Bachelor's,365133,178017,NCES Digest 2022 table 325.25
+2010,2010-11,Business,Master's,187178,85738,NCES Digest 2022 table 325.25
+2010,2010-11,Business,Doctorate,2286,929,NCES Digest 2022 table 325.25
+2010,2010-11,Computer Science,Bachelor's,43066,7589,NCES Digest 2023 table 325.35
+2010,2010-11,Computer Science,Master's,19516,5506,NCES Digest 2023 table 325.35
+2010,2010-11,Computer Science,Doctorate,1588,321,NCES Digest 2023 table 325.35
+2010,2010-11,Engineering,Bachelor's,93097,16017,NCES Digest 2022 table 325.45
+2010,2010-11,Engineering,Master's,43179,9807,NCES Digest 2022 table 325.45
+2010,2010-11,Engineering,Doctorate,8425,1877,NCES Digest 2022 table 325.45
+2011,2011-12,All Majors,Bachelor's,1792163,1026391,NCES Digest 2023 table 318.10
+2011,2011-12,All Majors,Master's,755967,453483,NCES Digest 2023 table 318.10
+2011,2011-12,All Majors,Doctorate,170217,87547,NCES Digest 2023 table 318.10
+2011,2011-12,Health,Bachelor's,163018,138187,NCES Digest 2022 table 325.60
+2011,2011-12,Health,Master's,84123,68525,NCES Digest 2022 table 325.60
+2011,2011-12,Health,Doctorate,59245,33843,NCES Digest 2022 table 325.60
+2011,2011-12,Education,Bachelor's,105656,83942,NCES Digest 2023 table 325.40
+2011,2011-12,Education,Master's,179047,137683,NCES Digest 2023 table 325.40
+2011,2011-12,Education,Doctorate,10118,6856,NCES Digest 2023 table 325.40
+2011,2011-12,Psychology,Bachelor's,109099,83679,NCES Digest 2022 table 325.80
+2011,2011-12,Psychology,Master's,27052,21570,NCES Digest 2022 table 325.80
+2011,2011-12,Psychology,Doctorate,5936,4411,NCES Digest 2022 table 325.80
+2011,2011-12,Mathematics,Bachelor's,18841,8119,NCES Digest 2022 table 325.65
+2011,2011-12,Mathematics,Master's,6246,2551,NCES Digest 2022 table 325.65
+2011,2011-12,Mathematics,Doctorate,1669,471,NCES Digest 2022 table 325.65
+2011,2011-12,Business,Bachelor's,367235,177055,NCES Digest 2022 table 325.25
+2011,2011-12,Business,Master's,191606,88356,NCES Digest 2022 table 325.25
+2011,2011-12,Business,Doctorate,2538,1077,NCES Digest 2022 table 325.25
+2011,2011-12,Computer Science,Bachelor's,47406,8610,NCES Digest 2023 table 325.35
+2011,2011-12,Computer Science,Master's,20925,5793,NCES Digest 2023 table 325.35
+2011,2011-12,Computer Science,Doctorate,1698,366,NCES Digest 2023 table 325.35
+2011,2011-12,Engineering,Bachelor's,98654,17290,NCES Digest 2022 table 325.45
+2011,2011-12,Engineering,Master's,45116,10404,NCES Digest 2022 table 325.45
+2011,2011-12,Engineering,Doctorate,8856,2018,NCES Digest 2022 table 325.45
+2012,2012-13,All Majors,Bachelor's,1840381,1052973,NCES Digest 2023 table 318.10
+2012,2012-13,All Majors,Master's,751718,450166,NCES Digest 2023 table 318.10
+2012,2012-13,All Majors,Doctorate,175026,89946,NCES Digest 2023 table 318.10
+2012,2012-13,Health,Bachelor's,180437,152334,NCES Digest 2022 table 325.60
+2012,2012-13,Health,Master's,90668,74024,NCES Digest 2022 table 325.60
+2012,2012-13,Health,Doctorate,61339,35160,NCES Digest 2022 table 325.60
+2012,2012-13,Education,Bachelor's,104698,82874,NCES Digest 2023 table 325.40
+2012,2012-13,Education,Master's,164652,126836,NCES Digest 2023 table 325.40
+2012,2012-13,Education,Doctorate,10572,7154,NCES Digest 2023 table 325.40
+2012,2012-13,Psychology,Bachelor's,114446,87632,NCES Digest 2022 table 325.80
+2012,2012-13,Psychology,Master's,27787,22072,NCES Digest 2022 table 325.80
+2012,2012-13,Psychology,Doctorate,6326,4698,NCES Digest 2022 table 325.80
+2012,2012-13,Mathematics,Bachelor's,20449,8850,NCES Digest 2022 table 325.65
+2012,2012-13,Mathematics,Master's,6957,2779,NCES Digest 2022 table 325.65
+2012,2012-13,Mathematics,Doctorate,1823,531,NCES Digest 2022 table 325.65
+2012,2012-13,Business,Bachelor's,360887,173044,NCES Digest 2022 table 325.25
+2012,2012-13,Business,Master's,188617,87018,NCES Digest 2022 table 325.25
+2012,2012-13,Business,Doctorate,2828,1223,NCES Digest 2022 table 325.25
+2012,2012-13,Computer Science,Bachelor's,50961,9087,NCES Digest 2023 table 325.35
+2012,2012-13,Computer Science,Master's,22782,6243,NCES Digest 2023 table 325.35
+2012,2012-13,Computer Science,Doctorate,1834,354,NCES Digest 2023 table 325.35
+2012,2012-13,Engineering,Bachelor's,102997,18352,NCES Digest 2022 table 325.45
+2012,2012-13,Engineering,Master's,45328,10832,NCES Digest 2022 table 325.45
+2012,2012-13,Engineering,Doctorate,9467,2162,NCES Digest 2022 table 325.45
+2013,2013-14,All Majors,Bachelor's,1870150,1068245,NCES Digest 2023 table 318.10
+2013,2013-14,All Majors,Master's,754582,451736,NCES Digest 2023 table 318.10
+2013,2013-14,All Majors,Doctorate,177587,92002,NCES Digest 2023 table 318.10
+2013,2013-14,Health,Bachelor's,197949,167123,NCES Digest 2022 table 325.60
+2013,2013-14,Health,Master's,96934,79329,NCES Digest 2022 table 325.60
+2013,2013-14,Health,Doctorate,64339,36974,NCES Digest 2022 table 325.60
+2013,2013-14,Education,Bachelor's,98838,78481,NCES Digest 2023 table 325.40
+2013,2013-14,Education,Master's,154655,118681,NCES Digest 2023 table 325.40
+2013,2013-14,Education,Doctorate,10929,7465,NCES Digest 2023 table 325.40
+2013,2013-14,Psychology,Bachelor's,117312,90006,NCES Digest 2022 table 325.80
+2013,2013-14,Psychology,Master's,27926,22197,NCES Digest 2022 table 325.80
+2013,2013-14,Psychology,Doctorate,6634,4954,NCES Digest 2022 table 325.80
+2013,2013-14,Mathematics,Bachelor's,20987,9017,NCES Digest 2022 table 325.65
+2013,2013-14,Mathematics,Master's,7273,3017,NCES Digest 2022 table 325.65
+2013,2013-14,Mathematics,Doctorate,1863,538,NCES Digest 2022 table 325.65
+2013,2013-14,Business,Bachelor's,358132,169664,NCES Digest 2022 table 325.25
+2013,2013-14,Business,Master's,189364,88303,NCES Digest 2022 table 325.25
+2013,2013-14,Business,Doctorate,3039,1317,NCES Digest 2022 table 325.25
+2013,2013-14,Computer Science,Bachelor's,55271,9951,NCES Digest 2023 table 325.35
+2013,2013-14,Computer Science,Master's,24514,7042,NCES Digest 2023 table 325.35
+2013,2013-14,Computer Science,Doctorate,1982,416,NCES Digest 2023 table 325.35
+2013,2013-14,Engineering,Bachelor's,108976,20035,NCES Digest 2022 table 325.45
+2013,2013-14,Engineering,Master's,47343,11552,NCES Digest 2022 table 325.45
+2013,2013-14,Engineering,Doctorate,10117,2297,NCES Digest 2022 table 325.45
+2014,2014-15,All Majors,Bachelor's,1894969,1082276,NCES Digest 2023 table 318.10
+2014,2014-15,All Majors,Master's,758804,452189,NCES Digest 2023 table 318.10
+2014,2014-15,All Majors,Doctorate,178548,93626,NCES Digest 2023 table 318.10
+2014,2014-15,Health,Bachelor's,215478,181927,NCES Digest 2022 table 325.60
+2014,2014-15,Health,Master's,102584,83955,NCES Digest 2022 table 325.60
+2014,2014-15,Health,Doctorate,67695,39044,NCES Digest 2022 table 325.60
+2014,2014-15,Education,Bachelor's,91596,73129,NCES Digest 2023 table 325.40
+2014,2014-15,Education,Master's,146581,112618,NCES Digest 2023 table 325.40
+2014,2014-15,Education,Doctorate,11772,7934,NCES Digest 2023 table 325.40
+2014,2014-15,Psychology,Bachelor's,117573,90770,NCES Digest 2022 table 325.80
+2014,2014-15,Psychology,Master's,26772,21234,NCES Digest 2022 table 325.80
+2014,2014-15,Psychology,Doctorate,6583,4959,NCES Digest 2022 table 325.80
+2014,2014-15,Mathematics,Bachelor's,21854,9392,NCES Digest 2022 table 325.65
+2014,2014-15,Mathematics,Master's,7589,3081,NCES Digest 2022 table 325.65
+2014,2014-15,Mathematics,Doctorate,1801,503,NCES Digest 2022 table 325.65
+2014,2014-15,Business,Bachelor's,363741,172453,NCES Digest 2022 table 325.25
+2014,2014-15,Business,Master's,185236,86643,NCES Digest 2022 table 325.25
+2014,2014-15,Business,Doctorate,3116,1400,NCES Digest 2022 table 325.25
+2014,2014-15,Computer Science,Bachelor's,59586,10742,NCES Digest 2023 table 325.35
+2014,2014-15,Computer Science,Master's,31475,9582,NCES Digest 2023 table 325.35
+2014,2014-15,Computer Science,Doctorate,1998,450,NCES Digest 2023 table 325.35
+2014,2014-15,Engineering,Bachelor's,115105,21564,NCES Digest 2022 table 325.45
+2014,2014-15,Engineering,Master's,51441,12988,NCES Digest 2022 table 325.45
+2014,2014-15,Engineering,Doctorate,10362,2404,NCES Digest 2022 table 325.45
+2015,2015-16,All Majors,Bachelor's,1920750,1099004,NCES Digest 2023 table 318.10
+2015,2015-16,All Majors,Master's,785757,465183,NCES Digest 2023 table 318.10
+2015,2015-16,All Majors,Doctorate,178134,93894,NCES Digest 2023 table 318.10
+2015,2015-16,Health,Bachelor's,228075,191916,NCES Digest 2022 table 325.60
+2015,2015-16,Health,Master's,109846,89570,NCES Digest 2022 table 325.60
+2015,2015-16,Health,Doctorate,70380,40708,NCES Digest 2022 table 325.60
+2015,2015-16,Education,Bachelor's,87221,69792,NCES Digest 2023 table 325.40
+2015,2015-16,Education,Master's,145792,112001,NCES Digest 2023 table 325.40
+2015,2015-16,Education,Doctorate,11838,8145,NCES Digest 2023 table 325.40
+2015,2015-16,Psychology,Bachelor's,117447,91170,NCES Digest 2022 table 325.80
+2015,2015-16,Psychology,Master's,27645,22074,NCES Digest 2022 table 325.80
+2015,2015-16,Psychology,Doctorate,6540,4882,NCES Digest 2022 table 325.80
+2015,2015-16,Mathematics,Bachelor's,22778,9688,NCES Digest 2022 table 325.65
+2015,2015-16,Mathematics,Master's,8451,3527,NCES Digest 2022 table 325.65
+2015,2015-16,Mathematics,Doctorate,1855,531,NCES Digest 2022 table 325.65
+2015,2015-16,Business,Bachelor's,371690,175381,NCES Digest 2022 table 325.25
+2015,2015-16,Business,Master's,186835,87347,NCES Digest 2022 table 325.25
+2015,2015-16,Business,Doctorate,3325,1392,NCES Digest 2022 table 325.25
+2015,2015-16,Computer Science,Bachelor's,64402,12072,NCES Digest 2023 table 325.35
+2015,2015-16,Computer Science,Master's,40130,12342,NCES Digest 2023 table 325.35
+2015,2015-16,Computer Science,Doctorate,1989,398,NCES Digest 2023 table 325.35
+2015,2015-16,Engineering,Bachelor's,123948,24380,NCES Digest 2022 table 325.45
+2015,2015-16,Engineering,Master's,57713,14515,NCES Digest 2022 table 325.45
+2015,2015-16,Engineering,Doctorate,10398,2438,NCES Digest 2022 table 325.45
+2016,2016-17,All Majors,Bachelor's,1956114,1120093,NCES Digest 2023 table 318.10
+2016,2016-17,All Majors,Master's,804542,477685,NCES Digest 2023 table 318.10
+2016,2016-17,All Majors,Doctorate,181357,96708,NCES Digest 2023 table 318.10
+2016,2016-17,Health,Bachelor's,236931,199317,NCES Digest 2022 table 325.60
+2016,2016-17,Health,Master's,118712,96834,NCES Digest 2022 table 325.60
+2016,2016-17,Health,Doctorate,74454,43305,NCES Digest 2022 table 325.60
+2016,2016-17,Education,Bachelor's,85130,69063,NCES Digest 2023 table 325.40
+2016,2016-17,Education,Master's,145624,112461,NCES Digest 2023 table 325.40
+2016,2016-17,Education,Doctorate,12692,8677,NCES Digest 2023 table 325.40
+2016,2016-17,Psychology,Bachelor's,116859,91339,NCES Digest 2022 table 325.80
+2016,2016-17,Psychology,Master's,27539,21953,NCES Digest 2022 table 325.80
+2016,2016-17,Psychology,Doctorate,6702,5011,NCES Digest 2022 table 325.80
+2016,2016-17,Mathematics,Bachelor's,24075,10072,NCES Digest 2022 table 325.65
+2016,2016-17,Mathematics,Master's,9082,3969,NCES Digest 2022 table 325.65
+2016,2016-17,Mathematics,Doctorate,1925,522,NCES Digest 2022 table 325.65
+2016,2016-17,Business,Bachelor's,381109,179385,NCES Digest 2022 table 325.25
+2016,2016-17,Business,Master's,187412,88637,NCES Digest 2022 table 325.25
+2016,2016-17,Business,Doctorate,3328,1475,NCES Digest 2022 table 325.25
+2016,2016-17,Computer Science,Bachelor's,71416,13653,NCES Digest 2023 table 325.35
+2016,2016-17,Computer Science,Master's,46553,14381,NCES Digest 2023 table 325.35
+2016,2016-17,Computer Science,Doctorate,1982,444,NCES Digest 2023 table 325.35
+2016,2016-17,Engineering,Bachelor's,133790,27231,NCES Digest 2022 table 325.45
+2016,2016-17,Engineering,Master's,60229,15023,NCES Digest 2022 table 325.45
+2016,2016-17,Engineering,Doctorate,10523,2496,NCES Digest 2022 table 325.45
+2017,2017-18,All Majors,Bachelor's,1980665,1135686,NCES Digest 2023 table 318.10
+2017,2017-18,All Majors,Master's,820242,493335,NCES Digest 2023 table 318.10
+2017,2017-18,All Majors,Doctorate,183734,98345,NCES Digest 2023 table 318.10
+2017,2017-18,Health,Bachelor's,243876,205987,NCES Digest 2022 table 325.60
+2017,2017-18,Health,Master's,124673,102033,NCES Digest 2022 table 325.60
+2017,2017-18,Health,Doctorate,76672,45026,NCES Digest 2022 table 325.60
+2017,2017-18,Education,Bachelor's,82599,67433,NCES Digest 2023 table 325.40
+2017,2017-18,Education,Master's,146368,113497,NCES Digest 2023 table 325.40
+2017,2017-18,Education,Doctorate,12780,8668,NCES Digest 2023 table 325.40
+2017,2017-18,Psychology,Bachelor's,116436,91857,NCES Digest 2022 table 325.80
+2017,2017-18,Psychology,Master's,27918,22387,NCES Digest 2022 table 325.80
+2017,2017-18,Psychology,Doctorate,6275,4626,NCES Digest 2022 table 325.80
+2017,2017-18,Mathematics,Bachelor's,25253,10714,NCES Digest 2022 table 325.65
+2017,2017-18,Mathematics,Master's,10443,4484,NCES Digest 2022 table 325.65
+2017,2017-18,Mathematics,Doctorate,2010,562,NCES Digest 2022 table 325.65
+2017,2017-18,Business,Bachelor's,386240,181375,NCES Digest 2022 table 325.25
+2017,2017-18,Business,Master's,192191,92322,NCES Digest 2022 table 325.25
+2017,2017-18,Business,Doctorate,3338,1412,NCES Digest 2022 table 325.25
+2017,2017-18,Computer Science,Bachelor's,79597,15894,NCES Digest 2023 table 325.35
+2017,2017-18,Computer Science,Master's,46468,15071,NCES Digest 2023 table 325.35
+2017,2017-18,Computer Science,Doctorate,2017,437,NCES Digest 2023 table 325.35
+2017,2017-18,Engineering,Bachelor's,140681,29511,NCES Digest 2022 table 325.45
+2017,2017-18,Engineering,Master's,58969,15341,NCES Digest 2022 table 325.45
+2017,2017-18,Engineering,Doctorate,11029,2698,NCES Digest 2022 table 325.45
+2018,2018-19,All Majors,Bachelor's,2013086,1155479,NCES Digest 2023 table 318.10
+2018,2018-19,All Majors,Master's,833792,507591,NCES Digest 2023 table 318.10
+2018,2018-19,All Majors,Doctorate,187577,101806,NCES Digest 2023 table 318.10
+2018,2018-19,Health,Bachelor's,250618,211247,NCES Digest 2022 table 325.60
+2018,2018-19,Health,Master's,131135,107586,NCES Digest 2022 table 325.60
+2018,2018-19,Health,Doctorate,79446,47206,NCES Digest 2022 table 325.60
+2018,2018-19,Education,Bachelor's,83952,68882,NCES Digest 2023 table 325.40
+2018,2018-19,Education,Master's,146429,114325,NCES Digest 2023 table 325.40
+2018,2018-19,Education,Doctorate,13020,8885,NCES Digest 2023 table 325.40
+2018,2018-19,Psychology,Bachelor's,116550,92233,NCES Digest 2022 table 325.80
+2018,2018-19,Psychology,Master's,29136,23535,NCES Digest 2022 table 325.80
+2018,2018-19,Psychology,Doctorate,6215,4619,NCES Digest 2022 table 325.80
+2018,2018-19,Mathematics,Bachelor's,26155,11111,NCES Digest 2022 table 325.65
+2018,2018-19,Mathematics,Master's,11382,4782,NCES Digest 2022 table 325.65
+2018,2018-19,Mathematics,Doctorate,2003,593,NCES Digest 2022 table 325.65
+2018,2018-19,Business,Bachelor's,390490,182446,NCES Digest 2022 table 325.25
+2018,2018-19,Business,Master's,197074,95566,NCES Digest 2022 table 325.25
+2018,2018-19,Business,Doctorate,3640,1652,NCES Digest 2022 table 325.25
+2018,2018-19,Computer Science,Bachelor's,88638,18316,NCES Digest 2023 table 325.35
+2018,2018-19,Computer Science,Master's,45671,14998,NCES Digest 2023 table 325.35
+2018,2018-19,Computer Science,Doctorate,2224,508,NCES Digest 2023 table 325.35
+2018,2018-19,Engineering,Bachelor's,146312,31422,NCES Digest 2022 table 325.45
+2018,2018-19,Engineering,Master's,55933,14835,NCES Digest 2022 table 325.45
+2018,2018-19,Engineering,Doctorate,11351,2786,NCES Digest 2022 table 325.45
+2019,2019-20,All Majors,Bachelor's,2038682,1177298,NCES Digest 2023 table 318.10
+2019,2019-20,All Majors,Master's,843531,517820,NCES Digest 2023 table 318.10
+2019,2019-20,All Majors,Doctorate,190133,104913,NCES Digest 2023 table 318.10
+2019,2019-20,Health,Bachelor's,257327,217661,NCES Digest 2022 table 325.60
+2019,2019-20,Health,Master's,135317,111168,NCES Digest 2022 table 325.60
+2019,2019-20,Health,Doctorate,82466,49939,NCES Digest 2022 table 325.60
+2019,2019-20,Education,Bachelor's,85052,69861,NCES Digest 2023 table 325.40
+2019,2019-20,Education,Master's,146989,115275,NCES Digest 2023 table 325.40
+2019,2019-20,Education,Doctorate,13051,8959,NCES Digest 2023 table 325.40
+2019,2019-20,Psychology,Bachelor's,119989,95172,NCES Digest 2022 table 325.80
+2019,2019-20,Psychology,Master's,29750,23983,NCES Digest 2022 table 325.80
+2019,2019-20,Psychology,Doctorate,6327,4746,NCES Digest 2022 table 325.80
+2019,2019-20,Mathematics,Bachelor's,27227,11443,NCES Digest 2022 table 325.65
+2019,2019-20,Mathematics,Master's,12041,5079,NCES Digest 2022 table 325.65
+2019,2019-20,Mathematics,Doctorate,2021,586,NCES Digest 2022 table 325.65
+2019,2019-20,Business,Bachelor's,387881,180359,NCES Digest 2022 table 325.25
+2019,2019-20,Business,Master's,197443,97236,NCES Digest 2022 table 325.25
+2019,2019-20,Business,Doctorate,3443,1571,NCES Digest 2022 table 325.25
+2019,2019-20,Computer Science,Bachelor's,97054,20717,NCES Digest 2023 table 325.35
+2019,2019-20,Computer Science,Master's,51527,17128,NCES Digest 2023 table 325.35
+2019,2019-20,Computer Science,Doctorate,2415,547,NCES Digest 2023 table 325.35
+2019,2019-20,Engineering,Bachelor's,148125,33372,NCES Digest 2022 table 325.45
+2019,2019-20,Engineering,Master's,53496,14732,NCES Digest 2022 table 325.45
+2019,2019-20,Engineering,Doctorate,11287,2792,NCES Digest 2022 table 325.45
+2020,2020-21,All Majors,Bachelor's,2066463,1205666,NCES Digest 2023 table 318.10
+2020,2020-21,All Majors,Master's,866932,536205,NCES Digest 2023 table 318.10
+2020,2020-21,All Majors,Doctorate,194052,108689,NCES Digest 2023 table 318.10
+2020,2020-21,Health,Bachelor's,268018,227272,NCES Digest 2022 table 325.60
+2020,2020-21,Health,Master's,142025,117024,NCES Digest 2022 table 325.60
+2020,2020-21,Health,Doctorate,85581,52428,NCES Digest 2022 table 325.60
+2020,2020-21,Education,Bachelor's,89477,74070,NCES Digest 2023 table 325.40
+2020,2020-21,Education,Master's,153745,120914,NCES Digest 2023 table 325.40
+2020,2020-21,Education,Doctorate,13642,9512,NCES Digest 2023 table 325.40
+2020,2020-21,Psychology,Bachelor's,126944,101375,NCES Digest 2022 table 325.80
+2020,2020-21,Psychology,Master's,31776,25694,NCES Digest 2022 table 325.80
+2020,2020-21,Psychology,Doctorate,6363,4789,NCES Digest 2022 table 325.80
+2020,2020-21,Mathematics,Bachelor's,27092,11387,NCES Digest 2022 table 325.65
+2020,2020-21,Mathematics,Master's,12583,5208,NCES Digest 2022 table 325.65
+2020,2020-21,Mathematics,Doctorate,1958,546,NCES Digest 2022 table 325.65
+2020,2020-21,Business,Bachelor's,391375,182834,NCES Digest 2022 table 325.25
+2020,2020-21,Business,Master's,202334,99403,NCES Digest 2022 table 325.25
+2020,2020-21,Business,Doctorate,3711,1787,NCES Digest 2022 table 325.25
+2020,2020-21,Computer Science,Bachelor's,104883,22957,NCES Digest 2023 table 325.35
+2020,2020-21,Computer Science,Master's,54174,18286,NCES Digest 2023 table 325.35
+2020,2020-21,Computer Science,Doctorate,2573,650,NCES Digest 2023 table 325.35
+2020,2020-21,Engineering,Bachelor's,145041,33310,NCES Digest 2022 table 325.45
+2020,2020-21,Engineering,Master's,53632,15260,NCES Digest 2022 table 325.45
+2020,2020-21,Engineering,Doctorate,11095,2910,NCES Digest 2022 table 325.45
