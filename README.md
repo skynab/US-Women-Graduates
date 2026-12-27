@@ -4,6 +4,16 @@ An old college project (CS419 Introduction to Visualization, June 2013), updated
 percentage of U.S. bachelor's, master's and doctoral graduates who were women, in eight majors, from
 1970–71 to 2020–21.
 
+**[See the live charts](https://skynab.github.io/US-Women-Graduates/)**
+
+[![Line charts of women's share of computer science and all degrees since 1970, at three degree levels. Computer science bachelor's peak at 37.1% in 1983–84 and fall to 17.6% in 2010–11.](docs/screenshots/computer-science.png)](https://skynab.github.io/US-Women-Graduates/)
+
+*The rise and fall of women in computer science, one of the trends the page can show on its charts.*
+
+[![Heatmap of women's share of degrees in 17 majors and all majors combined, by year and degree level, from blue (mostly men) to red (mostly women).](docs/screenshots/parity-heatmap.png)](https://skynab.github.io/US-Women-Graduates/)
+
+*Which majors reached parity, and when: blue is mostly men, red is mostly women.*
+
 Click a major above the chart to hide or show it, switch between percentages and the number of women
 (log scale), and hover (or tab to the chart and use the arrow keys) to read every major's numbers for
 a year at all three degree levels. A second chart, "From bachelor's to doctorate", shows each major's
@@ -32,6 +42,7 @@ and CSV files, and a "How this was made" note on the original project and what c
 | `js/race.js` | The race and ethnicity trend chart and radars; it loads `data/race.csv` and `data/race-fields.csv` |
 | `data/race.csv`, `data/race-fields.csv` | Degrees by race/ethnicity and sex, over time and by major (generated) |
 | `css/style.css` | Styles |
+| `docs/screenshots/` | The screenshots in this README |
 | `data/graduates.csv` | The data the chart plots (generated; see below) |
 | `data/README.md` | Where the numbers come from, and how NCES's revisions affect them |
 | `data/raw/nces/` | Snapshots of the NCES tables the data is built from |
