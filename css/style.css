@@ -32,9 +32,12 @@ main {
 h1 {
   margin: 0;
   padding: 0.1em 0 0.45em;
-  font-size: clamp(2.25em, 6.5vw, 5em);
+  /* The title is about 17.4em wide, so 5vw keeps it on one line on screens about 670px wide and up;
+     on phones it wraps into two even lines. */
+  font-size: clamp(2.25em, 5vw, 4em);
   font-weight: normal;
   line-height: 1.15;
+  text-wrap: balance;
 }
 
 a {

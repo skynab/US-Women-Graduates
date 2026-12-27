@@ -1,4 +1,4 @@
-# Female-Graduates-InfoVis
+# Women's Share of U.S. Degrees since 1970
 
 An old college project (CS419 Introduction to Visualization, June 2013), updated in 2026: the
 percentage of U.S. bachelor's, master's and doctoral graduates who were women, in eight majors, from
