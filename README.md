@@ -35,6 +35,7 @@ and CSV files, and a "How this was made" note on the original project and what c
 | --- | --- |
 | `index.html` | The page, including every chart's trend notes and the "How this was made" note |
 | `js/trends.js` | The trend panels under each chart: one story at a time, with Previous / Next |
+| `js/popups.js` | Closes a chart's popup when you tap outside it on a touch screen |
 | `js/chart.js` | The main chart, the major filters and its trend stories, drawn with [D3 v7](https://d3js.org/) (loaded from jsDelivr) |
 | `js/pipeline.js` | The "From bachelor's to doctorate" chart; it uses the data and filters from `js/chart.js` |
 | `js/heatmap.js` | The parity heatmap; it loads `data/graduates.csv` and `data/more-fields.csv` itself |

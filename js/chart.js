@@ -283,7 +283,10 @@
         .attr("aria-label", "Line charts of women's share of degrees by major, one per degree level. " +
           "Use the left and right arrow keys to read the values for each year.")
         .attr("aria-describedby", "chart-subtitle")
-        .on("focus", () => showHover(state.hoverYear ?? last, state.hoverLevel, null))
+        // Keyboard focus only: a tap or click also focuses the chart, even on its blank margins.
+        .on("focus", () => {
+          if (svg.node().matches(":focus-visible")) showHover(state.hoverYear ?? last, state.hoverLevel, null);
+        })
         .on("blur", hideHover)
         .on("keydown", onKey);
 
@@ -487,6 +490,8 @@
       }
       tip.style("display", "none");
     }
+
+    closeOnTapOutside(chartEl, ".overlay", hideHover);
 
     function onKey(event) {
       const year = state.hoverYear ?? last;

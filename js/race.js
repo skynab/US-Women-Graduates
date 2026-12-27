@@ -192,7 +192,10 @@
         .attr("aria-roledescription", "chart")
         .attr("aria-label", "Line charts of the percentage of each race and ethnicity group's degrees earned by women, " +
           "one per degree level. Use the left and right arrow keys to read the values for each reported year.")
-        .on("focus", () => show(state.year ?? last, state.li, null))
+        // Keyboard focus only: a tap or click also focuses the chart, even on its blank margins.
+        .on("focus", () => {
+          if (svg.node().matches(":focus-visible")) show(state.year ?? last, state.li, null);
+        })
         .on("blur", hide)
         .on("keydown", onKey);
 
@@ -340,6 +343,8 @@
       }
       tip.style("display", "none");
     }
+
+    closeOnTapOutside(trendEl, ".overlay", hide);
 
     function onKey(event) {
       const i = years.indexOf(state.year ?? last);
@@ -622,6 +627,8 @@
     }
 
     // ---- tooltip
+
+    closeOnTapOutside(radarsEl, ".radar-card", () => tip.style("display", "none"));
 
     function showCard(node, d) {
       tip.selectAll("*").remove();
