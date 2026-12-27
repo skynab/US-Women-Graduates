@@ -28,7 +28,23 @@
     const TICKS = [0, 25, 50, 75, 100];
     const pct = (v) => v.toFixed(1) + "%";
 
-    const state = { year: last, highlight: null, timer: null };
+    // hover: the major under the pointer or picked with the arrow keys, while it is pointed at.
+    // story: the trend from the panel under the chart that is showing, or null (see the end of this file).
+    const state = { year: last, hover: null, story: null, timer: null };
+
+    // Majors drawn: those chosen above the main chart, plus any the story picks out, so a story's
+    // majors always appear even when they are hidden above.
+    function shownFields() {
+      const visible = new Set(visibleFields().map((f) => f.name));
+      const picks = state.story ? state.story.picks : [];
+      return FIELDS.filter((f) => visible.has(f.name) || picks.includes(f.name));
+    }
+
+    // Majors drawn solid: the one pointed at, else the story's picks. Empty means every line is solid.
+    function picked() {
+      if (state.hover) return [state.hover];
+      return state.story ? state.story.picks : [];
+    }
 
     // Width of the end-label column, measured for the widest "name 100%" label.
     const labelColumn = (() => {
@@ -71,7 +87,7 @@
           "Use the up and down arrow keys to pick out one major, and left and right to change the year.")
         .attr("aria-describedby", "pipeline-readout")
         .on("keydown", onKey)
-        .on("blur", () => setHighlight(null));
+        .on("blur", () => setHover(null));
 
       x = d3.scalePoint().domain(LEVELS.map((l, i) => i)).range([16, L.plotW]);
       y = d3.scaleLinear().domain([0, 100]).range([L.plotH, 0]);
@@ -106,19 +122,19 @@
         .attr("height", L.plotH + 8)
         .on("pointerdown pointermove", onPointer)
         .on("pointerleave", (event) => {
-          if (event.pointerType !== "touch") setHighlight(null);
+          if (event.pointerType !== "touch") setHover(null);
         });
 
       update(0);
     }
 
     function rowsFor(year) {
-      return visibleFields().map((f) => ({ f, values: LEVELS.map((l, i) => percent(f, i, year)) }));
+      return shownFields().map((f) => ({ f, values: LEVELS.map((l, i) => percent(f, i, year)) }));
     }
 
     function update(duration) {
       const rows = rowsFor(state.year);
-      if (state.highlight && !rows.some((r) => r.f.name === state.highlight)) state.highlight = null;
+      if (state.hover && !rows.some((r) => r.f.name === state.hover)) state.hover = null;
       const t = (sel) => (duration ? sel.transition().duration(duration) : sel);
       const line = d3.line().x((v, i) => x(i)).y((v) => y(v));
 
@@ -185,14 +201,17 @@
       t(sel.select(".label-text")).attr("y", (d) => d.yLabel);
     }
 
-    // The picked-out line stays solid with its three values; the others fade back.
+    // Picked-out lines stay solid and the others fade back. A single picked-out line also gets
+    // its three values.
     function drawHighlight() {
-      const h = state.highlight;
-      linesG.selectAll("g.pl:not(.exiting)").attr("opacity", (r) => (!h || r.f.name === h ? 1 : 0.18));
-      if (h) linesG.selectAll("g.pl:not(.exiting)").filter((r) => r.f.name === h).raise();
-      labelsG.selectAll("g.label").attr("opacity", (d) => (!h || d.f.name === h ? 1 : 0.35));
+      const picks = picked();
+      const on = (name) => !picks.length || picks.includes(name);
+      const lines = linesG.selectAll("g.pl:not(.exiting)");
+      lines.attr("opacity", (r) => (on(r.f.name) ? 1 : 0.18));
+      if (picks.length) lines.filter((r) => on(r.f.name)).raise();
+      labelsG.selectAll("g.label").attr("opacity", (d) => (on(d.f.name) ? 1 : 0.35));
 
-      const f = h ? FIELDS.find((field) => field.name === h) : null;
+      const f = picks.length === 1 ? FIELDS.find((field) => field.name === picks[0]) : null;
       const values = f ? LEVELS.map((l, i) => ({ i, v: percent(f, i, state.year) })) : [];
       const lastIndex = LEVELS.length - 1;
       valuesG
@@ -214,16 +233,26 @@
         readout.textContent = "Every major is hidden. Turn one on above the main chart to see it here.";
         return;
       }
-      const picked = rows.find((r) => r.f.name === state.highlight) || (rows.length === 1 ? rows[0] : null);
-      if (picked) {
-        const [b, m, d] = picked.values;
+      const picks = picked();
+      const pickedRows = picks.length
+        ? picks.map((name) => rows.find((r) => r.f.name === name)).filter(Boolean) // in the story's order
+        : rows.length === 1 ? rows : [];
+      if (pickedRows.length === 1) {
+        const [b, m, d] = pickedRows[0].values;
         const diff = d - b;
         readout.textContent =
-          `${picked.f.name}, ${ay}: women earned ${pct(b)} of bachelor's degrees, ${pct(m)} of master's degrees ` +
+          `${pickedRows[0].f.name}, ${ay}: women earned ${pct(b)} of bachelor's degrees, ${pct(m)} of master's degrees ` +
           `and ${pct(d)} of doctorates, ` +
           (Math.abs(diff) < 0.05
             ? "the same share at both ends."
             : `${Math.abs(diff).toFixed(1)} points ${diff < 0 ? "lower" : "higher"} at the doctorate than at the bachelor's.`);
+        return;
+      }
+      if (pickedRows.length > 1) {
+        readout.textContent =
+          `In ${ay}, women's share of bachelor's, master's and doctorate degrees: ` +
+          pickedRows.map((r) => `${r.f.name} ${r.values.map(pct).join(", ")}`).join("; ") +
+          ". Point at a line to pick out one major.";
         return;
       }
       const changes = rows.map((r) => ({ f: r.f, b: r.values[0], d: r.values[r.values.length - 1] }));
@@ -245,9 +274,10 @@
       readout.textContent = text + " Point at a line for its numbers.";
     }
 
-    function setHighlight(name) {
-      if (name === state.highlight) return;
-      state.highlight = name;
+    // Pointing at a line picks it out for as long as it is pointed at; then the story's picks return.
+    function setHover(name) {
+      if (name === state.hover) return;
+      state.hover = name;
       drawHighlight();
     }
 
@@ -264,7 +294,7 @@
           const distance = Math.abs(item.yLabel - my);
           if (distance < bestDistance) [best, bestDistance] = [item.f.name, distance];
         }
-        setHighlight(bestDistance <= ctx.labelGap ? best : null);
+        setHover(bestDistance <= ctx.labelGap ? best : null);
         return;
       }
       // Over the plot: the line nearest the pointer, measured straight up or down.
@@ -281,24 +311,26 @@
         const distance = Math.abs(y(value) - my);
         if (distance < bestDistance) [best, bestDistance] = [r.f.name, distance];
       }
-      setHighlight(bestDistance <= 18 ? best : null);
+      setHover(bestDistance <= 18 ? best : null);
     }
 
     function onKey(event) {
       const order = labelItems.map((d) => d.f.name); // top to bottom, as the labels read
-      const i = order.indexOf(state.highlight);
+      const i = order.indexOf(state.hover);
       if (event.key === "ArrowDown" || event.key === "ArrowUp") {
         if (!order.length) return;
         event.preventDefault();
         const step = event.key === "ArrowDown" ? 1 : -1;
         const next = i < 0 ? (step > 0 ? 0 : order.length - 1) : (i + step + order.length) % order.length;
-        setHighlight(order[next]);
+        setHover(order[next]);
       } else if (event.key === "ArrowLeft" || event.key === "ArrowRight") {
         event.preventDefault();
         stopPlay();
         setYear(state.year + (event.key === "ArrowRight" ? 1 : -1), MOVE);
       } else if (event.key === "Escape") {
-        setHighlight(null);
+        // First Escape lets go of the picked-out line; the next one leaves the story.
+        if (state.hover) setHover(null);
+        else clearStory();
       }
     }
 
@@ -307,7 +339,8 @@
     slider.min = first;
     slider.max = last;
 
-    function setYear(year, duration) {
+    // redraw: update the chart even when the year stays the same (a story changes the majors).
+    function setYear(year, duration, redraw) {
       year = Math.max(first, Math.min(last, year));
       const changed = year !== state.year;
       state.year = year;
@@ -316,7 +349,7 @@
       yearOut.textContent = academicYear(year);
       prevButton.disabled = year === first;
       nextButton.disabled = year === last;
-      if (changed && svg) update(duration);
+      if ((changed || redraw) && svg) update(duration);
     }
 
     function play() {
@@ -351,23 +384,78 @@
     });
     playButton.addEventListener("click", () => (state.timer == null ? play() : stopPlay()));
 
-    // Follow the major buttons above the main chart.
-    ctx.onFieldsChange(() => {
-      if (svg) update(MOVE);
-    });
+    /* ---------------------------------------------------------------- stories */
 
-    // Buttons in the trends panel under this chart: data-pipeline-year sets the year and
-    // data-pipeline-pick picks out a major.
-    const storyButtons = Array.from(root.querySelectorAll("button[data-pipeline-year]"));
-    for (const button of storyButtons) {
-      button.addEventListener("click", () => {
-        stopPlay();
-        setYear(+button.dataset.pipelineYear, MOVE);
-        state.highlight = button.dataset.pipelinePick || null;
-        drawHighlight();
-        storyButtons.forEach((b) => b.classList.toggle("is-active", b === button));
+    // Each button in the trends panel under this chart describes a view:
+    //   data-pipeline-year  the year to show, by starting year            e.g. "1970" for 1970-71
+    //   data-pipeline-pick  majors to pick out, separated by ";"          e.g. "Engineering; Business"
+    //                       (optional: without it every line stays solid)
+    // A picked-out major is drawn even if it is hidden above the main chart. The story stays while the
+    // year changes, and ends when the button is clicked again, on Escape, or when the majors chosen
+    // above the main chart change.
+    const fieldNames = new Set(FIELDS.map((f) => f.name));
+    const list = (text) => (text || "").split(";").map((s) => s.trim()).filter(Boolean);
+    const stories = Array.from(root.querySelectorAll("button[data-pipeline-year]")).map((button) => ({
+      button,
+      article: button.closest(".story"),
+      year: +button.dataset.pipelineYear,
+      picks: list(button.dataset.pipelinePick).filter((name) => {
+        if (!fieldNames.has(name)) console.warn(`Pipeline story button: unknown major "${name}"`);
+        return fieldNames.has(name);
+      }),
+    }));
+
+    function applyStory(story) {
+      stopPlay();
+      state.story = story;
+      state.hover = null;
+      setYear(story.year, MOVE, true);
+      renderStoryState();
+    }
+
+    function clearStory() {
+      if (!state.story) return;
+      state.story = null;
+      state.hover = null;
+      if (svg) update(MOVE);
+      renderStoryState();
+    }
+
+    function renderStoryState() {
+      stories.forEach((s) => s.button.classList.toggle("is-active", s === state.story));
+    }
+
+    // Clicking the story that is showing undoes it, unless the year has moved since: then it goes back.
+    stories.forEach((story) =>
+      story.button.addEventListener("click", () => {
+        if (state.story === story && state.year === story.year) clearStory();
+        else applyStory(story);
+      })
+    );
+
+    // While a story is showing, moving to another trend in the panel shows that one too.
+    const carousel = root.querySelector(".trend-carousel");
+    if (carousel) {
+      carousel.addEventListener("trend-change", (event) => {
+        if (!state.story) return;
+        const next = stories.find((s) => s.article === event.detail.article);
+        if (next) applyStory(next);
+        else clearStory();
       });
     }
+
+    // Follow the major buttons above the main chart. A change there ends the story, so the two
+    // charts show the same majors again. (A change of mode alone leaves the majors as they were.)
+    const fieldsKey = () => visibleFields().map((f) => f.name).join("|");
+    let shownKey = fieldsKey();
+    ctx.onFieldsChange(() => {
+      const key = fieldsKey();
+      if (key === shownKey) return;
+      shownKey = key;
+      state.story = null;
+      renderStoryState();
+      if (svg) update(MOVE);
+    });
 
     setYear(last, 0);
     render();

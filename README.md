@@ -73,12 +73,14 @@ The other charts take:
 
 | Chart | Attributes | Example |
 | --- | --- | --- |
-| Pipeline | `data-pipeline-year`, `data-pipeline-pick` | `data-pipeline-year="2020" data-pipeline-pick="Mathematics"` |
+| Pipeline | `data-pipeline-year`, `data-pipeline-pick` (majors, separated by `;`) | `data-pipeline-year="2020" data-pipeline-pick="Engineering; Business"` |
 | Heatmap | `data-heatmap-rows` (majors, separated by `;`) | `data-heatmap-rows="English; Foreign languages"` |
 | Race trend | `data-race-focus` (a group) | `data-race-focus="Black"` |
 | Race radars | `data-race-radars="view\|level\|major\|who\|year"` | `data-race-radars="groups\|Bachelor's\|Engineering\|women\|2021"` |
 
-Clicking an active heatmap or race button again undoes it. The numbers in the story text are written
+A pipeline story draws the majors it picks out even when they are hidden above the main chart, and
+Previous / Next in its panel move to the next story while one is showing. Clicking an active pipeline,
+heatmap or race button again undoes it. The numbers in the story text are written
 by hand, so check them if you rebuild the data.
 
 ## Update the data
