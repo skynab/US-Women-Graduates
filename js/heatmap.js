@@ -109,7 +109,8 @@
     others.sort((a, b) => latestBachelors(b) - latestBachelors(a));
     const fields = ["All Majors", ...others];
 
-    const state = { focus: null }; // { row, year, li } of the cell being read
+    // focus: { row, year, li } of the cell being read; rows: majors picked out by a trend button
+    const state = { focus: null, rows: [] };
     const tip = d3.select(el).append("div").attr("class", "tooltip").attr("aria-hidden", "true").style("display", "none");
 
     let L, svg, panels;
@@ -249,8 +250,35 @@
 
       L.colX = colX;
       L.colW = colW;
+      drawPickedRows();
       if (state.focus && document.activeElement === svg.node()) showCell(state.focus);
       else hideCell();
+    }
+
+    // Rows picked out by a trend button: an outline around the row in every panel, and a bold label.
+    function drawPickedRows() {
+      const picked = state.rows.map((name) => fields.indexOf(name)).filter((r) => r >= 0);
+      panels.each(function () {
+        d3.select(this)
+          .selectAll("rect.hm-row-pick")
+          .data(picked)
+          .join((enter) => enter.insert("rect", ".hm-cursor").attr("class", "hm-row-pick"))
+          .attr("x", -2)
+          .attr("y", (r) => rowY(r) - 2)
+          .attr("width", L.panelW + 4)
+          .attr("height", CELL_H + 4);
+      });
+      panels.selectAll(".hm-labels text").classed("is-picked", (f) => state.rows.includes(f));
+    }
+
+    const storyButtons = Array.from(document.querySelectorAll("button[data-heatmap-rows]"));
+    for (const button of storyButtons) {
+      button.addEventListener("click", () => {
+        const again = button.classList.contains("is-active");
+        state.rows = again ? [] : button.dataset.heatmapRows.split(";").map((s) => s.trim()).filter(Boolean);
+        storyButtons.forEach((b) => b.classList.toggle("is-active", !again && b === button));
+        if (panels) drawPickedRows();
+      });
     }
 
     function rowAt(my) {

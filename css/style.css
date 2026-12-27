@@ -378,58 +378,7 @@ button {
   font-weight: normal;
 }
 
-/* Story on the chart: the banner above it, the highlighted years and the marked points */
-
-.story-banner {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 0.5em 1.25em;
-  margin: 0.9em 0 0;
-  padding: 0.6em 0.85em;
-  border-left: 3px solid var(--ink);
-  background: #f6f6f6;
-}
-
-.story-banner:focus {
-  outline: none;
-}
-
-.story-banner[hidden] {
-  display: none;
-}
-
-.story-banner-text {
-  flex: 1 1 24em;
-}
-
-.story-banner-count {
-  color: var(--ink-2);
-}
-
-.story-banner p {
-  margin: 0.2em 0 0;
-}
-
-.story-banner-actions {
-  display: flex;
-  gap: 0.4em;
-}
-
-.story-banner-actions button {
-  padding: 0.3em 0.75em;
-  border: 1px solid #b8b8b8;
-  border-radius: 6px;
-  background: var(--surface);
-  cursor: pointer;
-}
-
-.story-banner-actions button:disabled {
-  color: #aaa;
-  border-color: #ddd;
-  cursor: default;
-}
+/* Story on the chart: the highlighted years and the marked points */
 
 .story-band rect {
   fill: #000;
@@ -797,6 +746,22 @@ button {
   fill: var(--ink-2);
 }
 
+.radar-ring-labels text {
+  font-size: 10px;
+  fill: var(--ink-2);
+  paint-order: stroke;
+  stroke: var(--surface);
+  stroke-width: 3px;
+}
+
+.radar-card.is-highlighted {
+  box-shadow: 0 0 0 2px var(--ink);
+}
+
+.mode-switch[hidden] {
+  display: none;
+}
+
 .radar-reference {
   fill: none;
   stroke: #9a9a9a;
@@ -823,43 +788,74 @@ button {
   color: var(--ink-2);
 }
 
-/* Trends */
+/* Trend notes under each chart: one story at a time, Previous / Next */
 
-.trends,
-.how-made {
-  max-width: 44em;
-  margin: 2.5em auto 1em;
-  padding: 0 1.25em;
+.trend-notes {
+  max-width: 52em;
+  margin: 1em 0 1.2em;
+  border-left: 3px solid var(--ink);
+  background: #f6f6f6;
   font-size: 15px;
   line-height: 1.5;
-  color: #222;
 }
 
-.trends h2 {
-  margin: 0 0 0.3em;
-  font-size: 1.7em;
+.trend-notes > summary {
+  padding: 0.5em 0.9em;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.trend-count {
   font-weight: normal;
-}
-
-.trends-intro {
-  margin: 0 0 1.5em;
   color: var(--ink-2);
 }
 
-.story {
-  margin: 0 0 1.25em;
-  padding: 0.9em 1.1em 1em;
-  border-left: 3px solid transparent;
-  background: var(--surface);
+.trend-carousel {
+  padding: 0 0.9em 0.8em;
 }
 
-.story.is-active {
-  border-left-color: var(--ink);
+.trend-nav {
+  display: flex;
+  align-items: center;
+  gap: 0.6em;
+  margin-top: 0.7em;
+  font-size: 14px;
+}
+
+.trend-nav button,
+.trend-clear {
+  padding: 0.3em 0.75em;
+  border: 1px solid #b8b8b8;
+  border-radius: 6px;
+  background: var(--surface);
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.trend-nav button:disabled {
+  color: #aaa;
+  border-color: #ddd;
+  cursor: default;
+}
+
+.trend-position {
+  min-width: 3.5em;
+  text-align: center;
+  color: var(--ink-2);
+  font-variant-numeric: tabular-nums;
+}
+
+.trend-clear {
+  margin: 0 0 0.8em 0.9em;
+}
+
+.trend-clear[hidden] {
+  display: none;
 }
 
 .story h3 {
   margin: 0 0 0.35em;
-  font-size: 1.2em;
+  font-size: 1.1em;
 }
 
 .story p {
@@ -886,10 +882,30 @@ button {
   color: #fff;
 }
 
+.subtitle-story {
+  color: var(--ink);
+}
+
+.hm-row-pick {
+  fill: none;
+  stroke: var(--ink);
+  stroke-width: 2px;
+  pointer-events: none;
+}
+
+.hm-labels text.is-picked {
+  font-weight: bold;
+}
+
 /* How this was made */
 
 .how-made {
-  margin-top: 1.5em;
+  max-width: 44em;
+  margin: 2em auto 1em;
+  padding: 0 1.25em;
+  font-size: 15px;
+  line-height: 1.5;
+  color: #222;
 }
 
 .how-made summary {

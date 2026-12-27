@@ -11,17 +11,21 @@ share of women at the three degree levels for one year, with a slider and a Play
 through the years. A parity heatmap then shows 18 majors (the eight above plus ten more) year by year,
 colored from mostly men through even to mostly women. A race and ethnicity view shows women's share of
 each group's degrees since 1976–77, and small radar charts compare the groups by major for the latest
-years. Below them, a Trends section walks through six stories in the
-data (the rise and fall of women in computer science, business opening up in the 1970s, and more);
-each has buttons that set the chart to show it. The page also offers the numbers as a table and as a
-CSV file, and a "How this was made" note on the original design.
+years: how often each group earns a major compared with its share of all degrees, or women's share
+within each group.
+
+Under each chart, a collapsible "Trends in this chart" panel shows one finding at a time (the rise and
+fall of women in computer science, the majors that gain women at the doctorate, and so on), with
+Previous / Next and buttons that set the chart to show it. The page also offers the numbers as tables
+and CSV files, and a "How this was made" note on the original design.
 
 ## Files
 
 | Path | What it is |
 | --- | --- |
-| `index.html` | The page, including the Trends stories and the "How this was made" note |
-| `js/chart.js` | The main chart, the major filters and the trend stories, drawn with [D3 v7](https://d3js.org/) (loaded from jsDelivr) |
+| `index.html` | The page, including every chart's trend notes and the "How this was made" note |
+| `js/trends.js` | The trend panels under each chart: one story at a time, with Previous / Next |
+| `js/chart.js` | The main chart, the major filters and its trend stories, drawn with [D3 v7](https://d3js.org/) (loaded from jsDelivr) |
 | `js/pipeline.js` | The "From bachelor's to doctorate" chart; it uses the data and filters from `js/chart.js` |
 | `js/heatmap.js` | The parity heatmap; it loads `data/graduates.csv` and `data/more-fields.csv` itself |
 | `data/more-fields.csv` | Ten more majors for the heatmap (generated) |
@@ -47,8 +51,9 @@ Then open <http://localhost:8000>.
 
 ## Add or change a trend
 
-Each trend is an `<article class="story">` in `index.html`. Its buttons describe what the chart
-should show in data attributes, so a new story needs no JavaScript:
+Each trend is an `<article class="story">` inside a chart's `<details class="trend-notes">` panel in
+`index.html`; the panel shows them one at a time. Its buttons say what the chart should show in data
+attributes, so a new story needs no JavaScript. For the main chart:
 
 ```html
 <button type="button" class="story-button"
@@ -56,13 +61,25 @@ should show in data attributes, so a new story needs no JavaScript:
   data-mode="percent"
   data-years="1983-2010"
   data-marks="Computer Science, Bachelor's, 1983; Computer Science, Bachelor's, 2010"
-  data-caption="One sentence shown above the chart.">Show the share</button>
+  data-caption="One sentence added to the chart's subtitle.">Show the share</button>
 ```
 
 `data-show` lists the majors to show, `data-mode` is `percent` or `count`, `data-years` shades a range
 of years, and `data-marks` marks points as major, degree level and year (years are the first year of
-the academic year, so `1983` is 1983–84). The values on marked points come from the data. The numbers
-in the story text are written by hand, so check them if you rebuild the data.
+the academic year, so `1983` is 1983–84). The values on marked points come from the data. While a
+story is on the chart, Previous / Next in its panel move the chart to the next story too.
+
+The other charts take:
+
+| Chart | Attributes | Example |
+| --- | --- | --- |
+| Pipeline | `data-pipeline-year`, `data-pipeline-pick` | `data-pipeline-year="2020" data-pipeline-pick="Mathematics"` |
+| Heatmap | `data-heatmap-rows` (majors, separated by `;`) | `data-heatmap-rows="English; Foreign languages"` |
+| Race trend | `data-race-focus` (a group) | `data-race-focus="Black"` |
+| Race radars | `data-race-radars="view\|level\|major\|who\|year"` | `data-race-radars="groups\|Bachelor's\|Engineering\|women\|2021"` |
+
+Clicking an active heatmap or race button again undoes it. The numbers in the story text are written
+by hand, so check them if you rebuild the data.
 
 ## Update the data
 

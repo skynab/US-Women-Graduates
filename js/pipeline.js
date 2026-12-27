@@ -356,6 +356,19 @@
       if (svg) update(MOVE);
     });
 
+    // Buttons in the trends panel under this chart: data-pipeline-year sets the year and
+    // data-pipeline-pick picks out a major.
+    const storyButtons = Array.from(root.querySelectorAll("button[data-pipeline-year]"));
+    for (const button of storyButtons) {
+      button.addEventListener("click", () => {
+        stopPlay();
+        setYear(+button.dataset.pipelineYear, MOVE);
+        state.highlight = button.dataset.pipelinePick || null;
+        drawHighlight();
+        storyButtons.forEach((b) => b.classList.toggle("is-active", b === button));
+      });
+    }
+
     setYear(last, 0);
     render();
 

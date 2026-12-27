@@ -63,6 +63,7 @@
     .then(([trend, fields]) => {
       initTrend(trend);
       initRadars(fields);
+      wireTrendButtons();
     })
     .catch((err) => {
       console.error(err);
@@ -79,6 +80,30 @@
     }
     items.forEach((d, i) => (d.yLabel = Math.max(d.yLabel, i ? items[i - 1].yLabel + LABEL_GAP : -4)));
     return items;
+  }
+
+  // Buttons in the trends panels under the two charts. Clicking an active button again undoes it.
+  //   data-race-focus="Black"                              picks out a group on the trend chart
+  //   data-race-radars="view|level|major|who|year"           sets the radars, e.g.
+  //                    "groups|Bachelor's|Engineering|all|2021" (the major's radar is outlined)
+  function wireTrendButtons() {
+    const focusButtons = Array.from(document.querySelectorAll("button[data-race-focus]"));
+    for (const button of focusButtons) {
+      button.addEventListener("click", () => {
+        const again = button.classList.contains("is-active");
+        window.RaceView.setTrendFocus(again ? null : button.dataset.raceFocus);
+        focusButtons.forEach((b) => b.classList.toggle("is-active", !again && b === button));
+      });
+    }
+    const radarButtons = Array.from(document.querySelectorAll("button[data-race-radars]"));
+    for (const button of radarButtons) {
+      button.addEventListener("click", () => {
+        const again = button.classList.contains("is-active");
+        const [view, level, major, who, year] = button.dataset.raceRadars.split("|");
+        window.RaceView.setRadars(again ? { major: null } : { view, level, major, who, year: +year });
+        radarButtons.forEach((b) => b.classList.toggle("is-active", !again && b === button));
+      });
+    }
   }
 
   function measure(texts) {
@@ -99,7 +124,20 @@
 
     const labelColumn = measure(GROUPS.map((g) => `${g.label} 100%`)) + 30;
     const tip = d3.select(trendEl).append("div").attr("class", "tooltip").attr("aria-hidden", "true").style("display", "none");
-    const state = { year: null, li: 0 };
+    const state = { year: null, li: 0, focus: null }; // focus: a group to pick out, the others fade back
+
+    function applyFocus() {
+      if (!panels) return;
+      const on = (name) => !state.focus || name === state.focus;
+      panels.selectAll("g.series > g").attr("opacity", (grp) => (on(grp.name) ? 1 : 0.15));
+      panels.selectAll("g.labels g.label").attr("opacity", (d) => (on(d.grp.name) ? 1 : 0.3));
+    }
+    trendApi = {
+      focus(name) {
+        state.focus = name || null;
+        applyFocus();
+      },
+    };
     let L, svg, panels, x, y;
     let renderedWidth = 0;
 
@@ -240,6 +278,7 @@
           });
       });
 
+      applyFocus();
       if (state.year != null && document.activeElement === svg.node()) show(state.year, state.li, null);
       else hide();
     }
@@ -324,41 +363,147 @@
     }).observe(trendEl);
   }
 
-  /* ================================================================ 2. radars by major */
+  /* ================================================================ 2. radars */
+
+  // Two views of the same numbers:
+  //   "groups": one radar per major, a spoke per group. Each spoke is how often the group earns the
+  //             major compared with its share of all degrees (1x = proportional), on a doubling scale.
+  //   "women":  one radar per group, a spoke per major: the share of the group's degrees earned by women.
+  const VIEWS = [
+    { key: "groups", label: "Groups in each major" },
+    { key: "women", label: "Women in each group" },
+  ];
+  const WHO = [
+    { key: "all", label: "All graduates", noun: "graduates" },
+    { key: "women", label: "Women", noun: "women" },
+  ];
+  const TINY_GROUP = {
+    "Hispanic": "Hisp.", "Asian/Pacific Islander": "Asian/PI", "Two or more races": "Multi.", "Nonresident": "Intl.",
+  };
+  const RATIO_MIN = 1 / 8; // the centre of a "groups" radar; 8x is its edge
+  const RATIO_RINGS = [0.25, 0.5, 1, 2, 4];
+  const ratioRadius = (v) => Math.max(0, Math.min(1, (Math.log2(v) - Math.log2(RATIO_MIN)) / 6));
+  const fmtRatio = (v) => (v >= 10 ? v.toFixed(0) : v.toFixed(2).replace(/0$/, "")) + "\u00d7";
+
+  // Hooks for the trend notes under each chart (js/trends.js).
+  let radarApi = null;
+  let trendApi = null;
+  window.RaceView = {
+    setRadars: (opts) => radarApi && radarApi.set(opts),
+    setTrendFocus: (name) => trendApi && trendApi.focus(name),
+  };
 
   function initRadars(rows) {
+    const viewEl = document.getElementById("race-view");
+    const whoEl = document.getElementById("race-who");
     const years = Array.from(new Set(rows.map((d) => d.year))).sort(d3.ascending);
     const byKey = new Map(rows.map((d) => [`${d.group}|${d.level}|${d.field}|${d.year}`, d]));
-    const cell = (grp, li, field, year) => byKey.get(`${grp.name}|${LEVELS[li].name}|${field}|${year}`);
-    const usable = (d) => d && d.total >= MIN_DEGREES;
+    const cell = (grp, field) => byKey.get(`${grp.name}|${LEVELS[state.li].name}|${field}|${state.year}`);
     const everyone = GROUPS[0];
+    const groups = GROUPS.slice(1);
+    // Spoke order for the "groups" radars: the longest names at the top and bottom, where they
+    // don't take room from the radar's width.
+    const spokeGroups = ["Nonresident", "Black", "White", "Asian/Pacific Islander", "Two or more races",
+      "American Indian/Alaska Native", "Hispanic"].map((name) => GROUPS.find((g) => g.name === name));
 
-    const state = { li: 0, year: years[years.length - 1] };
+    const state = { view: "groups", who: "all", li: 0, year: years[years.length - 1], major: null };
     const tip = d3.select(radarsEl).append("div").attr("class", "tooltip").attr("aria-hidden", "true").style("display", "none");
+
+    // ---- the numbers behind both views
+
+    const womenShare = (grp, field) => {
+      const d = cell(grp, field);
+      return d && d.total >= MIN_DEGREES ? share(d) : null;
+    };
+    const count = (grp, field) => {
+      const d = cell(grp, field);
+      return d ? (state.who === "women" ? d.women : d.total) : 0;
+    };
+    // { ratio, ofMajor, ofAll, n } for one group in one major, or null when there are too few degrees.
+    const representation = (grp, field) => {
+      const n = count(grp, field);
+      const major = count(everyone, field);
+      const groupAll = count(grp, "All Majors");
+      const all = count(everyone, "All Majors");
+      if (n < MIN_DEGREES || !major || !groupAll || !all) return null;
+      const ofMajor = n / major;
+      const ofAll = groupAll / all;
+      return { ratio: ofMajor / ofAll, ofMajor, ofAll, n };
+    };
+
+    // ---- controls
 
     const switchButtons = (el, items, label, onClick) =>
       d3.select(el).selectAll("button").data(items).join("button")
         .attr("type", "button").text(label).on("click", (event, item) => onClick(item));
-    const levelButtons = switchButtons(levelEl, LEVELS.map((l, li) => li), (li) => LEVELS[li].name, (li) => {
-      state.li = li;
+    const viewButtons = switchButtons(viewEl, VIEWS, (v) => v.label, (v) => set({ view: v.key }));
+    const whoButtons = switchButtons(whoEl, WHO, (w) => w.label, (w) => set({ who: w.key }));
+    const levelButtons = switchButtons(levelEl, LEVELS.map((l, li) => li), (li) => LEVELS[li].name, (li) => set({ li }));
+    const yearButtons = switchButtons(yearEl, years, academicYear, (year) => set({ year }));
+
+    function set(opts) {
+      if (opts.level != null) opts.li = LEVELS.findIndex((l) => l.name === opts.level);
+      Object.assign(state, opts);
+      if (!("major" in opts)) state.major = null;
       update();
-    });
-    const yearButtons = switchButtons(yearEl, years, academicYear, (year) => {
-      state.year = year;
-      update();
-    });
+    }
+    radarApi = { set };
+
+    function update() {
+      viewButtons.attr("aria-pressed", (v) => String(v.key === state.view));
+      whoButtons.attr("aria-pressed", (w) => String(w.key === state.who));
+      levelButtons.attr("aria-pressed", (li) => String(li === state.li));
+      yearButtons.attr("aria-pressed", (year) => String(year === state.year));
+      whoEl.hidden = state.view !== "groups";
+      const ay = academicYear(state.year);
+      const provisional = state.year === years[years.length - 1] ? " This year's numbers are provisional." : "";
+      radarSubtitle.textContent = state.view === "groups"
+        ? `How often each group earns a major compared with its share of all ${LEVELS[state.li].plural} in ${ay}` +
+          (state.who === "women" ? ", counting women only" : "") +
+          ". On the dashed ring a group earns exactly its share (1\u00d7); each ring outward doubles that, and " +
+          "each ring inward halves it." + provisional
+        : `Women's share of each group's ${LEVELS[state.li].plural} in ${ay}, by major. ` +
+          "The gray outline is all students and the dashed ring marks 50%." + provisional;
+      render();
+      renderTable();
+    }
+
+    // ---- cards
 
     let renderedWidth = 0;
 
-    function update() {
-      levelButtons.attr("aria-pressed", (li) => String(li === state.li));
-      yearButtons.attr("aria-pressed", (year) => String(year === state.year));
-      radarSubtitle.textContent =
-        `Women's share of each group's ${LEVELS[state.li].plural} in ${academicYear(state.year)}, by major. ` +
-        "The gray outline is all students and the dashed ring marks 50%." +
-        (state.year === years[years.length - 1] ? " This year's numbers are provisional." : "");
-      render();
-      renderTable();
+    function cardsData() {
+      if (state.view === "women") {
+        return GROUPS.map((grp) => ({
+          key: grp.name,
+          title: fullName(grp),
+          sub: womenShare(grp, "All Majors") != null ? `${Math.round(womenShare(grp, "All Majors"))}% women across all majors` : "",
+          spokes: MAJORS.map((mj) => ({ short: mj.short, tiny: mj.tiny })),
+          shape: MAJORS.map((mj) => (womenShare(grp, mj.name) ?? NaN) / 100),
+          reference: grp === everyone ? null : MAJORS.map((mj) => (womenShare(everyone, mj.name) ?? NaN) / 100),
+          color: grp.color,
+          dotColors: null,
+          rings: [0.25, 0.5, 0.75, 1].map((f) => ({ f, main: f === 0.5 })),
+          left: MAJORS.filter((mj) => womenShare(grp, mj.name) == null).map((mj) => mj.short),
+          grp,
+        }));
+      }
+      return MAJORS.map((mj) => {
+        const reps = spokeGroups.map((grp) => representation(grp, mj.name));
+        return {
+          key: mj.name,
+          title: mj.name,
+          sub: `${d3.format(",")(count(everyone, mj.name))} ${WHO.find((w) => w.key === state.who).noun}`,
+          spokes: spokeGroups.map((grp) => ({ short: grp.label, tiny: TINY_GROUP[grp.name] || grp.label })),
+          shape: reps.map((r) => (r ? ratioRadius(r.ratio) : NaN)),
+          reference: null,
+          color: "#3d3d3d",
+          dotColors: spokeGroups.map((grp) => grp.color),
+          rings: RATIO_RINGS.map((v) => ({ f: ratioRadius(v), main: v === 1, label: v === 1 ? "1\u00d7" : v === 4 ? "4\u00d7" : null })),
+          left: spokeGroups.filter((grp, i) => !reps[i]).map((grp) => grp.label),
+          mj,
+        };
+      });
     }
 
     function render() {
@@ -366,131 +511,160 @@
       tip.style("display", "none");
       d3.select(radarsEl).selectAll(".radar-card").remove();
       const cards = d3.select(radarsEl).selectAll(".radar-card")
-        .data(GROUPS)
+        .data(cardsData(), (d) => d.key)
         .join((enter) => enter.insert("div", ".tooltip"))
         .attr("class", "radar-card")
+        .classed("is-highlighted", (d) => d.key === state.major)
         .attr("tabindex", 0)
         .attr("role", "img")
-        .attr("aria-label", (grp) => summary(grp))
-        .on("pointerenter focus", function (event, grp) {
-          showCard(this, grp);
+        .attr("aria-label", (d) => summary(d))
+        .on("pointerenter focus", function (event, d) {
+          showCard(this, d);
         })
         .on("pointerleave blur", (event) => {
           if (event.pointerType !== "touch") tip.style("display", "none");
         });
 
-      cards.each(function (grp) {
+      cards.each(function (d) {
         const card = d3.select(this);
-        const all = cell(grp, state.li, "All Majors", state.year);
-        card.append("div").attr("class", "radar-title").text(fullName(grp));
-        card.append("div").attr("class", "radar-sub")
-          .text(all ? `${Math.round(share(all))}% women across all majors` : "");
-        drawRadar(card, grp, this.clientWidth);
-        const tooFew = MAJORS.filter((mj) => !usable(cell(grp, state.li, mj.name, state.year)));
-        if (tooFew.length) {
+        card.append("div").attr("class", "radar-title").text(d.title);
+        card.append("div").attr("class", "radar-sub").text(d.sub);
+        drawRadar(card, d, this.clientWidth);
+        if (d.left.length) {
           card.append("div").attr("class", "radar-note")
-            .text(`Left out (under ${MIN_DEGREES} degrees): ${tooFew.map((mj) => mj.short).join(", ")}`);
+            .text(`Left out (under ${MIN_DEGREES} degrees): ${d.left.join(", ")}`);
         }
       });
     }
 
-    function drawRadar(card, grp, cardWidth) {
+    function drawRadar(card, d, cardWidth) {
       const size = Math.max(140, Math.min(cardWidth, 250));
       const c = size / 2;
-      const n = MAJORS.length;
+      const n = d.spokes.length;
       const angle = (i) => -Math.PI / 2 + (i * 2 * Math.PI) / n;
-      // Leave room inside the card for the widest label on the left or right side, so labels
-      // never run into the next card.
+      // Leave room inside the card for the widest label on the left or right side, so labels never
+      // run into the next card. A side label starts R + 8 from the centre and runs outward its full
+      // width, so it fits when |cos| * (R + 8) + width <= size / 2.
       const labelKey = size < 210 ? "tiny" : "short";
       const ctx = document.createElement("canvas").getContext("2d");
       ctx.font = `11px ${getComputedStyle(radarsEl).fontFamily}`;
-      // A side label starts R + 8 from the centre and runs outward its full width, so it fits when
-      // |cos| * (R + 8) + width <= size / 2.
-      const fits = MAJORS.map((mj, i) => {
+      const fits = d.spokes.map((s, i) => {
         const cos = Math.abs(Math.cos(angle(i)));
-        return cos > 0.3 ? (size / 2 - 2 - ctx.measureText(mj[labelKey]).width) / cos - 8 : Infinity;
+        return cos > 0.3 ? (size / 2 - 2 - ctx.measureText(s[labelKey]).width) / cos - 8 : Infinity;
       });
       const R = Math.min(size / 2 - 22, d3.min(fits));
-      const at = (i, v) => [c + Math.cos(angle(i)) * R * (v / 100), c + Math.sin(angle(i)) * R * (v / 100)];
+      const at = (i, f) => [c + Math.cos(angle(i)) * R * f, c + Math.sin(angle(i)) * R * f];
 
       const svg = card.append("svg").attr("width", size).attr("height", size).attr("aria-hidden", "true");
       const rings = svg.append("g").attr("class", "radar-rings");
-      rings.selectAll("circle").data([25, 50, 75, 100]).join("circle")
-        .attr("cx", c).attr("cy", c).attr("r", (v) => (R * v) / 100)
-        .attr("class", (v) => (v === 50 ? "ring-50" : null));
-      rings.selectAll("line").data(MAJORS).join("line")
+      rings.selectAll("circle").data(d.rings).join("circle")
+        .attr("cx", c).attr("cy", c).attr("r", (ring) => R * ring.f)
+        .attr("class", (ring) => (ring.main ? "ring-50" : null));
+      rings.selectAll("line").data(d.spokes).join("line")
         .attr("x1", c).attr("y1", c)
-        .attr("x2", (mj, i) => at(i, 100)[0]).attr("y2", (mj, i) => at(i, 100)[1]);
-      svg.append("g").attr("class", "radar-labels").selectAll("text").data(MAJORS).join("text")
-        .attr("x", (mj, i) => c + Math.cos(angle(i)) * (R + 8))
-        .attr("y", (mj, i) => c + Math.sin(angle(i)) * (R + 8))
-        .attr("dy", (mj, i) => (Math.sin(angle(i)) < -0.5 ? "-0.2em" : Math.sin(angle(i)) > 0.5 ? "0.9em" : "0.32em"))
-        .attr("text-anchor", (mj, i) => (Math.cos(angle(i)) > 0.3 ? "start" : Math.cos(angle(i)) < -0.3 ? "end" : "middle"))
-        .text((mj) => mj[labelKey]);
+        .attr("x2", (s, i) => at(i, 1)[0]).attr("y2", (s, i) => at(i, 1)[1]);
+      // Ring labels sit just right of the top spoke.
+      svg.append("g").attr("class", "radar-ring-labels").selectAll("text")
+        .data(d.rings.filter((ring) => ring.label))
+        .join("text")
+        .attr("x", c + 3)
+        .attr("y", (ring) => c - R * ring.f - 2)
+        .text((ring) => ring.label);
+      svg.append("g").attr("class", "radar-labels").selectAll("text").data(d.spokes).join("text")
+        .attr("x", (s, i) => c + Math.cos(angle(i)) * (R + 8))
+        .attr("y", (s, i) => c + Math.sin(angle(i)) * (R + 8))
+        .attr("dy", (s, i) => (Math.sin(angle(i)) < -0.5 ? "-0.2em" : Math.sin(angle(i)) > 0.5 ? "0.9em" : "0.32em"))
+        .attr("text-anchor", (s, i) => (Math.cos(angle(i)) > 0.3 ? "start" : Math.cos(angle(i)) < -0.3 ? "end" : "middle"))
+        .text((s) => s[labelKey]);
 
-      const outline = (g) => {
-        const pts = MAJORS.map((mj, i) => {
-          const d = cell(g, state.li, mj.name, state.year);
-          return usable(d) ? at(i, share(d)) : null;
-        });
-        return { pts, complete: pts.every(Boolean) };
-      };
       // A shape with a left-out point is drawn as an open outline between the points it has.
-      const pathOf = ({ pts, complete }) => {
-        if (complete) return `M${pts.map((p) => p.join(",")).join("L")}Z`;
-        let d = "";
+      const pointsOf = (values) => values.map((f, i) => (Number.isFinite(f) ? at(i, f) : null));
+      const pathOf = (pts) => {
+        if (pts.every(Boolean)) return `M${pts.map((p) => p.join(",")).join("L")}Z`;
+        let path = "";
         pts.forEach((p, i) => {
           const next = pts[(i + 1) % pts.length];
-          if (p && next) d += `M${p.join(",")}L${next.join(",")}`;
+          if (p && next) path += `M${p.join(",")}L${next.join(",")}`;
         });
-        return d;
+        return path;
       };
-
-      if (grp !== everyone) {
-        svg.append("path").attr("class", "radar-reference").attr("d", pathOf(outline(everyone)));
-      }
-      const mine = outline(grp);
+      if (d.reference) svg.append("path").attr("class", "radar-reference").attr("d", pathOf(pointsOf(d.reference)));
+      const pts = pointsOf(d.shape);
       svg.append("path")
         .attr("class", "radar-shape")
-        .attr("d", pathOf(mine))
-        .attr("stroke", grp.color)
-        .attr("fill", mine.complete ? grp.color : "none");
-      svg.append("g").selectAll("circle").data(mine.pts.filter(Boolean)).join("circle")
+        .attr("d", pathOf(pts))
+        .attr("stroke", d.color)
+        .attr("fill", pts.every(Boolean) ? d.color : "none");
+      svg.append("g").selectAll("circle")
+        .data(pts.map((p, i) => ({ p, i })).filter((q) => q.p))
+        .join("circle")
         .attr("class", "radar-dot")
-        .attr("r", 3)
-        .attr("fill", grp.color)
-        .attr("cx", (p) => p[0])
-        .attr("cy", (p) => p[1]);
+        .attr("r", d.dotColors ? 4 : 3)
+        .attr("fill", (q) => (d.dotColors ? d.dotColors[q.i] : d.color))
+        .attr("cx", (q) => q.p[0])
+        .attr("cy", (q) => q.p[1]);
     }
 
-    function summary(grp) {
-      const parts = MAJORS.map((mj) => {
-        const d = cell(grp, state.li, mj.name, state.year);
-        return `${mj.name} ${usable(d) ? Math.round(share(d)) + "%" : "too few degrees"}`;
+    function summary(d) {
+      const ay = academicYear(state.year);
+      if (state.view === "women") {
+        const parts = MAJORS.map((mj) => {
+          const v = womenShare(d.grp, mj.name);
+          return `${mj.name} ${v != null ? Math.round(v) + "%" : "too few degrees"}`;
+        });
+        return `${d.title}, women's share of ${LEVELS[state.li].plural} in ${ay}: ${parts.join(", ")}.`;
+      }
+      const parts = groups.map((grp) => {
+        const r = representation(grp, d.mj.name);
+        return `${fullName(grp)} ${r ? fmtRatio(r.ratio) : "too few degrees"}`;
       });
-      return `${fullName(grp)}, women's share of ${LEVELS[state.li].plural} in ${academicYear(state.year)}: ${parts.join(", ")}.`;
+      return `${d.title}, ${LEVELS[state.li].plural} in ${ay}, each group's share compared with its share of all degrees: ${parts.join(", ")}.`;
     }
 
-    function showCard(node, grp) {
+    // ---- tooltip
+
+    function showCard(node, d) {
       tip.selectAll("*").remove();
       const head = tip.append("div").attr("class", "tip-head");
-      head.append("strong").text(fullName(grp));
+      head.append("strong").text(d.title);
       head.append("span").text(` · ${LEVELS[state.li].name} · ${academicYear(state.year)}`);
       const table = tip.append("table");
       const hr = table.append("thead").append("tr");
-      hr.append("th");
-      hr.append("th").attr("scope", "col").attr("class", "is-current").text(grp === everyone ? "Women" : grp.label);
-      if (grp !== everyone) hr.append("th").attr("scope", "col").text("All");
-      hr.append("th").attr("scope", "col").text("Degrees");
       const body = table.append("tbody");
-      for (const mj of MAJORS) {
-        const d = cell(grp, state.li, mj.name, state.year);
-        const all = cell(everyone, state.li, mj.name, state.year);
-        const tr = body.append("tr");
-        tr.append("th").attr("scope", "row").text(mj.name);
-        tr.append("td").attr("class", "is-current").text(usable(d) ? fmt(share(d)) : "too few");
-        if (grp !== everyone) tr.append("td").text(usable(all) ? fmt(share(all)) : "\u2014");
-        tr.append("td").text(d ? d3.format(",")(d.total) : "0");
+      const pctOf = (v) => (v * 100 < 1 ? (v * 100).toFixed(2) : (v * 100).toFixed(1)) + "%";
+
+      if (state.view === "groups") {
+        hr.append("th");
+        ["Of major", "Of all", "Ratio", "Degrees"].forEach((t, i) =>
+          hr.append("th").attr("scope", "col").classed("is-current", i === 2).text(t));
+        for (const grp of groups) {
+          const r = representation(grp, d.mj.name);
+          const tr = body.append("tr");
+          const name = tr.append("th").attr("scope", "row");
+          name.append("span").attr("class", "tip-key").style("background-color", grp.color);
+          name.append("span").text(grp.label);
+          tr.append("td").text(r ? pctOf(r.ofMajor) : "");
+          tr.append("td").text(r ? pctOf(r.ofAll) : "");
+          tr.append("td").attr("class", "is-current").text(r ? fmtRatio(r.ratio) : "too few");
+          tr.append("td").text(d3.format(",")(count(grp, d.mj.name)));
+        }
+        if (state.who === "women") tip.append("div").attr("class", "tip-detail").text("Counting women only.");
+      } else {
+        const grp = d.grp;
+        hr.append("th");
+        hr.append("th").attr("scope", "col").attr("class", "is-current").text(grp === everyone ? "Women" : grp.label);
+        if (grp !== everyone) hr.append("th").attr("scope", "col").text("All");
+        hr.append("th").attr("scope", "col").text("Degrees");
+        for (const mj of MAJORS) {
+          const v = womenShare(grp, mj.name);
+          const all = womenShare(everyone, mj.name);
+          const cellData = cell(grp, mj.name);
+          const tr = body.append("tr");
+          tr.append("th").attr("scope", "row").text(mj.name);
+          tr.append("td").attr("class", "is-current").text(v != null ? fmt(v) : "too few");
+          if (grp !== everyone) tr.append("td").text(all != null ? fmt(all) : "\u2014");
+          tr.append("td").text(cellData ? d3.format(",")(cellData.total) : "0");
+        }
       }
 
       // Beside the card if there's room on the right or left; otherwise just below it.
@@ -510,24 +684,43 @@
       tip.style("left", `${left}px`).style("top", `${top}px`);
     }
 
+    // ---- table view
+
     function renderTable() {
       if (!tableView || !tableView.open) return;
       tableEl.textContent = "";
       const table = d3.select(tableEl).append("table");
-      table.append("caption").text(
+      const hr = table.append("thead").append("tr");
+      hr.append("th").attr("scope", "col").text("Group");
+      const body = table.append("tbody");
+      if (state.view === "groups") {
+        table.insert("caption", "thead").text(
+          `${LEVELS[state.li].plural[0].toUpperCase()}${LEVELS[state.li].plural.slice(1)}, ${academicYear(state.year)}` +
+          `${state.who === "women" ? ", women only" : ""}: each group's share of the major divided by its share of ` +
+          `all degrees (1 = proportional; blank: fewer than ${MIN_DEGREES} degrees)`
+        );
+        MAJORS.forEach((mj) => hr.append("th").attr("scope", "col").text(mj.name));
+        for (const grp of groups) {
+          const tr = body.append("tr");
+          tr.append("th").attr("scope", "row").text(fullName(grp));
+          MAJORS.forEach((mj) => {
+            const r = representation(grp, mj.name);
+            tr.append("td").text(r ? r.ratio.toFixed(2) : "");
+          });
+        }
+        return;
+      }
+      table.insert("caption", "thead").text(
         `Percent of each group's ${LEVELS[state.li].plural} earned by women, ${academicYear(state.year)}` +
         ` (blank: fewer than ${MIN_DEGREES} degrees)`
       );
-      const hr = table.append("thead").append("tr");
-      hr.append("th").attr("scope", "col").text("Group");
       ["All Majors", ...MAJORS.map((mj) => mj.name)].forEach((name) => hr.append("th").attr("scope", "col").text(name));
-      const body = table.append("tbody");
       for (const grp of GROUPS) {
         const tr = body.append("tr");
         tr.append("th").attr("scope", "row").text(fullName(grp));
         ["All Majors", ...MAJORS.map((mj) => mj.name)].forEach((field) => {
-          const d = cell(grp, state.li, field, state.year);
-          tr.append("td").text(usable(d) ? share(d).toFixed(1) : "");
+          const v = womenShare(grp, field);
+          tr.append("td").text(v != null ? v.toFixed(1) : "");
         });
       }
     }

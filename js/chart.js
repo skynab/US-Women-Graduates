@@ -40,8 +40,8 @@
   const filterEl = document.getElementById("field-filters");
   const tableView = document.getElementById("table-view");
   const tableEl = document.getElementById("data-table");
-  const chartSection = document.querySelector(".chart-section");
-  const bannerEl = document.getElementById("story-banner");
+  const trendsEl = document.getElementById("main-trends");
+  const clearButton = document.getElementById("story-clear");
 
   function showError(message) {
     chartEl.textContent = "";
@@ -193,6 +193,12 @@
       subtitleEl.textContent =
         `${mode().subtitle}, by major and degree level, ${academicYear(first)} to ${academicYear(last)}.` +
         (state.mode === "percent" ? " The dashed line marks 50%." : "");
+      if (state.story && state.story.caption) {
+        const caption = document.createElement("strong");
+        caption.className = "subtitle-story";
+        caption.textContent = state.story.caption;
+        subtitleEl.append(" ", caption);
+      }
     }
 
     /* ---------------------------------------------------------------- tooltip */
@@ -557,12 +563,12 @@
 
     /* ---------------------------------------------------------------- stories */
 
-    // Each "Show on the chart" button in the Trends section describes a view in its data attributes:
+    // Each button in the trends panel under the chart describes a view in its data attributes:
     //   data-show     majors to show, separated by ";"            e.g. "Computer Science; All Majors"
     //   data-mode     "percent" or "count" (optional)
     //   data-years    years to highlight, by starting year        e.g. "1983-2010" (optional)
     //   data-marks    points to mark: major, level, year; ...     e.g. "Computer Science, Bachelor's, 1983"
-    //   data-caption  one sentence shown above the chart
+    //   data-caption  one sentence added to the chart's subtitle while the story is showing
     // The numbers on the marked points come from the data, so they always match the chart.
     const fieldNames = new Set(FIELDS.map((f) => f.name));
     const levelIndex = new Map(LEVELS.map((l, i) => [l.name, i]));
@@ -600,71 +606,42 @@
       };
     });
 
-    function applyStory(index, { scroll }) {
+    function applyStory(index) {
       const story = stories[index];
       state.story = story;
       state.hidden = new Set(FIELDS.filter((f) => !story.show.includes(f.name)).map((f) => f.name));
       const modeChanged = story.mode != null && story.mode !== state.mode;
       if (modeChanged) state.mode = story.mode;
       refresh(modeChanged);
-      renderBanner();
-      if (scroll) {
-        bannerEl.focus({ preventScroll: true });
-        const box = chartSection.getBoundingClientRect();
-        if (box.top < 0 || box.bottom > window.innerHeight) {
-          chartSection.scrollIntoView({ behavior: DURATION ? "smooth" : "auto", block: "start" });
-        }
-      }
+      renderStoryState();
     }
 
     function clearStory() {
       state.story = null;
       state.hidden.clear();
       refresh(false);
-      renderBanner();
+      renderStoryState();
     }
 
-    stories.forEach((story) => story.button.addEventListener("click", () => applyStory(story.index, { scroll: true })));
+    stories.forEach((story) => story.button.addEventListener("click", () => applyStory(story.index)));
+    if (clearButton) clearButton.addEventListener("click", clearStory);
 
-    function renderBanner() {
+    // While a story is on the chart, moving to another trend in the panel shows that one too.
+    if (trendsEl) {
+      trendsEl.addEventListener("trend-change", (event) => {
+        if (!state.story) return;
+        const next = stories.find((s) => s.article === event.detail.article);
+        if (next) applyStory(next.index);
+      });
+    }
+
+    function renderStoryState() {
       const story = state.story;
       stories.forEach((s) => {
         s.button.classList.toggle("is-active", s === story);
         if (s.article) s.article.classList.toggle("is-active", !!story && s.article === story.article);
       });
-      bannerEl.textContent = "";
-      bannerEl.hidden = !story;
-      if (!story) return;
-
-      const text = document.createElement("div");
-      text.className = "story-banner-text";
-      const count = document.createElement("span");
-      count.className = "story-banner-count";
-      count.textContent = `Trend ${story.index + 1} of ${stories.length}`;
-      const title = document.createElement("strong");
-      title.textContent = story.title;
-      text.append(count, " ", title);
-      if (story.caption) {
-        const caption = document.createElement("p");
-        caption.textContent = story.caption;
-        text.append(caption);
-      }
-
-      const actions = document.createElement("div");
-      actions.className = "story-banner-actions";
-      const button = (label, onClick, disabled) => {
-        const b = document.createElement("button");
-        b.type = "button";
-        b.textContent = label;
-        b.disabled = disabled;
-        b.addEventListener("click", onClick);
-        actions.append(b);
-      };
-      button("\u2039 Previous", () => applyStory(story.index - 1, { scroll: false }), story.index === 0);
-      button("Next \u203a", () => applyStory(story.index + 1, { scroll: false }), story.index === stories.length - 1);
-      button("Clear", clearStory, false);
-
-      bannerEl.append(text, actions);
+      if (clearButton) clearButton.hidden = !story;
     }
 
     // The story's highlighted years (a light band) and marked points (a dot and its value).
