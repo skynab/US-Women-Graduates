@@ -314,6 +314,8 @@
       setHover(bestDistance <= 18 ? best : null);
     }
 
+    closeOnTapOutside(chartEl, ".overlay", () => setHover(null));
+
     function onKey(event) {
       const order = labelItems.map((d) => d.f.name); // top to bottom, as the labels read
       const i = order.indexOf(state.hover);

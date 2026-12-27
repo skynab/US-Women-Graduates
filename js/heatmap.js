@@ -163,7 +163,10 @@
         .attr("aria-label", "Heatmap of women's share of degrees by major and year, one panel per degree level. " +
           "Use the arrow keys to move between cells, Home and End for the first and last year, " +
           "and Page Up and Page Down to change the degree level.")
-        .on("focus", () => showCell(state.focus || { row: 0, year: last, li: 0 }))
+        // Keyboard focus only: a tap or click also focuses the chart, even on its blank margins.
+        .on("focus", () => {
+          if (svg.node().matches(":focus-visible")) showCell(state.focus || { row: 0, year: last, li: 0 });
+        })
         .on("blur", hideCell)
         .on("keydown", onKey);
 
@@ -339,6 +342,8 @@
       panels.selectAll(".hm-labels text").classed("is-current", false);
       tip.style("display", "none");
     }
+
+    closeOnTapOutside(el, ".overlay", hideCell);
 
     function onKey(event) {
       const at = { ...(state.focus || { row: 0, year: last, li: 0 }) };
