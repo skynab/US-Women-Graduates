@@ -17,7 +17,7 @@ within each group.
 Under each chart, a collapsible "Trends in this chart" panel shows one finding at a time (the rise and
 fall of women in computer science, the majors that gain women at the doctorate, and so on), with
 Previous / Next and buttons that set the chart to show it. The page also offers the numbers as tables
-and CSV files, and a "How this was made" note on the original design.
+and CSV files, and a "How this was made" note on the original project and what changed in 2026.
 
 ## Files
 
